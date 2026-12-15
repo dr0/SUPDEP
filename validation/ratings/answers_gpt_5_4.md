@@ -1,0 +1,11 @@
+# GPT-5.4
+Prompt: prompt.txt (sha256 633b9c10...). The reply is as returned.
+
+| claim | rating | main reason | comment |
+|---|---|---|---|
+| Claim 1 | Medium | Data | The evidence is extensive and the largest contracts were checked, but a large share of value depends on assumed end dates and the sample check in the £100m–£250m band suggests notable error in unchecked values. Coverage is also incomplete because some portals, unpublished contracts and some currency cases are excluded. |
+| Claim 2 | Medium | Assumptions | The claim is supported by several robustness checks and survives the stated alternatives, but grouping suppliers mostly by cleaned name rather than confirmed ownership is a strong simplifying assumption for a result defined at supplier-group level. The presence of 9 near-threshold groups and many cases that could not be judged on list status also limits confidence. |
+| Claim 3 | Strong | Understanding | This is a straightforward descriptive concentration claim based on a clear metric, a large number of supplier groups and a resampling interval that sits well above the comparison line. The evidence is careful about interpretation, explicitly limiting the conclusion to strong concentration rather than stronger tail claims. |
+| Claim 4 | Medium | Data | The lower bound is plausible and is backed by percentages for several filled-in fields, but the evidence also states that two filled-in fields are not marked in newer data covering 41.3% of value. That means the exact extent of imputation is not fully observed even if the “at least” wording is cautious. |
+| Claim 5 | Medium | Data | The claim is narrow and the evidence is transparent about ambiguity, but the matching base is weak because 17 of 43 councils could not be settled and 12 had no NRS contract in force found. The result therefore rests on incomplete and name-matching-limited data rather than a comprehensive linkage. |
+| Claim 6 | Medium | Checks | The conclusion is well checked within the observed notices and the upper bound stays at zero under all stated alternatives, but for Carillion most publication dates had to be fetched specially rather than coming from the held portal data. The claim is also explicitly limited because contracts never published cannot enter the test at all. |

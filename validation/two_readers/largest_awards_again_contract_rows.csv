@@ -1,0 +1,20 @@
+award,sample_id,set,batch,row,portal,ocid,award_id,lot_key,value_gbp,lv,start_date,end_date
+Q01,S001,one reader could not tell,cf_award_stage_2024_2025,60134,Contracts Finder,ocds-b5fd17-f1856e66-2051-4b9f-aa3d-7e2151788f50,ocds-b5fd17-f1856e66-2051-4b9f-aa3d-7e2151788f50-1,default,1139000000.0,1085080203.4428794,2025-04-01,2032-03-31
+Q02,S002,one reader could not tell,fts2023,12873,Find a Tender,ocds-h6vhtk-033b80,024057-2023-TfL95150-1,1,1100000000.0,893423355.8389598,2023-07-11,2034-06-22
+Q03,S003,one reader could not tell,fts2023,31308,Find a Tender,ocds-h6vhtk-03bccf,009964-2023-707246450-1,default,788800000.0,458973333.3333334,2023-03-31,2028-10-30
+Q04,S004,one reader could not tell,first_part_cf_fts_ted,44899,Contracts Finder,ocds-b5fd17-d7271644-5ce4-4146-a2b2-71c228e58876,nan,default,650000000.0,318300653.5947712,2022-10-20,2028-03-31
+Q05,S005,one reader could not tell,first_part_cf_fts_ted,17358,Contracts Finder,ocds-b5fd17-d3d3ad36-c660-404f-bc2c-cca7532ff6c3,nan,default,425000000.0,302949355.97189695,2022-11-23,2032-03-31
+Q06,S006,one reader could not tell,cf_award_stage_2024_2025,25067,Contracts Finder,ocds-b5fd17-ee3c75a7-bb38-4d73-bda8-1d153e5f3c8b,ocds-b5fd17-ee3c75a7-bb38-4d73-bda8-1d153e5f3c8b-1,default,400000000.0,268856947.29637235,2024-04-08,2028-04-08
+Q07,S007,one reader could not tell,cf_award_stage_2024_2025,33589,Contracts Finder,ocds-b5fd17-e9e6e5de-f6e0-4be0-b2c4-0a718acc3840,ocds-b5fd17-e9e6e5de-f6e0-4be0-b2c4-0a718acc3840-1,default,417953723.0,115482181.46935041,2023-06-01,2026-05-29
+Q08,S008,"£250m or more remaining, no verdict",cf_award_stage_2024_2025,86875,Contracts Finder,ocds-b5fd17-e37718fd-9918-434c-8504-a0cb5813f41b,ocds-b5fd17-e37718fd-9918-434c-8504-a0cb5813f41b-1,default,1382448827.0,1263887437.1740217,2025-01-06,2031-08-05
+Q09,S009,"£250m or more remaining, no verdict",fts2122,90569,Find a Tender,ocds-h6vhtk-0387da,033297-2022-1,1,625000000.0,284375000.0,2022-11-23,2027-10-28
+Q10,S010,"£250m or more remaining, no verdict",fts2023,10032,Find a Tender,ocds-h6vhtk-03eb5c,022026-2023-701532400-1,1,642876537.57315,267418781.94883117,2023-04-12,2027-03-22
+Q11,S011,"£250m or more remaining, no verdict",first_part_cf_fts_ted,52781,Tenders Electronic Daily,2022148114,nan,default,2000000000.00122,174785100.28663957,2022-02-03,2025-11-30
+Q12,S012,"£250m or more remaining, no verdict",first_part_cf_fts_ted,52780,Tenders Electronic Daily,2022131581,nan,default,1719200000.0,150245272.20630375,2022-02-03,2025-11-30
+Q13,S013,one reader's correction,fts2023,36658,Find a Tender,ocds-h6vhtk-0302a9,022488-2023-CD1358-1,1,1600000000.0,1306900328.5870755,2023-10-01,2033-09-30
+Q14,S014,one reader's correction,first_part_cf_fts_ted,83121,Find a Tender,ocds-h6vhtk-0408e0,027949-2024-CPG/9995/2023-1,default,13984849.41,11374344.186800001,2024-08-29,2029-08-03
+Q15,S015,one reader's correction,first_part_cf_fts_ted,103532,Find a Tender,ocds-h6vhtk-04ac6e,033241-2024-1,1,4724990.0,2870806.8826405876,2024-09-13,2026-12-10
+Q16,S016,one reader's correction,first_part_cf_fts_ted,191206,Find a Tender,ocds-h6vhtk-0609e6,004790-2026-1,1,674627.4199999999,562805.6147671232,2025-04-01,2027-04-01
+Q17,S017,one reader's correction,first_part_cf_fts_ted,182704,Find a Tender,ocds-h6vhtk-06c6d8,082315-2026-C255277-1,1,771878930.0,0.0,2025-04-01,2028-03-16
+Q18,S018,one reader's correction,first_part_cf_fts_ted,195478,Find a Tender,ocds-h6vhtk-06eed6,082313-2026-C255300-1,1,622330514.0,0.0,2025-04-01,2028-03-16
+Q19,S019,one reader's correction,first_part_cf_fts_ted,195479,Find a Tender,ocds-h6vhtk-06eed6,082313-2026-C255300-1,1,622330514.0,0.0,2025-04-01,2028-03-16

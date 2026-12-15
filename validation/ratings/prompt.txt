@@ -1,0 +1,98 @@
+You are one independent rater in a study of how strong the knowledge is behind six claims made from UK public procurement notices. The framework is Aven's strength of knowledge: a claim's knowledge is judged against how reasonable the assumptions are, how much reliable and relevant data there are, how far experts would agree, how well the subject is understood, and how thoroughly the evidence has been checked.
+
+How to work:
+- Use only what is written below. Do not search the web, open links, or use anything else you know about the suppliers, buyers or cases.
+- Rate each claim on its own. Do not try to guess how others rated.
+- The claims refer to rules by number; the rules are listed in Part B for background. You are not asked to rate the rules.
+
+For each claim 1 to 6, give:
+1. rating: Weak, Medium or Strong (use the guide in Part D);
+2. main reason: one of Assumptions, Data, Agreement, Understanding, Checks, Other;
+3. comment: one or two sentences.
+
+Reply only with a table with these four columns: claim, rating, main reason, comment. Nothing before or after the table.
+
+=== PART A. TERMS ===
+- A supplier contract is one supplier's part of one award (one lot) in a notice. Remaining value is the part of its value still to run on 31 July 2025, with the value spread evenly over the contract's term. Value per year is a contract's value divided by its length in years, counting a contract shorter than a year as one year.
+- The main figure is the total remaining value of claim 1. An alternative, a range or an upper figure is a second figure made with one rule, or one combination of rules, changed. It is reported beside the main figure and does not change it.
+- The earlier data are the bulk files built first: Contracts Finder (notices of 2016 to 2023), Find a Tender (2024 to 2026) and Tenders Electronic Daily (TED, to 2023). The newer data were added later: Contracts Finder 2024 (a bulk file) with its pages to February 2025, Find a Tender 2021 to 2023, Public Contracts Scotland and Sell2Wales.
+- In a blind check, a reader who has not seen our figure or verdict reads the notices of each case and decides it. A rule passes its check when the reader confirms at least 58 of 60 cases.
+- A contract given no value by a check stays in the count with a value of zero, unless another rule takes it out. Its value before the check is added to the top of a range.
+- A failure is the court order that put the supplier into administration or liquidation.
+- Supplier group: companies under common ownership. Body: a public buyer, such as a council, an NHS body or a department.
+- Awards under the NHS Provider Selection Regime are treated like other awards. Where the supplier is a public body, such as an NHS trust, rule 1 takes the award out of the main figure.
+
+=== PART B. THE DATA RULES (background) ===
+Rule 1. Suppliers that are public bodies are left out of the main figure and reported separately. They are found by rules on the supplier's name, by a fixed list and, in the earlier data, where the supplier is the only one on a notice that cites the in-house exemption. They include NHS trusts, health boards, councils, police, fire and rescue services and government departments. The name rules can miss some public bodies and catch some private firms.
+Rule 2. Every supplier contract with £250m or more of remaining value was checked one by one against its own notice in a blind check. Where the notice shows the contract's correct value, that value was used. One supplier listed twice on one award becomes one contract at the award's full value. Where a value is a total for several suppliers or lots, a supplier keeps its share if our data already divide the total between the suppliers. Otherwise the supplier gets its own part where the notice states it, and no value where it does not. A framework ceiling, a sum the buyer does not pay, or a wrong value whose right figure the notice does not show is given no value. A value that the reader worked out from the notice (for example where a decimal point is misplaced) is used when a second blind reader reaches the same value, and is given no value when the second reader does not.
+Rule 3. Among these largest contracts, records that a reader judged to be the same contract published more than once count once, and the copy with the largest value is kept. Standing rules remove copies found by fixed keys across all contracts. They include versions of one award on a portal (the latest is kept), Contracts Finder versions under different award numbers with the same value, Contracts Finder and Find a Tender copies with the same buyer, supplier and value, and Scottish and Welsh awards whose reference names a Find a Tender procedure. No general rule finds a contract published again under a new notice.
+Rule 4. A supplier with a confirmed company number and dated ownership records is grouped by those records. Other suppliers are grouped by a cleaned name (legal endings such as Ltd, plc, Group, Holdings and UK, and "trading as" parts, are removed), and suppliers with the same cleaned name form a name group. Suppliers in a name group with different company numbers are split into separate groups, unless a common owner has been shown. Suppliers with no company number stay in the name group. An upper grouping, used as an alternative, keeps the name groups whole and adds links that could not be confirmed.
+Rule 5. Scottish and Welsh awards that match a Find a Tender award on buyer and title alone stay in the main figure. An alternative figure takes out the share of their value that a blind check found to be copies (53 of 60 Scottish pairs, 17 of 60 Welsh pairs).
+Rule 6. Under the Procurement Act, a contract counts once its contract details notice (UK7) is in the data. A contract award notice (UK6) with no UK7 is left out of the main figure and added in an upper figure. A transparency notice (UK5) on its own is not counted.
+Rule 7. A Procurement Act award in the earlier data that gives its value including VAT, and no value without VAT, is divided by 1.2. This applies to awards in pounds with one or two suppliers, where the award is not a place on a framework. With two suppliers, each gets half. For services that are exempt from VAT or zero-rated, this understates the value by a sixth.
+Rule 8. Euro values are converted at the European Central Bank's average rate for the month of the award. Some euro awards on the Scottish and Welsh portals carry no value, because their month is not in the rate file. A value with no currency is read as pounds. Values in other currencies carry no value.
+Rule 9. Where the award notice gives no end date, the contract length is taken from the latest earlier notice of the same procedure that states it, and counted from the award's start. This is done for Find a Tender and TED, where that earlier notice is held. In other cases the end date is the start plus the median length of contracts with a published end in the same CPV division, start year and portal (for the Scottish and Welsh portals, across all portals). Where that group holds fewer than 30 contracts, a wider group is used, first the CPV division and then all contracts. In the earlier data, a framework with no end is given 4 years (8 for utilities).
+Rule 10. Later updates to an award are applied where they can be tied to it, or where the procedure has a single award. In the newer data (all portals except Sell2Wales), a stated new total replaces the old value and is shared among the award's suppliers, a stated new end replaces the old end, and a contract marked terminated or cancelled by 31 July 2025 is taken out of the count. In the earlier data, for a Find a Tender contract with a change notice, the version with the latest signing date is kept. A contract terminated by 31 July 2025 (or marked terminated with no date), and a tender cancelled by then, stays in the count with no remaining value. In the portals' data, "terminated" also covers normal completion.
+Rule 11. The publication date is read from the portal's own data: on Contracts Finder the earliest release that shows who won, on Find a Tender the release of the award notice, on TED the notice's publication date, and on the Scottish portal the award release date. Sell2Wales gives the month of the award notice alone, so the date is set to the end of the month and does not count as read from the portal. Where no such date is held, a date is set by a rule, for example the award date plus the usual delay. When testing what was public before a supplier's failure, a date set by a rule counts as unknown. Under the strict reading, every date not read from the portal counts as unknown. Under the inclusive reading, the Welsh month dates, earlier-data Find a Tender dates found by notice number, and Contracts Finder dates where no award release was found also count as known.
+Rule 12. The Treasury's list of PFI projects is not used as a source for 31 July 2025, because it lists projects and holds no notices. A PFI contract counts where its own award notice is held, like any other contract. Payments under running PFI projects with no award notice are outside the main figure. The list is used in the Carillion case (2018), with results shown with and without its projects.
+Rule 13. An award that a TED notice flags as made to a group of economic operators (a consortium) counts as one supplier contract at the award's full value, assigned to the first member named. A framework award of this kind still gets no value.
+Rule 14. Among the contracts checked under rule 2, values that a reader judged to be the value of a whole development under a development partnership or joint venture, income from users (concessions) or estimated concession values are given no value, because the buyer does not pay them. Three large revenue concessions are also given no value, although a reader had judged their figures to be the contracts' own values, so that all concessions among these contracts are treated alike. Below £250m, contracts of this kind keep their published value.
+Rule 15. An award gets no value when its notice shows a framework sign. A framework sign is the word framework, dynamic purchasing system or panel in the title, the description or the procedure method details (in the earlier data also approved list or supplier list), or a framework flag in the data. This also removes the value of a contract awarded to one supplier under a dynamic purchasing system, which is a known weakness of the rule. An award that calls itself a call-off keeps its value, unless the same value is shared by three or more suppliers (rule 16) or, in a few earlier-data cases, a framework flag or framework title overrides it. A value tagged as a framework whose record shows no sign is restored as a contract value. A narrower rule, which gave back some of these values, failed its blind check, so its result is reported as the end of a range.
+Rule 16. The same value listed against three or more suppliers of one procedure, on one award or across its lots, is read as a shared ceiling, and no supplier gets a value from it. With two suppliers, each gets half, unless (in the earlier data) the notice states each supplier's own value. On Find a Tender and the Scottish and Welsh portals, where several awards of one procedure each repeat the procedure's total or one lot's value, the value is counted once and divided equally among those awards.
+Rule 17. In claim 2, a predecessor body and its successor count as one body, for example a clinical commissioning group and the integrated care board that replaced it. Some pairs are missing from the lists, so some replaced bodies still count separately. Merging the pairs found moves no supplier group into or out of claim 2's 59.
+
+=== PART C. THE SIX CLAIMS AND THEIR EVIDENCE ===
+
+Claim 1. The notices of five procurement portals used by UK public buyers show 364,266 supplier contracts in force on 31 July 2025, with £214.69bn of remaining value.
+Evidence:
+- The portals are Contracts Finder, Find a Tender, Tenders Electronic Daily, Public Contracts Scotland and Sell2Wales. Northern Ireland's own portal and the Treasury's PFI list are not included.
+- Contracts held by suppliers that are public bodies are left out of this total. Their remaining value is £93.6bn.
+- Every contract with £250m or more of remaining value was checked one by one against its notice. If the 61 contracts given no value by the checks (most of them from the £250m check, some from the £100m to £250m check below) kept their earlier value, the total would be £273.07bn.
+- 28.1% of the value has an assumed end date, set from the median length of similar contracts (rule 9).
+- A blind check took 60 contracts at random from the 333 with £100m up to £250m of remaining value whose value had not been checked before (the band holds 343). For 11% of the value of the 60, the figure was a framework or purchasing-system ceiling, a total for several suppliers, or a mistake (95% bootstrap interval 4% to 19%). The check was made on the figures of an earlier build, before the corrections of the checks (rule 2) and the later rules were applied.
+- Contracts never published, values in currencies other than pounds and euros, and some euro values on the Scottish and Welsh portals are not included.
+
+Claim 2. On 31 July 2025, 59 supplier groups each held contracts in force with at least 10 public bodies, of at least 2 types (local, health, central), counted with and without buyers that buy for others (portals, agents and shared services), and together worth £50m or more a year. This holds under every alternative (the duplicate rules, the default end dates and the two groupings of rule 4). 19 of them were on neither the Cabinet Office's strategic supplier list nor the health department's list of strategic suppliers in health.
+Evidence:
+- Of the 59 groups, 20 are on at least one of the two lists, 19 are on neither, and 20 could not be judged, because of missing company numbers, broken ownership records or readers who disagreed.
+- List status was judged in a blind check against the Cabinet Office list of July 2025 and Companies House ownership records. The health list of May 2025 was matched by company name, including the names of the companies behind a group's company numbers. For groups not judged in the earlier census rounds, a second reader checked every "on neither" verdict, and where the two readers disagreed the group counts as could not be judged.
+- A predecessor body and its successor count as one body (rule 17). This moves no group into or out of the 59.
+- 28 of the 30 groups that passed the test on the earlier data alone still pass.
+- 9 of the 59 groups are close to the line. Under at least one alternative they hold contracts with 11 bodies or fewer, or worth £55m a year or less.
+- Most suppliers are placed in groups by their cleaned name, because most notices give no company number and dated ownership records exist for few suppliers. Different company numbers are kept apart unless a common owner is shown.
+
+Claim 3. Remaining value is very concentrated in a few large supplier groups.
+Evidence:
+- Concentration is measured with Taleb's kappa (κ), which shows how far a few very large values dominate a total. It runs from 0, where values are of similar size, towards 1, where a few very large values dominate. Across 41,383 supplier groups it is 0.814 (95% interval 0.751 to 0.836, from 1,000 resamples of the groups).
+- For comparison, a Pareto distribution with tail exponent 3, a standard example of a heavy tail, gives 0.325 at the same number of groups. The whole interval lies far above that line, so the distribution counts as fat-tailed.
+- A lognormal distribution with a wide spread, whose variance is finite, can give the same κ. So the result shows strong concentration and does not show that the variance is infinite.
+
+Claim 4. At least 96.0% of remaining value is in contracts with at least one field filled in by the analysis rather than read from the notice.
+Evidence:
+- The supplier group is set from the supplier's name in place of ownership records for 95.6% of the value. The end date is assumed from similar contracts for 28.1%. The publication date is set by a rule, or known to the month alone, for 2.7%. The buyer is marked as a portal or agent buying for others for 2.0%.
+- For 61.8% of the value, the name-based group is the one filled-in field.
+- 96.0% is a lower bound. Two other filled-in fields, values split between suppliers and restored framework values, are not marked in the newer data, which hold 41.3% of the value.
+- The other 97.3% of the value has a full publication date read from the portal's own data.
+
+Claim 5. On 31 July 2025, the day before NRS Healthcare was wound up, the portal notices showed contracts with NRS for 8 of the 43 councils named as its customers, where the council's name fits a single buyer name.
+Evidence:
+- The 43 councils come from public sources: council papers and news, NHS trust pages, the successor supplier's pages, press reports and the liquidator's list of contract transfers.
+- Of the 43, 8 are matched, 6 appear as members of a buying consortium named on an NRS award notice, no NRS contract in force was found for 12, and 17 could not be settled, because the council's name matches more than one buyer name.
+- Where all of a council's NRS contracts sit under one of its possible buyer names, counting that council too raises the 8 to 13 of 43.
+- The government's own figure, 44 local authorities, comes without a list.
+
+Claim 6. For NRS (2025), ISG (2024) and Carillion (2018), all the remaining value of the supplier's own contracts in force on the day before its failure, as the notices show it today, had been published by that day.
+Evidence:
+- Each publication date is read from the contract's own notice in the portal's data (rule 11).
+- The hidden share is the share of that value with no publication date on or before the day before the failure. Its upper bound counts every unknown date as hidden. The upper bound is 0 for all three, under the strict and the inclusive reading of dates and under every alternative.
+- For Carillion, the test covers 10 contracts with £385.6m of remaining value on 14 January 2018, the day before the failure, and all had been published by that day. 2 have a date from Contracts Finder. For the other 8, the data held a date set by a rule, so their notices were fetched for this case and the date read from them. Without the fetched dates, these 8 would count as unknown, and the hidden share could reach 99%.
+- 14 rows of the Carillion case are PFI projects from the Treasury's list, with no notice. A reader judged that none of them is a contract of Carillion's own, so none enters the test, and the result is the same with and without the list's projects.
+- Contracts that were never published cannot be counted, so the claim says nothing about them.
+
+=== PART D. GUIDE ===
+- Weak: one or more of these holds. The assumptions are strong simplifications; the data are scarce or unreliable; experts would disagree strongly; the subject is poorly understood; the evidence has not been checked.
+- Strong: all of these hold. The assumptions are very reasonable; the data are ample and reliable; experts broadly agree; the subject is well understood; the evidence has been checked thoroughly.
+- Medium: anything in between.
+- Main reason: Assumptions, Data, Agreement (would experts agree?), Understanding (of the subject), Checks (how well it was checked), or Other.
+
+Now reply with the table only.

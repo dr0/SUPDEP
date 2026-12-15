@@ -1,0 +1,22 @@
+{
+  "title": "SUPDEP: data and code for 'What the Record Knew: Strength of Knowledge About Supplier Dependence in Open UK Procurement Data'",
+  "version": "1.0.0",
+  "upload_type": "dataset",
+  "description": "SUPDEP 1.0.0 holds the derived data of a study of supplier dependence in UK public procurement. The data cover the supplier contracts in force on 31 July 2025. They come from the notices of five portals: Contracts Finder, Find a Tender, Public Contracts Scotland, Sell2Wales and Tenders Electronic Daily. The record, as fetched by 12 November 2026, holds 341,255 supplier contracts in force on 31 July 2025, with £232.54bn of remaining value. The release goes with the paper of the same title.",
+  "creators": [
+    {
+      "name": "The SUPDEP authors"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "notes": "Code is released under the MIT licence and data under CC BY 4.0.",
+  "keywords": [
+    "supplier dependence",
+    "public procurement",
+    "strength of knowledge",
+    "fat tails",
+    "cautionary principle"
+  ]
+}

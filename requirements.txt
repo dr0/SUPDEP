@@ -1,0 +1,5 @@
+# Python 3.13. code/reproduce.py needs numpy, pandas and pyarrow; code/fetch/fetch_inputs.py fetch needs requests.
+numpy==2.5.4
+pandas==3.1.0
+pyarrow==26.0.0
+requests==2.34.2

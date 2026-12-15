@@ -1,0 +1,651 @@
+key,printed_in,value,unit,display
+a.added_group.p75_award.remaining,Appendix E.6,23030580.575,GBP,£23.0m
+a.added_group.p75_award.value,Section 5.4; Appendix E.6,11054678676.0,GBP,£11.05bn
+a.added_group.value_per_year_high,Appendix E.6,2805987119.733333,GBP,£2.81bn
+a.selection_differences.main_grid.n_10.groups_1,Section 5.4; Appendix E.6,729,count,729
+a.selection_differences.main_grid.n_10.groups_2,Section 5.4; Appendix E.6,1458,count,"1,458"
+a.selection_differences.main_grid.n_20.groups_1,Appendix E.6,4374,count,"4,374"
+a.selection_differences.main_grid.n_20.groups_2,Appendix E.6,729,count,729
+a.selection_differences.main_grid.n_20.groups_3,Appendix E.6,1458,count,"1,458"
+a.selection_range.no_iv_grid.n_10.max_groups,Appendix E.6,6,count,6
+a.selection_range.no_iv_grid.n_10.min_groups,Appendix E.6,1,count,1
+a.selection_range.no_iv_grid.n_20.max_groups,Appendix E.6,9,count,9
+a.selection_range.no_iv_grid.n_20.min_groups,Appendix E.6,5,count,5
+abs.framework_values_kept,Section 5.3,52960731692.95,GBP,£52.96bn
+abs.independent.cause.best.row_match_total,Section 5.3; Appendix F,10321503972.29,GBP,£10.32bn
+abs.independent.totals.best.diff_share,Section 5.3; Appendix F,0.04438531765180377,share,4.4%
+adjusted_headline.value,Section 5.1; Appendix E.5,228978555928.68,GBP,£228.98bn
+adjusted_headline.value_hi,Section 5.1; Appendix E.5,229770699919.4,GBP,£229.77bn
+adjusted_headline.value_lo,Section 5.1; Appendix E.5,228285429936.79,GBP,£228.29bn
+appendix.A.ted.month_2024_01.rows,Appendix A,43,rows,43
+appendix.A.ted.month_2025_03.rows,Appendix A,1,rows,one
+assumption_share.any_flag.value_share,Section 5.3; Appendix E.3,0.8977124244146799,share,89.8%
+assumption_share.default_end.value_share,Section 5.3,0.16041510672188092,share,16.0%
+assumption_share.group_by_name_stem.sole_value_share,Section 5.3,0.6472218552294366,share,64.7%
+assumption_share.new_batches.share,Section 5.3; Appendix A,0.3958554188855362,share,39.6%
+b.validation_share.1_of_14.exact_95_lower,Section 5.3; Appendix E.4,0.0018067806591253732,share,0.2%
+b.validation_share.1_of_14.exact_95_upper,Section 5.3; Appendix E.4,0.3386844899318212,share,33.9%
+b.validation_share.2_of_14.exact_95_lower,Appendix E.4,0.017794515483191276,share,1.8%
+b.validation_share.2_of_14.exact_95_upper,Appendix E.4,0.428129160909699,share,42.8%
+b2.nv_lines.lines,Appendix B.2,7,lines,seven
+b2.nv_lines.rows,Appendix B.2,65,rows,65
+b2.two_readers_cannot_tell_both,Section 5.2,2,count,2
+b5.EARLY.read_n,Table B.5,19,pairs,19
+b5.EARLY.surplus_gbp,Appendix B.1,25843696.87,GBP,£25.8m
+b5.SWT.id_n,Table B.5,551,records,551
+b5.SWT.id_of,Table B.5,744,records,744
+b5.SWT.note.ref_same_group_value_gbp,Table B.5,58947681.92,GBP,£58.9m
+b5.SWT.note.ref_same_group_value_records,Table B.5,15,records,15
+b5.SWX.read_n,Table B.5,18,pairs,18
+b5.other_name_copies_kept.pairs,Appendix B.1,391,pairs,391
+b5.other_name_copies_kept.records,Appendix B.1,738,contracts,738
+best.census_corr.check_60.all.corrected_right,Appendix B.1,54,count,54
+best.census_corr.check_60.all.n,Appendix B.1; Table B.2,60,count,60
+blind_checks.change_history.readers,Appendix B.3,10,rows,Ten
+blind_checks.change_history.records,Appendix B.3,7,rows,seven
+blind_checks.rule13_name_alone.disagreed,Section 6.4,2,contracts,2
+bridge.rule10_modifications_and_terminations.change,Table B.1,-12434687.42,GBP,−£12.4m
+bridge.rule10_modifications_and_terminations.rows,Table B.1,46,rows,46
+bridge.rule10_update_untied.change,Table B.1,89850.05,GBP,"+£89,850"
+bridge.rule10_update_untied.rows,Table B.1,1,rows,1
+bridge.rule12_broken_character_copies.change,Table B.1,-34132619.58,GBP,−£34.1m
+bridge.rule12_broken_character_copies.rows,Table B.1,72,rows,72
+bridge.rule12_identical_earlier_notice.rows,Appendix B.1,1010,rows,"1,010"
+bridge.rule15_public_body_suppliers.change,Table B.1,-93572466092.68,GBP,−£93.57bn
+bridge.rule15_public_body_suppliers.rows,Table B.1,3754,rows,"3,754"
+bridge.rule18_largest_copy_removed.change,Table B.1,-5588611845.21,GBP,−£5.59bn
+bridge.rule18_largest_copy_removed.rows,Table B.1,26,rows,26
+bridge.rule18_largest_framework_ceiling.change,Table B.1,-25438907082.54,GBP,−£25.44bn
+bridge.rule18_largest_framework_ceiling.rows,Table B.1,29,rows,29
+bridge.rule18_largest_inferred_confirmed.change,Table B.1,-320890845.07,GBP,−£320.9m
+bridge.rule18_largest_inferred_confirmed.rows,Table B.1,1,rows,1
+bridge.rule18_largest_inferred_disagreed.change,Table B.1,-11186022185.41,GBP,−£11.19bn
+bridge.rule18_largest_inferred_disagreed.rows,Table B.1,4,rows,4
+bridge.rule18_largest_not_buyer_payment.change,Table B.1,-6509894292.18,GBP,−£6.51bn
+bridge.rule18_largest_not_buyer_payment.rows,Table B.1,16,rows,16
+bridge.rule18_largest_not_buyer_payment.rows_out,Appendix B.2,1,rows,one
+bridge.rule18_largest_revenue_concession.change,Table B.1,-8823332863.32,GBP,−£8.82bn
+bridge.rule18_largest_revenue_concession.rows,Table B.1,3,rows,3
+bridge.rule18_largest_split_half_kept.change,Table B.1,0.0,GBP,£0
+bridge.rule18_largest_split_half_kept.rows,Table B.1,1,rows,1
+bridge.rule18_largest_total_not_buyer_payment.change,Table B.1,-532335766.42,GBP,−£532.3m
+bridge.rule18_largest_total_not_buyer_payment.rows,Table B.1,2,rows,2
+bridge.rule18_largest_total_not_split.change,Table B.1,-4751641468.29,GBP,−£4.75bn
+bridge.rule18_largest_total_not_split.rows,Table B.1,5,rows,5
+bridge.rule18_largest_value_lowered.change,Table B.1,-1924604874.03,GBP,−£1.92bn
+bridge.rule18_largest_value_lowered.rows,Table B.1,4,rows,4
+bridge.rule18_largest_value_raised.change,Table B.1,1176210295.73,GBP,+£1.18bn
+bridge.rule18_largest_value_raised.rows,Table B.1,1,rows,1
+bridge.rule18_largest_wrong_value.change,Table B.1,-2044332877.82,GBP,−£2.04bn
+bridge.rule18_largest_wrong_value.rows,Table B.1,6,rows,6
+bridge.rule18_no_earlier_verdict.change,Table B.1,44007333.33,GBP,+£44.0m
+bridge.rule18_no_earlier_verdict.rows,Table B.1,2,rows,2
+bridge.rule1_placeholder_no_value.change,Table B.1,-2172309.81,GBP,−£2.2m
+bridge.rule1_placeholder_no_value.rows,Table B.1,9,rows,9
+bridge.rule2_award_notice_without_contract_details.change,Table B.1,-342342360.57,GBP,−£342.3m
+bridge.rule2_award_notice_without_contract_details.rows,Table B.1,793,rows,793
+bridge.rule2_private_company_buyers.rows,Appendix B.1,1110,count,"1,110"
+bridge.rule2_transparency_notice_without_award.change,Table B.1,-94761787.18,GBP,−£94.8m
+bridge.rule2_transparency_notice_without_award.rows,Table B.1,405,rows,405
+bridge.rule4_ecb_rates_from_2024.change,Table B.1,4895884.82,GBP,+£4.9m
+bridge.rule4_ecb_rates_from_2024.rows,Table B.1,21,rows,21
+bridge.rule4_euro_monthly_rate.change,Table B.1,154307334.16,GBP,+£154.3m
+bridge.rule4_euro_monthly_rate.rows,Table B.1,105,rows,105
+bridge.rule4_ted_export_year_rate.change,Table B.1,-3010041.08,GBP,−£3.0m
+bridge.rule4_ted_export_year_rate.rows,Table B.1,4024,rows,"4,024"
+bridge.rule4_vat_only_values.change,Table B.1,51870379.32,GBP,+£51.9m
+bridge.rule4_vat_only_values.rows,Table B.1,63,rows,63
+bridge.rule5_small_shared_values.change,Table B.1,-5386711.87,GBP,−£5.4m
+bridge.rule5_small_shared_values.rows,Table B.1,363,rows,363
+bridge.rule7_identical_records.rows,Appendix B.1,1331,rows,"1,331"
+bridge.rule9_contract_period_start.change,Table B.1,18631.32,GBP,"+£18,631"
+bridge.rule9_contract_period_start.rows,Table B.1,4,rows,4
+bridge.rule9_default_end_lengths.change,Table B.1,-914830536.67,GBP,−£914.8m
+bridge.rule9_default_end_lengths.rows,Table B.1,34806,rows,"34,806"
+bridge.rule9_earlier_notice_end.change,Table B.1,27812044.56,GBP,+£27.8m
+bridge.rule9_earlier_notice_end.rows,Table B.1,954,rows,954
+bridge.rule9_end_from_own_start.change,Table B.1,-98010449.3,GBP,−£98.0m
+bridge.rule9_end_from_own_start.rows,Table B.1,2475,rows,"2,475"
+bridge.start,Appendix B.2; Table B.1,374419115864.95,GBP,£374.42bn
+buyer_type.other.value_share,Appendix B.1,0.111058,share,11.1%
+buyer_type.other_default.share_of_total,Appendix B.1,0.044506,share,4.5%
+calloff.moved,Appendix B.1,2262755129.6361265,GBP,£2.26bn
+calloff.moved_hi,Appendix B.1,4171863702.0400996,GBP,£4.17bn
+calloff.moved_lo,Appendix B.1,735468271.7129486,GBP,£0.74bn
+calloff.sample.drawn_by_value,Appendix B.1,60,contracts,60
+calloff.sample.framework_own_notice,Appendix B.1,6,contracts,6
+calloff.sample.largest_read,Appendix B.1,20,contracts,20
+calloff.sample.read,Appendix B.1,80,contracts,80
+calloff.share,Appendix B.1,0.07333911213482394,share,7.3%
+calloff.share_hi,Appendix B.1,0.13521603634783147,share,13.5%
+calloff.share_lo,Appendix B.1,0.02383757276441793,share,2.4%
+calloff.staffing_remaining,Appendix B.1,1934908627.535104,GBP,£1.93bn
+carillion.T_census_row_97_as_pounds,Appendix D.4,422692185.5,GBP,£422.7m
+carillion.T_census_row_97_ecb_monthly,Appendix D.4,422518618.17,GBP,£422.5m
+carillion.census_row_97_award_val_total_eur,Appendix D.4,1390624.86,EUR,"€1,390,624.86"
+carillion.census_row_97_notice_val_total_gbp,Appendix D.4,1390624.86,GBP,"£1,390,624.86"
+carillion.link.bare_name,Appendix D.1,1,count,1
+carillion.link.by_name,Section 4.3; Appendix D.1,8,count,8
+carillion.link.cc_name,Appendix D.1,2,count,2
+carillion.link.ces_name,Appendix D.1,4,count,4
+carillion.link.cs_name,Appendix D.1,1,count,1
+carillion.link.other_companies,Appendix D.1,2,count,2
+carillion.numbers.nao_contracts_estimate,Section 5.5,420,count,420
+carillion.ours_T,Appendix D.4,422564513.99,GBP,£422.6m
+carillion.places,Appendix D.4,23,rows,23
+carillion.rows_with_value,Section 4.3,11,count,11
+carillion_census.outside_main_group.cat.not_company_name_only_no_evidence.rows,Appendix D.4,23,rows,23
+carillion_census.outside_main_group.cat.not_own_group_dated.rows,Appendix D.4,4,rows,4
+carillion_census.outside_main_group.cat.not_own_jv_no_majority.rows,Appendix D.4,3,rows,3
+carillion_census.outside_main_group.pfi_rows,Appendix D.4,14,rows,14
+carillion_companies.carillion.record_with_value,Appendix D.2,11,contracts,11
+carillion_companies.ces.remaining_2018_01_14,Appendix D.1,342150440.68,GBP,£342.2m
+carillion_companies.ch_03858865.order_days_after_failure,Appendix D.1,10,count,10
+carillion_t.pounds_n,Appendix D.4,2,count,Two
+case_and_rule_figures.rule7.differ_only_known_date,Appendix B.1,125,count,125
+case_and_rule_figures.rule7.differ_stock_fields_but_flags,Appendix B.1,222,count,222
+case_and_rule_figures.rule7.identical_all_stock_fields_but_flags,Appendix B.1,1065,count,"1,065"
+case_and_rule_figures.rule7.lines,Appendix B.1,1287,count,"1,287"
+case_and_rule_figures.rule7.within_flag,Appendix B.1,796,count,796
+census.ceiling.n_awards,Table B.2,10,awards,10
+census.notice_vs_record.unblind.buyer.differing_pairs,Table B.2,7,count,7
+census.notice_vs_record.unblind.start.differing_pairs,Table B.2,58,count,58
+check.framework_sign_check.framework_place,Appendix B.1,53,rows,53
+check.framework_sign_check.sample_n,Appendix B.1,60,rows,60
+claim_ratings.ac2.linear,Appendix E.3,0.6014760147601479,AC2,0.601
+claim_ratings.ac2.linear_hi,Appendix E.3,0.8100263852242744,AC2,0.810
+claim_ratings.ac2.linear_lo,Appendix E.3,0.4897283531409168,AC2,0.490
+claim_ratings.ac2.quadratic,Section 5.3; Appendix E.3,0.751381215469613,AC2,0.75 | 0.751
+claim_ratings.ac2.quadratic_hi,Section 5.3; Appendix E.3,0.8961937716262974,AC2,0.90 | 0.896
+claim_ratings.ac2.quadratic_lo,Section 5.3; Appendix E.3,0.6791443850267378,AC2,0.68 | 0.679
+claim_ratings.ac2.quadratic_pa,Appendix E.3,0.8999999999999999,share,90.0%
+claim_ratings.ac2.quadratic_pe,Appendix E.3,0.5977777777777777,share,59.8%
+claim_ratings.ac2.resamples,Appendix E.3,10000,count,"10,000"
+claim_ratings.claim1.models_sd,Table E.4,0.4472135954999579,sd,0.45
+claim_ratings.claim2.models_sd,Table E.4,0.44721359549995804,sd,0.45
+claim_ratings.claim3.models_sd,Table E.4,0.0,sd,0.00
+claim_ratings.claim4.models_sd,Table E.4,0.4472135954999579,sd,0.45
+claim_ratings.claim5.models_sd,Table E.4,0.5477225575051661,sd,0.55
+claim_ratings.claim6.models_sd,Table E.4,0.5477225575051661,sd,0.55
+claim_ratings.expert_medium,Section 6.1,3,claims,three
+claim_ratings.expert_weak,Section 6.1,3,claims,three
+claim_ratings.n_claims,Section 5.3; Section 6.1,6,claims,six
+claim_ratings.n_models,Appendix E.3,5,raters,five
+claim_ratings.tally.above,Section 5.3,18,ratings,18
+claim_ratings.tally.below,Section 5.3,1,ratings,1
+claim_ratings.tally.equal,Section 5.3,11,ratings,11
+company_number.by_portal.cf.row_share,Table A.3,0.2369520951666488,share,23.7%
+company_number.by_portal.cf.value_share,Table A.3,0.2738542649621663,share,27.4%
+company_number.by_portal.fts.row_share,Table A.3,0.11296523195557603,share,11.3%
+company_number.by_portal.fts.value_share,Table A.3,0.13528286878314486,share,13.5%
+company_number.by_portal.pcs.row_share,Table A.3,0.0,share,0.0%
+company_number.by_portal.pcs.value_share,Table A.3,0.0,share,0.0%
+company_number.by_portal.sell2wales.row_share,Table A.3,0.0,share,0.0%
+company_number.by_portal.sell2wales.value_share,Table A.3,0.0,share,0.0%
+company_number.by_portal.ted.row_share,Table A.3,0.01388587546105446,share,1.4%
+company_number.by_portal.ted.value_share,Table A.3,0.14666381120739908,share,14.7%
+comparison.appf.fts2023_ends_abs,Appendix F,1543227658.88,GBP,£1.54bn
+comparison.appf.one_side_abs,Appendix F,4709735041.61,GBP,£4.71bn
+comparison.cause.census_place_two_verdicts,Table F.1,-115197140.67,GBP,−£115.2m
+comparison.cause.earlier_notice_end,Table F.1,-23273134.2,GBP,−£23.3m
+comparison.cause.euro,Table F.1,-138506717.82,GBP,−£138.5m
+comparison.cause.modifications,Table F.1,347450228.98,GBP,+£347.5m
+comparison.cause.one_side_rows_net,Section 5.3,29391904783.9,GBP,£29.39bn
+comparison.cause.regives,Table F.1,3251388888.88,GBP,+£3.25bn
+comparison.cause.restore_step,Table F.1,4707180197.52,GBP,+£4.71bn
+comparison.cause.vat,Table F.1,165821031.74,GBP,+£165.8m
+concentration.m_large_sample_size,Appendix C,30,draws,30
+concentration.m_small_sample_size,Appendix C,1,draws,1
+concentration.resamples,Appendix C,20000,draws,"20,000"
+consistency_checks.kappa_base.groups.N,Section 5.1; Figure 3,39769,groups,"39,769"
+consistency_checks.kappa_base.rows.N,Section 5.1; Section 5.4,130000,rows,"130,000"
+consistency_checks.net_amount.pa_rows_stock_value_is_net_over_integer,Appendix B.3,286,count,286
+consistency_checks.net_amount.pa_rows_value_and_net,Appendix B.3,293,count,293
+consistency_checks.reference_distributions.lognormal_1.5.own_kappa_mean_8,Table C.1,0.487630617947865,kappa,0.49
+consistency_checks.reference_distributions.lognormal_2.0.own_kappa_mean_8,Table C.1,0.6588730248098938,kappa,0.66
+consistency_checks.reference_distributions.lognormal_2.5.own_kappa_mean_8,Appendix C; Table C.1,0.7820596981327212,kappa,0.78
+consistency_checks.reference_distributions.lognormal_3.0.own_kappa_mean_8,Appendix C; Table C.1,0.8634141763963898,kappa,0.86
+consistency_checks.reference_distributions.pareto_2.own_kappa_mean_8,Table C.1,0.4870365738180391,kappa,0.49
+consistency_checks.reference_distributions.pareto_3.5.own_kappa_mean_8,Table C.1,0.2834648528610766,kappa,0.28
+consistency_checks.reference_distributions.pareto_3.own_kappa_mean_8,Table C.1,0.32483769504300797,kappa,0.32
+consistency_checks.reference_distributions.pareto_4.own_kappa_mean_8,Table C.1,0.2529929586399211,kappa,0.25
+consistency_checks.reference_distributions.pareto_5.own_kappa_mean_8,Table C.1,0.21392897569966965,kappa,0.21
+consistency_checks.reference_distributions.tpareto_1.5_1e4.own_kappa_mean_8,Table C.1,0.6476992129576423,kappa,0.65
+consistency_checks.terminations.stock_rows_term_date,Appendix B.3,172,count,172
+consistency_checks.terminations.stock_rows_term_date_on_or_before_asof,Appendix B.3,7,count,7
+correction_effect.groups_move,Appendix E.3,33,count,33
+correction_effect.stock_move_gbp,Appendix E.3,17853203886.94,GBP,£17.85bn
+cutoff.cf_gap.bound_missing_gbp,Section 4.1; Appendix A,18609273610.19,GBP,£18.61bn
+d5.company_buyers,Appendix D.4,6,count,6
+dates.class.month_end.rows,Appendix A,10283,rows,"10,283"
+dates.class.month_end.share,Appendix A,0.006308218144768403,share,0.6%
+dates.class.not_from_source.rows,Appendix A,24,rows,24
+dates.class.not_from_source.share,Appendix A,0.00012884921985577898,share,0.013%
+dates.class.rule_based.rows,Appendix A,4618,rows,"4,618"
+dates.class.rule_based.share,Appendix A,0.010693067069433411,share,1.1%
+dates.class.source.rows,Appendix A,326330,rows,"326,330"
+dates.class.source.share,Section 5.3; Appendix A,0.9828698655659425,share,98.3%
+decision_test.eligible_groups,Section 5.4; Appendix E.6,39769,groups,"39,769"
+decision_test.grid.cells,Section 5.4; Appendix E.6,6561,cells,"6,561"
+decision_test.grid.cells_differing,Section 5.4; Appendix E.6,2187,cells,"2,187"
+decision_test.grid.strong_level_1,Appendix E.6,0.05,share,5%
+decision_test.grid.strong_level_2,Appendix E.6,0.1,share,10%
+decision_test.grid.strong_level_3,Appendix E.6,0.2,share,20%
+decision_test.main.class.medium,Section 5.4; Appendix E.6,495,groups,495
+decision_test.main.class.strong,Section 5.4; Appendix E.6,2437,groups,"2,437"
+decision_test.main.class.weak,Section 5.4; Appendix E.6,36833,groups,"36,833"
+decision_test.main.n_10.m_2n.r3_not_in_r1,Section 5.4,1,groups,one
+decision_test.main.n_10.m_all.value_added_vs_r1,Appendix E.6,1521.875,GBP,"£1,522"
+decision_test.main.n_10.m_all.value_removed_vs_r1,Appendix E.6,630186941.901249,GBP,£0.63bn
+decision_test.main.n_20.m_2n.r3_not_in_r1,Section 5.4,4,groups,four
+decision_test.main.n_20.m_2n.r3_not_in_r2,Section 5.4,1,count,one
+decision_test.main.n_20.m_all.value_added_vs_r1,Appendix E.6,1292763066.7524905,GBP,£1.29bn
+decision_test.main.n_20.m_all.value_added_vs_r2,Appendix E.6,531687376.57605374,GBP,£531.7m
+decision_test.main.n_20.m_all.value_removed_vs_r1,Appendix E.6,2158455997.1222854,GBP,£2.16bn
+decision_test.main.n_20.m_all.value_removed_vs_r2,Appendix E.6,603382301.1664184,GBP,£603.4m
+decision_test.main_strong_cutoff.link_value,Appendix E.6,0.05,share,5%
+decision_test.main_strong_cutoff.three_components,Appendix E.6,0.1,share,10%
+decision_test.material.n_10.m_2n.class.weak,Section 5.4; Section 6.1; Appendix E.6,19,groups,19
+decision_test.material.n_10.m_2n.groups,Section 5.4; Appendix E.6,20,groups,20
+decision_test.material.n_10.m_2n.size,Section 6.1,20,groups,20
+decision_test.material.n_20.m_2n.class.weak,Section 5.4; Appendix E.6,39,groups,39
+decision_test.material.n_20.m_2n.groups,Section 5.4; Appendix E.6,40,groups,40
+decision_test.no_iv.grid.cells,Appendix E.6,729,cells,729
+decision_test.no_iv.main.class.medium,Section 5.4; Appendix E.6,3542,groups,"3,542"
+decision_test.no_iv.main.class.strong,Section 5.4; Appendix E.6,20615,groups,"20,615"
+decision_test.no_iv.main.class.weak,Section 5.4; Appendix E.6,15608,groups,"15,608"
+decision_test.no_iv.n_10.m_2n.mat_class.medium,Appendix E.6,10,groups,10
+decision_test.no_iv.n_10.m_2n.mat_class.strong,Appendix E.6,6,groups,6
+decision_test.no_iv.n_10.m_2n.mat_class.weak,Appendix E.6,4,groups,4
+decision_test.no_iv.n_10.m_2n.vs_R2.n_added,Section 5.4; Section 6.3; Section 7; Appendix E.6,3,groups,3
+decision_test.no_iv.n_20.m_2n.mat_class.medium,Appendix E.6,17,groups,17
+decision_test.no_iv.n_20.m_2n.mat_class.strong,Appendix E.6,14,groups,14
+decision_test.no_iv.n_20.m_2n.mat_class.weak,Appendix E.6,9,groups,9
+decision_test.no_iv.n_20.m_2n.vs_R2.n_added,Section 5.4; Appendix E.6,6,groups,6
+decision_test.nrs_rank.cautionary_rule_all_groups,Section 5.4; Appendix E.6,70,rank,70th
+decision_test.nrs_rank.groups_known_by_day_before_inclusive_rule,Appendix E.6,37831,groups,"37,831"
+decision_test.nrs_rank.groups_known_by_day_before_strict_rule,Appendix E.6,37534,groups,"37,534"
+decision_test.nrs_rank.highest_plausible_value_rule,Section 5.4; Appendix E.6,76,rank,76th
+decision_test.nrs_rank.value_per_year_rule,Section 5.4; Appendix E.6,65,rank,65th
+decision_test.nrs_rank_all_groups.cautionary_rule_all_groups,Appendix E.6,74,rank,74th
+decision_test.nrs_rank_all_groups.highest_plausible_value_rule,Appendix E.6,80,rank,80th
+decision_test.nrs_rank_all_groups.value_per_year_rule,Appendix E.6,67,rank,67th
+decision_test.res.L.name_only_value_share_all,Section 5.4,0.8024094060677698,share,80.2%
+decision_test.selection_size_large,Appendix E.6,20,groups,20
+decision_test.selection_size_small,Appendix E.6,10,groups,10
+decision_test.top_group.rank_highest_plausible_value_rule,Appendix E.6,4,rank,4th
+decision_test.top_group.value_high_gbp,Appendix E.6,1060700757.58,gbp,£1.06bn
+decision_test.without_identifier.r3_vs_r2_selection_10_stated,Appendix E.6,3,groups,3
+decision_test.without_identifier.r3_vs_r2_selection_20_registered,Appendix E.6,6,groups,6
+decision_test.without_identifier.r3_vs_r2_selection_20_stated,Appendix E.6,7,groups,7
+decision_test.wording.live_rows_dated_control,Section 5.4,394,rows,394
+dedupe_check.within.pairs,Appendix B.1; Table B.2,60,count,60
+dedupe_check.within.same,Appendix B.1,54,pairs,54
+dedupe_check.within.separate,Appendix B.1,6,count,6
+drawn_pages.rule4.other_pages_not_data_value,Appendix B.1,1,count,1
+f.claim2.merged.common,Section 5.3; Section 6.4; Appendix F,53,count,53
+f.claim2.merged.common_other,Appendix F,16,count,16
+f.claim2.merged.common_same_status,Appendix F,37,count,37
+f.claim2.merged.only_ours,Appendix F,39,count,39
+f.claim2.merged.only_theirs,Appendix F,4,count,four
+f.claim2.merged.theirs_groups_merged,Section 5.3; Appendix F,57,count,57
+f.claim6.carillion.rel,Appendix F,0.09575099850986413,share,9.6%
+f1.a_later_modification_giving_back_a_value_that_the_judged_cor.contracts,Table F.1,2,contracts,2
+f1.ends_taken_from_earlier_notices.contracts,Table F.1,215,contracts,215
+f1.euro_conversion.contracts,Table F.1,91,contracts,91
+f1.large_values_the_readers_judged_the_contract_s_own_but_our_r.contracts,Table F.1,20,contracts,20
+f1.modifications_not_traced.contracts,Table F.1,23,contracts,23
+f1.one_framework_place_carrying_two_verdicts.contracts,Table F.1,14,contracts,14
+f1.other_matched_supplier_contracts.contracts,Table F.1,3825,contracts,"3,825"
+f1.shared_values_counted_across_the_whole_procedure_which_the_s.contracts,Table F.1,2066,contracts,"2,066"
+f1.supplier_contracts_held_by_one_side_alone_net.contracts,Table F.1,11701,contracts,"11,701"
+f1.values_our_rules_keep_that_the_specification_removed_as_fram.contracts,Table F.1,16464,contracts,"16,464"
+f1.values_with_vat.contracts,Table F.1,1152,contracts,"1,152"
+failure_cases.carillion.high_speed_two_lots_outside_main_line,Appendix D.4; Table D.5,2,rows,2 | two
+failure_cases.carillion.main_line.contracts_without_value,Appendix D.2; Appendix D.4,21,rows,21
+failure_cases.carillion.own_rows,Appendix D.4,34,rows,Thirty-four
+failure_cases.selection.failures_considered,Section 5.5; Appendix D.1,15,failures,15
+failure_cases.selection.failures_meeting_the_case_rule,Section 5.5,3,failures,3
+failure_cases_full_record.alternatives_per_case,Appendix D.2,18,alternatives,18
+failure_cases_full_record.companies_meeting_case_rule,Appendix D.1,4,companies,Four
+failure_cases_full_record.isg.alternatives_with_value,Appendix D.2,16,alternatives,16
+failure_cases_full_record.isg.contracts_tied_by_exact_legal_name,Appendix D.1,6,contracts,6
+failure_cases_full_record.isg.contracts_with_assumed_end,Appendix D.2,1,contracts,1
+failure_cases_full_record.isg.contracts_with_value,Section 5.5; Appendix D.1; Appendix F,13,contracts,13
+failure_cases_full_record.isg.contracts_with_value_each_possible_copy_once,Appendix D.2,12,contracts,12
+failure_cases_full_record.isg.contracts_without_value,Appendix D.2,36,contracts,36
+failure_cases_full_record.isg.contracts_without_value_dated_on_failure_day,Appendix D.2,1,contracts,One
+failure_cases_full_record.isg.possible_copy_pair_contracts,Appendix D.2,2,contracts,two
+failure_cases_full_record.isg.remaining_value,Section 5.5; Appendix F,194607886.75,GBP,£194.6m
+failure_cases_full_record.isg.remaining_value_each_possible_copy_once,Appendix D.2,178957331.19,GBP,£179.0m
+failure_cases_full_record.nrs.contracts_tied_by_legal_name_nottingham_rehab,Appendix D.1,17,contracts,17
+failure_cases_full_record.nrs.contracts_tied_by_legal_name_nrs_healthcare_limited,Appendix D.1,1,contracts,1
+failure_cases_full_record.nrs.contracts_tied_by_name,Section 4.3; Appendix D.1,26,contracts,26
+failure_cases_full_record.nrs.contracts_tied_by_trading_name,Appendix D.1,8,contracts,8
+failure_cases_full_record.nrs.contracts_with_assumed_end,Appendix D.2,6,contracts,6
+failure_cases_full_record.nrs.contracts_with_value,Section 4.3; Section 5.5; Appendix D.1,31,contracts,31
+failure_cases_full_record.nrs.contracts_with_value_each_possible_copy_once,Appendix D.2,29,contracts,29
+failure_cases_full_record.nrs.contracts_without_value,Appendix D.2,69,contracts,69
+failure_cases_full_record.nrs.herefordshire_share_of_remaining_value,Section 5.5,0.020466593439634723,share,2.0%
+failure_cases_full_record.nrs.outside_case_record_remaining_value,Section 5.5; Appendix D.3,7188277.78,GBP,£7.2m
+failure_cases_full_record.nrs.outside_case_records_with_value,Section 5.5,1,records,one
+failure_cases_full_record.nrs.possible_copy_pairs,Appendix D.2,2,pairs,Two
+failure_cases_full_record.nrs.remaining_value,Section 5.5; Appendix F,443351976.32,GBP,£443.4m
+failure_cases_full_record.nrs.remaining_value_each_possible_copy_once,Appendix D.2,387315044.75,GBP,£387.3m
+failure_cases_full_record.nrs.remaining_value_tied_by_trading_name,Appendix D.1,278695407.91,GBP,£278.7m
+figure2.other_lines,Figure 2,84,lines,84
+footprint.after_stock_date_left_out.groups,Section 5.2,89,groups,89
+footprint_count.knife.count,Section 5.2,15,groups,Fifteen
+frame_checks.derived.case_by_case_copies.n,Table B.2,35,rows,35
+framework_award_check.ceiling_share,Appendix B.1,0.9123025287839712,share,91.2%
+framework_award_check.ceilings,Appendix B.1,21,count,21
+framework_award_check.read,Appendix B.1,30,count,30
+framework_flag.draws.left,Appendix E.5,26,contracts,26
+framework_flag.draws.partly,Appendix E.5,7,contracts,7
+framework_flag.draws.still_in,Appendix E.5,27,contracts,27
+framework_flag.sample_n,Appendix E.5; Table B.2,60,rows,60
+framework_flag_a.population.rows,Appendix E.5,1672,rows,"1,672"
+framework_flag_a.population.value,Appendix E.5,5941079930.44,GBP,£5.94bn
+framework_flag_b.population.rows,Section 5.1,1672,contracts,"1,672"
+framework_flag_ceiling_adjustment.value,Section 5.1; Appendix E.5,3564647958.26,GBP,£3.56bn
+framework_flag_ceiling_adjustment.value_hi,Section 5.1; Appendix E.5,4257773950.15,GBP,£4.26bn
+framework_flag_ceiling_adjustment.value_lo,Section 5.1; Appendix E.5,2772503967.54,GBP,£2.77bn
+framework_flag_check.agreement_rows,Appendix E.5,55,rows,55
+framework_flag_check.ceiling_share,Appendix E.5,0.6,share,0.60
+framework_flag_check.ceiling_share_hi,Appendix E.5,0.7167,share,0.72
+framework_flag_check.ceiling_share_lo,Appendix E.5,0.4667,share,0.47
+framework_flag_check.combined.cannot_tell,Appendix E.5,6,rows,6
+framework_flag_check.combined.ceiling,Section 5.1; Appendix E.5,36,rows,36
+framework_flag_check.combined.own,Appendix E.5,18,rows,18
+framework_flag_check.frame_rows,Appendix E.5,5521,rows,"5,521"
+framework_flag_check.frame_value,Appendix E.5,11984421933.18,GBP,£11.98bn
+framework_flags.not_clear_counted_as_ceilings.gbp,Appendix E.5,4158755951.31,gbp,£4.16bn
+framework_flags.not_clear_counted_as_ceilings.share,Appendix E.5,0.7,share,0.70
+group_match_check.agreed_cannot_tell,Section 6.4,5,contracts,5
+group_match_check.agreed_same_group,Section 6.4,53,contracts,53
+group_match_check.items,Section 6.4,60,contracts,60
+grouping.dated_control_groups,Appendix B.1,11,count,11
+grouping.rule13_merge_share,Appendix B.1,0.07084658230906483,share,7.1%
+grouping.split_share,Appendix B.1,0.0013052602117723398,share,0.1%
+headline_stock.in_force.best.live,Section 5.1,232543203886.94,GBP,£232.54bn
+headline_stock.in_force.best.rows,Section 6.4,341255,rows,"341,255"
+headline_stock.in_force.mech.live,Table B.1,438150576053.71,GBP,£438.15bn
+headline_stock.in_force.mech.rows,Table B.1,377788,rows,"377,788"
+hidden_share_bounds.alternatives.default_ends,Appendix D.2,3,ends,three
+hidden_share_bounds.alternatives.treatments_census_copies,Appendix D.2,1,treatments,one
+hidden_share_bounds.alternatives.treatments_of_copies,Appendix D.2,6,treatments,six
+hidden_share_bounds.alternatives.treatments_of_the_method_section,Appendix D.2,5,treatments,five
+hidden_share_bounds.carillion.alternatives_computed,Appendix D.2,9,alternatives,9
+hidden_share_bounds.carillion.strict_upper_max_over_alternatives,Appendix D.2,0.0,share,0
+hidden_share_bounds.isg.strict_ell,Appendix D.2,0.0,GBP,0
+hidden_share_bounds.isg.strict_upper,Section 5.5,0.0,share,0
+hidden_share_bounds.nrs.strict_lower_max_over_alternatives,Appendix D.2,0.0,share,0
+hidden_share_bounds.nrs.strict_u_gbp,Appendix D.2,45993.07,GBP,"£45,993"
+hidden_share_bounds.nrs.strict_upper,Section 5.5; Appendix D.2; Appendix E.3,0.00010373939696550724,share,0.01%
+hidden_share_bounds.nrs.upper_bound_inclusive_rule,Appendix D.2,0.0,share,0
+hidden_share_bounds.nrs.upper_bound_strict_rule,Appendix D.2,0.00010373939696550724,share,0.01%
+identical_records.back_n,Appendix B.1,44,contracts,44
+independent.cause.best.copy_keeper.gbp_about,Appendix F,-85735239.53,GBP,−£85.7m
+independent.cause.best.id_wording_gap.gbp,Appendix F,140555.58,GBP,"£140,556"
+independent.cause.best.row_match_total,Table F.1,-10321503972.29,GBP,−£10.32bn
+independent.cause.best.rule12_identical_earlier_notice.gbp,Appendix F,273885978.66,GBP,£273.9m
+independent.cause.best.rule12_identical_earlier_notice.rows,Appendix F,886,rows,886
+independent.cause.best.value_kept.gbp,Table F.1,-52960731692.95,GBP,−£52.96bn
+independent.cause.mech.fts2122_default_end_cells.gbp,Appendix F,14675963305.73,GBP,+£14.68bn
+independent.claim2.theirs,Section 5.3; Appendix F,58,groups,58
+independent.claim6.carillion.census_rows,Appendix D.4,78,rows,78
+independent.claim6.carillion.not_own_rows,Appendix D.4,44,rows,44
+independent.claim6.carillion.ours_T,Section 5.5; Appendix F; Table D.2,422518618.17,GBP,£422.5m
+independent.claim6.carillion.theirs_T,Appendix F,385597292.4,GBP,£385.6m
+independent.claim6.isg.theirs_T,Appendix F,45863.01,GBP,"£45,863"
+independent.claim6.nrs.theirs_T,Appendix F,252548058.9,GBP,£252.5m
+independent.compared_stock.mech.value.ours,Appendix F,254518537603.87003,GBP,£254.52bn
+independent.input_check.checksum_files,Appendix F,20110,files,"20,110"
+independent.input_check.inputs_n,Appendix F,2845,files,"2,845"
+independent.kappa.ours_mean,Section 5.3; Appendix F,0.8247189,kappa,0.82 | 0.825
+independent.kappa.ours_sd,Appendix C,0.021122,kappa,0.021
+independent.kappa.series_n,Appendix F,60,series,60
+independent.kappa.theirs_N,Appendix F,41562,groups,"41,562"
+independent.kappa.theirs_headline,Section 5.3; Appendix F,0.7826018,kappa,0.78 | 0.783
+independent.totals.best.value.theirs,Appendix F,222221699913.50537,GBP,£222.22bn
+independent.totals.mech.rows.ours,Appendix B.2,377788,rows,"377,788"
+independent.totals.mech.value.ours,Appendix B.2,438150576053.71,GBP,£438.15bn
+independent.totals.mech.value.theirs,Appendix F,447312171669.03406,GBP,£447.31bn
+kappa_100.max,Section 5.1; Appendix C,0.8657879929929921,ratio,0.87
+kappa_100.mean,Section 5.1; Appendix C; Appendix E.3,0.824718903107856,ratio,0.82 | 0.825
+kappa_100.min,Section 5.1; Appendix C,0.7737696734438346,ratio,0.77
+kappa_100.seeds,Appendix F,100,count,100
+kappa_checks.stock_frame.boot_exact_m1.hi,Appendix C,0.8497332451445475,ratio,0.85
+kappa_checks.stock_frame.boot_exact_m1.lo,Appendix C,0.8042171641161046,ratio,0.80
+kappa_checks.stock_frame.kappa_m1_exact_same_m_30,Appendix C,0.8350993901213484,ratio,0.84
+kappa_checks.stock_frame.top_50.hill_se,Appendix C,0.19345513164728487,ratio,0.193
+kappa_checks.stock_frame.top_50.hill_survival_index,Appendix C,1.367934354431314,ratio,1.37
+kappa_checks.stock_frame.top_50.k,Appendix C,50,groups,50
+kappa_checks.stock_frame.top_5pct.hill_se,Appendix C,0.01757770585015624,ratio,0.018
+kappa_checks.stock_frame.top_5pct.hill_survival_index,Appendix C,0.783934150765696,ratio,0.78
+kappa_checks.stock_frame.top_5pct.k,Appendix C,1989,groups,"1,989"
+kappa_rows_100.line_alpha3,Appendix C,0.32458080286829416,kappa,0.32
+kappa_rows_100.line_alpha4,Appendix C,0.2528817773763171,kappa,0.25
+kappa_rows_100.max,Appendix C,0.8773720447546987,ratio,0.88
+kappa_rows_100.mean,Appendix C,0.8213305856377211,ratio,0.82
+kappa_rows_100.min,Appendix C,0.7432406609702329,ratio,0.74
+kappa_spread.eight_run_spread.max,Appendix C,0.011648523501372576,ratio,0.012
+kappa_spread.eight_run_spread.pareto_max,Appendix C,0.005578845902677543,ratio,0.006
+kappa_spread.eight_run_spread.pareto_plain_max,Appendix C,0.003375434137478761,ratio,0.003
+largest_awards.p75_only_1bn,Appendix B.1,1,awards,one
+limitation_checks.benford.mad_all,Appendix A,0.00222,MAD,0.0022
+limitation_checks.benford.mad_ted,Appendix A,0.02265,MAD,0.0226
+limitation_checks.cf_identical.all.surplus_gbp,Appendix B.1,425586295.96,GBP,£425.6m
+limitation_checks.cpv_45.share_pct,Section 6.4,18.5306,%,18.5%
+limitation_checks.kappa_variants.mean_hi,Section 5.1; Appendix C,0.8465647113364554,kappa,0.85
+limitation_checks.kappa_variants.mean_lo,Section 5.1; Appendix C,0.824718903107856,kappa,0.82
+limitation_checks.kappa_variants.min_margin_above_alpha3,Appendix C,0.4315931061477627,kappa,0.43
+limitation_checks.round.to_1m.row_share_pct,Section 6.4,2.8469,%,2.8%
+limitation_checks.round.to_1m.value_share_pct,Section 6.4,44.2821,%,44.3%
+limitation_checks.sample.row_10.ratio,Section 6.4; Appendix E.4,1.8006025746442809,ratio,1.8
+limitation_checks.sample.row_14.max_overstatement_gbp,Section 6.4,949445178.01,GBP,£949m
+limitation_checks.sample.row_8.remaining_gbp,Section 6.4,1263887437.17,GBP,£1.26bn
+list_status_readers.ls_all.groups,Section 4.4,92,count,92
+list_status_readers.two_blind_readers,Section 4.4,71,count,71
+list_status_readers.two_readers_on_a_list,Section 4.4,5,count,5
+measures.coverage.range.rows,Appendix B.2,305,contracts,305
+measures.coverage.rule15.suppliers,Appendix B.1,14,count,14
+measures.data_check.classA.contracts,Appendix A,130,contracts,130
+measures.data_check.classA.remaining_median,Appendix A,8190023.8,GBP,£8.2m
+measures.framework_rule.buyer_type_changes.type_differs,Appendix B.1,1513,contracts,"1,513"
+measures.framework_rule.joint_venture_split.records,Appendix B.1,1352,contracts,"1,352"
+measures.framework_rule.joint_venture_split.remaining,Appendix B.1,1275049624.14,GBP,£1.28bn
+measures_rest.a.awards_at_1bn.records_differing,Appendix B.1,316,count,316
+measures_rest.a.repeated_values.value_moved,Appendix B.1,2034964398.18,GBP,£2.03bn
+measures_rest.c.cf_award_months.cf_award_month_after_publication_month,Appendix A,4014,contracts,"4,014"
+measures_rest.c.cf_award_months.cf_award_month_before_publication_month,Appendix A,11208,contracts,"11,208"
+mech.value,Section 5.1,438150576053.71,GBP,£438.15bn
+named.atos_nest.remaining,Appendix B.1,826622843.0566968,GBP,£827m
+named.boxer_occar.remaining,Appendix B.1,7100657054.206973,GBP,£7.10bn
+named.boxer_occar.value,Appendix B.1,11500000000.0,GBP,£11.5bn
+named.gxo_scc.value,Appendix B.1,4200000000.0,GBP,£4.2bn
+nrs.main.bodies,Appendix E.1,23,bodies,23
+nrs.main.value_per_year,Appendix E.1,201183837.42,GBP,£201.2m
+nrs_case.hereford.awards,Section 5.5,2,awards,Two
+nrs_case.late_value_with_records_outside_case_gbp,Appendix D.3,0.0,GBP,0
+nrs_councils.confirmed,Section 5.5; Appendix D.3,38,count,38
+nrs_councils.hereford_pair.remaining_2025_07_31,Section 5.5,9073904.653443422,GBP,£9.1m
+nrs_councils.probable,Appendix D.3,1,count,1
+nrs_councils.resolved_by_wider_match,Section 5.5,6,councils,6
+nrs_councils.strict_not_found,Section 5.5,10,councils,10
+nrs_councils.strict_own_contract,Section 5.5; Appendix E.3,10,councils,10
+nrs_councils.uncertain,Appendix D.3,4,count,4
+nrs_councils.wider_own_contract,Section 5.5,16,councils,16
+nrs_councils_ambiguous,Section 5.5,17,councils,17
+nrsref.spot_checked,Section 5.5; Appendix D.3,16,authorities,16
+one_group_moved.on_list_minus_1,Appendix E.1,25,groups,25
+one_group_moved.on_neither_plus_1,Section 5.2; Appendix E.1,67,groups,67
+paper.assumption_share_inferred_date.best,Section 5.3,0.017130134434057594,share,1.7%
+paper.assumption_share_stem_value.best,Section 5.3; Section 5.4,0.8663934045516444,share,86.6%
+paper.cal_project.alpha_3.5.boot,Appendix C,200,count,200
+paper.cal_project.alpha_3.5.line3_used,Section 5.1; Appendix C,0.32379520582348775,kappa,0.32
+paper.cal_project.alpha_3.5.line4_used,Appendix C,0.2541446002331186,kappa,0.25
+paper.cal_project.alpha_3.5.median_estimate,Appendix C,0.28235142233570676,kappa,0.28
+paper.cal_project.alpha_3.5.n,Appendix C,39769,groups,"39,769"
+paper.cal_project.alpha_3.5.own_kappa,Appendix C,0.2834648528610766,kappa,0.28
+paper.cal_project.alpha_3.5.p05_estimate,Appendix C,0.25849250460765205,kappa,0.26
+paper.cal_project.alpha_3.5.p95_estimate,Appendix C,0.30481600371322803,kappa,0.30
+paper.cal_project.alpha_3.5.reps,Appendix C,300,count,300
+paper.cal_project.alpha_5.0.median_estimate,Appendix C,0.21422487991032502,kappa,0.21
+paper.cal_project.alpha_5.0.own_kappa,Appendix C,0.21392897569966965,kappa,0.21
+paper.cal_project.alpha_5.0.p05_estimate,Appendix C,0.19359235515875442,kappa,0.19
+paper.cal_project.alpha_5.0.p95_estimate,Appendix C,0.23201111034875468,kappa,0.23
+paper.catchup_day_zero.best.date_rule_inclusive,Section 5.5; Appendix B.4,0.9600164145174082,share,96.0%
+paper.catchup_day_zero.best.date_rule_strict,Section 5.5; Appendix B.4,0.9539147818150783,share,95.4%
+paper.catchup_one_year.best.date_rule_inclusive,Section 5.5; Appendix B.4,0.9874975772693438,share,98.7%
+paper.catchup_one_year.best.date_rule_strict,Section 5.5; Appendix B.4,0.9810605099047198,share,98.1%
+paper.company_number.all_rows.row_share,Appendix A; Table A.3,0.1238751080570248,share,12.4%
+paper.company_number.all_rows.value_share,Appendix A; Table A.3,0.1975905939322294,share,19.8%
+paper.company_number.dated_ownership.rows,Section 6.4; Appendix B.1,810,rows,810
+paper.company_number.dated_ownership.value_share,Section 6.4; Appendix B.1,0.061430844909215986,share,6.1%
+paper.end_alt_high_total.best,Section 5.1; Appendix E.3,243982012693.93,GBP,£243.98bn
+paper.end_alt_low_total.best,Section 5.1; Appendix E.3,212173469005.09,GBP,£212.17bn
+paper.field_share.rows,Section 5.1,341255,rows,"341,255"
+paper.footprint_groups.best,Section 5.2; Section 5.3; Section 6.4; Section 7; Appendix E.1; Appendix E.2; Appendix E.3; Appendix F; Figure 4,92,groups,92
+paper.footprint_groups_low_value.best,Section 5.2,150,groups,150
+paper.footprint_groups_more_bodies.best,Section 5.2,60,groups,60
+paper.footprint_offlist.best,Section 5.2; Section 7; Appendix E.3,66,groups,66
+paper.footprint_onlist.best,Section 5.2; Appendix A,26,groups,26
+paper.kappa_alts_range.mean_max,Appendix C,0.8410268156274269,ratio,0.84
+paper.kappa_alts_range.mean_min,Appendix C,0.8247262629823796,ratio,0.82
+paper.kappa_alts_range.seed_max,Appendix C,0.8985205414106965,ratio,0.90
+paper.kappa_alts_range.seed_min,Appendix C,0.7532045907419433,ratio,0.75
+paper.kappa_rows_point.N,Appendix C,130000,rows,"130,000"
+paper.nrs_councils_consortium,Section 5.5,6,councils,6
+paper.nrs_councils_listed,Section 5.5; Appendix D.3; Appendix E.3; Table D.3,43,councils,43
+paper.top_percentile_share.best,Section 5.1; Appendix C,0.6855961194411891,share,68.6%
+paper.top_percentile_share.best.groups,Section 5.1; Appendix C,398,groups,398
+paper.top_ten_share.best,Section 5.1,0.15561328430478305,share,15.6%
+placement.footprint.groups_all_30_alternatives,Section 5.2,110,groups,110
+placement.repeated_values_check.n,Appendix B.1,60,cases,60
+placement.repeated_values_check.same,Appendix B.1,38,cases,38
+public_body.lines.gbp,Appendix B.2,93785533371.45,GBP,£93.79bn
+public_body.lines.rows,Appendix B.2,3789,count,"3,789"
+public_body.lines.share,Appendix B.2,0.2873958761933669,share,28.7%
+range.placeholder_rows,Appendix B.2,35,contracts,35
+range.top,Appendix B.2,405556519713.87,GBP,£405.56bn
+rating_sheet.claim2.groups_not_judged,Appendix E.3,20,groups,20
+rating_sheet.claim2.groups_on_neither_list,Appendix E.3,19,groups,19
+rating_sheet.claim4.assumption_share,Appendix E.3,0.96,share,96.0%
+rating_sheet.claim5.councils_matched,Appendix E.3,8,councils,8
+rating_sheet.claim6.upper_bound,Appendix E.3,0,share,0
+rating_sheet.figures,Appendix E.3,44,rows,44
+rating_sheet.groups,Appendix E.3,59,groups,59
+rating_sheet.kappa,Appendix E.3,0.8139911798825026,kappa,0.814
+rating_sheet.kappa_N,Appendix E.3,41383,groups,"41,383"
+rating_sheet.rows,Appendix E.3,364266,contracts,"364,266"
+rating_sheet.value_gbp,Appendix E.3,214686736890.57,GBP,£214.69bn
+readers.defence_pages,Appendix B.1,12,count,12
+readers.other_pages,Appendix B.1,8,count,8
+readers.other_showing_data_value,Appendix B.1,7,count,7
+removal_after.earlier_notice_candidates,Appendix B.1,21,count,21
+rule13.member_groups,Appendix B.1,33,count,33
+rule13.sets,Appendix B.1,14,count,14
+rule15.remaining,Appendix B.1; Appendix B.2,402780416.15,GBP,£402.8m
+rule15.rows,Appendix B.2,106,count,106
+rule2.read.notices,Appendix B.1,13,count,13
+rule2.remaining,Appendix B.1,4468443986.54455,GBP,£4.47bn
+rule2.rows,Appendix B.1,8454,count,"8,454"
+rule2.utilities.remaining,Appendix B.1,3032880574.2148104,GBP,£3.03bn
+rule3.read.notices,Appendix B.1,75,count,75
+rule3.read.out_of_force,Appendix B.1,42,count,42
+rule4.defence.bridge_contracts,Section 5.3,105,count,105
+rule4.defence.bridge_rows_touched,Section 5.3; Appendix B.1,106,count,106
+rule4.defence.product_range_top,Section 5.3,8562579947.97,GBP,£8.56bn
+rule7.sample.separate_value_gbp,Appendix B.1,3685.4,GBP,"£3,685"
+rule7.sample.value_gbp,Appendix B.1,301029871.13,GBP,£301m
+rule_texts.appendix_a.cf_known_after_earliest,Appendix A,10,contracts,10
+rule_texts.appendix_a.first_part_unconfirmed,Appendix A,262,contracts,262
+rule_texts.appendix_a.fts_notices_before_2024,Appendix A,4,notices,four
+rule_texts.appendix_a.near_numbers,Appendix A,290,numbers,290
+rule_texts.appendix_a.near_ratio,Appendix A,0.85,ratio,0.85
+rule_texts.appendix_a.near_records,Appendix A,404,contracts,404
+rule_texts.appendix_a.numbers,Appendix A,12830,numbers,"12,830"
+rule_texts.decision_test.unclassified_groups,Section 5.4; Appendix E.6,4,groups,4
+rule_texts.errors.went_entering_rows,Appendix A,4508,rows,"4,508"
+rule_texts.errors.went_entering_rows_not_classA,Appendix A,4378,rows,"4,378"
+rule_texts.errors.went_minus_stock_rows,Appendix A,4479,rows,"4,479"
+rule_texts.inclusive_one_day_brackets,Section 4.3; Appendix B.1,24,rows,24
+rule_texts.rule10.isg_group_published_end,Appendix B.1,11,contracts,11
+rule_texts.rule10.isg_group_records_with_value,Appendix B.1,12,contracts,12
+rule_texts.rule10.isg_group_value_gbp,Appendix B.1,96177892.79,GBP,£96.2m
+rule_texts.rule10.two_readers_award_rows,Appendix B.1,1,contracts,One
+rule_texts.rule12.agents,Appendix B.1,10,names,10
+rule_texts.rule12.copy50_copy_outcomes,Appendix B.1,47,pairs,47
+rule_texts.rule12.copy50_not_settled,Appendix B.1,2,pairs,2
+rule_texts.rule12.copy50_one_removed,Appendix B.1,46,pairs,46
+rule_texts.rule12.copy50_pairs,Appendix B.1,50,pairs,50
+rule_texts.rule12.pairs_spelling,Appendix B.1; Appendix B.3; Appendix B.6,19,pairs,19
+rule_texts.rule12.pairs_spelling_value,Appendix B.1,14352467.12,GBP,£14.4m
+rule_texts.rule13.groups_unchecked,Appendix B.1,30,groups,30
+rule_texts.rule13.groups_unchecked_share,Appendix B.1,0.07340933863962644,share,7.3%
+rule_texts.rule13.listed_entry_notices_beside_member,Appendix B.1,4,notices,4
+rule_texts.rule14.central_list,Appendix B.1,14,bodies,14
+rule_texts.rule14.changed_contracts,Appendix B.1,1776,contracts,"1,776"
+rule_texts.rule14.changed_names,Appendix B.1,79,names,79
+rule_texts.rule14.gigabit_buyer_contracts,Appendix B.1,11,contracts,11
+rule_texts.rule14.kept_contracts,Appendix B.1,1,contracts,one
+rule_texts.rule14.replacements_that_are_contract_titles,Appendix B.1,4,contracts,4
+rule_texts.rule15.university_contracts,Appendix B.1,11,contracts,11
+rule_texts.rule15.university_value,Appendix B.1,12372720.0,GBP,£12.4m
+rule_texts.rule17.petition_date_companies,Appendix B.1,2,companies,two
+rule_texts.rule18.awards_published_1bn_no_two,Appendix B.1,2,awards,Two | two
+rule_texts.rule18.awards_value_above_1bn,Appendix B.1,27,awards,27
+rule_texts.rule18.band_frame,Appendix B.1,333,contracts,333
+rule_texts.rule18.end_p25_differs_from_stated,Appendix B.1,66,contracts,66
+rule_texts.rule18.end_p25_differs_from_stated_value_gbp,Appendix B.1,1079969678.77,GBP,£1.08bn
+rule_texts.rule18.end_p25_differs_from_stated_with_value,Appendix B.1,19,contracts,19
+rule_texts.rule18.end_p75_differs_from_stated,Appendix B.1,9,contracts,9
+rule_texts.rule18.end_p75_differs_from_stated_value_gbp,Appendix B.1,299501388.89,GBP,£0.30bn
+rule_texts.rule18.end_p75_differs_from_stated_with_value,Appendix B.1,3,contracts,3
+rule_texts.rule18.judged_award_copies_kept,Appendix B.1; Appendix B.2,9,contracts,9
+rule_texts.rule18.stated_end_contracts,Appendix B.1,110,contracts,110
+rule_texts.rule18.verdicts_rule10_later_notice,Appendix B.1,3,contracts,3
+rule_texts.rule18.verdicts_rule4_defence,Appendix B.1,3,awards,3
+rule_texts.rule19.alias_not_shown,Appendix B.1,2,numbers,2
+rule_texts.rule19.alias_numbers,Appendix B.1,107,numbers,107
+rule_texts.rule19.alias_owned,Appendix B.1,95,numbers,95
+rule_texts.rule19.alias_sold_or_dissolved,Appendix B.1,10,numbers,10
+rule_texts.rule2.no_value_transparency,Appendix B.1,476,contracts,476
+rule_texts.rule4.ted_pound_figure_rows,Appendix B.1,1,contracts,One
+rule_texts.rule6.calloffs_unclear,Appendix B.1,13,awards,13
+rule_texts.went_entered_rows_taken_out_again,Appendix A,29,contracts,29
+separate_implementation.nrs.contracts_with_stock_dates,Appendix F,2,pairs,two
+separate_implementation.nrs.contracts_without_value_on_its_side,Appendix F,3,pairs,Three
+separate_implementation.nrs.our_total_above_theirs,Appendix F,0.7555152798083522,share,75.6%
+single_company_groups.single_entity_groups,Appendix E.6,35748,count,"35,748"
+single_company_groups.single_entity_score_1,Appendix E.6,31899,count,"31,899"
+stated_ends.counted_missing_end.contracts,Appendix E.6,691,contracts,691
+stated_ends.counted_missing_end.value_gbp,Appendix E.6,8452876758.39,GBP,£8.45bn
+stock_and_cases.a.first_step.rows,Appendix B.2,369357,rows,"369,357"
+strict.of_92_keep_footprint,Section 5.2; Appendix E.2,27,groups,27
+strict.of_92_keep_footprint.on_neither,Section 5.2; Appendix E.2,11,groups,11
+strict.passing,Appendix E.2,28,groups,28
+strict.passing.on_neither,Appendix E.2,12,groups,12
+table_d2.carillion.rows_with_value,Section 5.5; Appendix D.4; Table D.2,11,rows,11
+table_d4.contracts,Appendix D.1,11,count,11
+unconfirmed_valid.n,Appendix A,7181,rows,"7,181"
+unconfirmed_valid.not_looked_up.n,Appendix A,5864,rows,"5,864"
+unconfirmed_valid.share_of_stock_live,Appendix A,0.023955174484376784,share,2.4%
+upper_bound.confirmed_row_share,Appendix A,0.13999208802801424,share,14.0%
+upper_bound.confirmed_value_share,Appendix A,0.216700685967335,share,21.7%
+validation.binomial_interval_level,Section 5.3; Appendix E.4,0.95,share,95%
+validation.bootstrap.resamples,Appendix E.4,10000,count,"10,000"
+validation.dps_reading.changed_among_14,Appendix E.4,1,count,one
+validation.dps_reading.share,Appendix E.4,0.14285714285714285,share,14.3%
+validation.main.ht_share,Appendix E.4,0.07346761894937005,share,7.3%
+validation.main.rows_differing,Section 5.3; Appendix E.4,1,rows,1 | one | One
+validation.main.share,Section 5.3; Appendix E.4,0.07142857142857142,share,7.1%
+validation.main.share_hi,Section 5.3; Appendix E.4,0.21428571428571427,share,21.4%
+validation.main.share_lo,Section 5.3; Appendix E.4,0.0,share,0%
+validation.n_rows,Section 4.7; Section 5.3; Appendix E.4,14,rows,14
+validation.rows,Appendix E.4,26,contracts,26
+validation.stock_date_among_14,Appendix E.4,3,contracts,3
+verdicts.random_check_100m.changed,Appendix B.1,11,contracts,11
+verdicts.random_check_100m.drawn,Appendix B.1,60,contracts,60
+whole_million.base_rows,Section 6.4,130000,count,"130,000"

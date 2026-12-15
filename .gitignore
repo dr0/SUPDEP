@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+fetch_report.csv
+verify_report.csv
+*.key
+*.pem
+*service-account*.json

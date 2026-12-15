@@ -1,0 +1,8 @@
+item,record,key,notice,published_gbp,remaining_gbp,letters,value1_gbp,value2_gbp,same_figure,within_1pct_not_same,start1,end1,start2,end2,dates_within_31,outcome,value_gbp,end_used,pair_question
+N01,A,fts2023:174,ocds-h6vhtk-02b402,1634221030,583326118,a/a,1634221030.27,1634221030.27,True,False,2023-01-17,,2023-01-17,,True,own value,1634221030.27,,
+N02,A,first_part_cf_fts_ted:104062,ocds-h6vhtk-03128f,1307000000,842388356,a/a,1307000000.0,1307000000.0,True,False,2024-02-28,,2024-02-28,,True,own value,1307000000.0,,
+N03,A,first_part_cf_fts_ted:3139,ocds-b5fd17-7dfad696-628a-48c9-adcd-33a47b7dfa11,1056052696,492882442,a/a,1056052696.0,1056052696.0,True,False,2020-04-01,2030-03-31,2020-04-01,2030-03-31,True,own value,1056052696.0,2030-03-31,
+P01,A,first_part_cf_fts_ted:42392,ocds-b5fd17-2c99abd8-95fb-48de-9b37-c277fc9868b6,1561919689,554160547,a/a,1561919689.0,1561919689.0,True,False,2023-01-01,2026-12-31,2023-01-01,2026-12-31,True,own value,1561919689.0,2026-12-31,"one contract, keep A"
+P01,B,fts2122:47056,ocds-h6vhtk-030d0f,1561919689,131244641,a/c,1561919689.0,,False,False,,2026-12-31,,2026-12-31,True,no value (letters differ),,2026-12-31,"one contract, keep A"
+P02,A,first_part_cf_fts_ted:8370,ocds-b5fd17-28f18ec8-a1ef-4c00-b302-522d3cece699,1500000000,826622843,a/a,1500000000.0,1500000000.0,True,False,2021-02-03,2031-02-02,2021-02-03,2031-02-02,True,own value,1500000000.0,2031-02-02,in force on 31 July 2025
+P02,B,fts2023:32615,ocds-h6vhtk-03d82e,1500000000,443835616,a/a,1500000000.0,1500000000.0,True,False,2023-06-21,,2023-06-21,,True,own value,1500000000.0,,in force on 31 July 2025

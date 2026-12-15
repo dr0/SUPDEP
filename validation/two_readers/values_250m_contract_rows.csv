@@ -1,0 +1,60 @@
+award,sample_id,batch,row,portal,ocid,award_id,lot_key,pre_value,remaining_if_restored,line,frame_start,frame_end
+N01,R01,first_part_cf_fts_ted,3980,Contracts Finder,ocds-b5fd17-1bfd0385-f67f-406a-9528-65a08608b06d,,default,8000000000.0,6844547881.442946,rule6_over_1bn_removed,2019-10-21,2059-10-20
+N02,R02,first_part_cf_fts_ted,26998,Contracts Finder,ocds-b5fd17-36472ee4-860f-41d9-bb2a-0f16f1e6bd97,,default,2000000000.0,760273972.6027398,rule6_over_1bn_removed,2023-02-07,2027-02-06
+N03,R03,first_part_cf_fts_ted,13190,Contracts Finder,ocds-b5fd17-3e24b8d0-da0e-43d7-9e3c-cd53acd7e3d3,,default,1600000000.0,869041095.890411,rule6_over_1bn_removed,2023-10-03,2027-10-02
+N04,R04,first_part_cf_fts_ted,20858,Contracts Finder,ocds-b5fd17-5760529a-1917-484b-b74b-530c21a8133e,,default,2000000000.0,1729355814.9589279,rule6_over_1bn_removed,2023-01-04,2042-01-03
+N05,R05,first_part_cf_fts_ted,34285,Contracts Finder,ocds-b5fd17-67975862-493d-437b-9397-64b7062aefb5,,default,51000000000.0,20085616438.356167,rule6_over_1bn_removed,2023-02-27,2027-02-26
+N06,R06,first_part_cf_fts_ted,10447,Contracts Finder,ocds-b5fd17-701ea8f5-c995-47c9-9614-a4a25144cb9b,,default,2000000000.0,1589209913.7340817,rule6_over_1bn_removed,2021-06-22,2041-06-20
+N07,R07,first_part_cf_fts_ted,28528,Contracts Finder,ocds-b5fd17-72547383-5284-482b-9ff6-7586c850a8f3,,default,2500000000.0,2242304743.126301,rule6_over_1bn_removed,2023-01-02,2047-12-31
+N08,R08,first_part_cf_fts_ted,34501,Contracts Finder,ocds-b5fd17-7306c227-84b3-460f-bb5f-cb08bccaae2a,,default,1305000000.0,576821917.8082192,rule6_over_1bn_removed,2023-11-28,2026-11-27
+N09,R09,first_part_cf_fts_ted,47747,Contracts Finder,ocds-b5fd17-7d10d13f-d5c4-445f-9f98-86a29dbe9ee2,,default,3000000000.0,641849529.7805643,rule6_over_1bn_removed,2022-11-01,2026-04-30
+N10,R10,first_part_cf_fts_ted,47886,Contracts Finder,ocds-b5fd17-8828ecdc-a125-441b-baaf-af9f34f3bbbb,,default,2000000000.0,1534866739.6860168,rule6_over_1bn_removed,2022-02-03,2037-02-02
+N11,R11,first_part_cf_fts_ted,7532,Contracts Finder,ocds-b5fd17-9bb9c867-2978-441a-856e-c5e1abf46b3d,,default,2500000000.0,2102409638.5542169,rule6_over_1bn_removed,2021-08-09,2046-08-08
+N12,R12,first_part_cf_fts_ted,1145,Contracts Finder,ocds-b5fd17-bf4b0f91-795f-40a9-8a71-9359ebd4be04,,default,2500000000.0,1652820887.3470879,rule6_over_1bn_removed,2020-07-01,2035-06-30
+N13,R13,first_part_cf_fts_ted,30475,Contracts Finder,ocds-b5fd17-c0a4f806-a03b-4c5d-8395-fc34fe384b34,,default,2000000000.0,817808219.1780822,rule6_over_1bn_removed,2023-03-21,2027-03-20
+N14,R14,first_part_cf_fts_ted,2672,Contracts Finder,ocds-b5fd17-c0efa464-ce58-44b9-a698-47d4cf95c242,,default,4000000000.0,2819277108.433735,rule6_over_1bn_removed,2018-03-15,2043-03-14
+N15,R15,first_part_cf_fts_ted,44621,Contracts Finder,ocds-b5fd17-c319d4f7-08fa-42b6-a9fd-72223ad9b0f2,,default,70000000000.0,17308219178.08219,rule6_over_1bn_removed,2022-07-28,2026-07-27
+N16,R16,first_part_cf_fts_ted,17263,Contracts Finder,ocds-b5fd17-cf33d8f6-08d0-43dc-9784-c434655dc7bc,,default,2000000000.0,1840102217.760336,rule6_over_1bn_removed,2023-03-08,2053-03-07
+N17,R17,first_part_cf_fts_ted,36519,Contracts Finder,ocds-b5fd17-d1072282-356a-4e26-a189-a8aa915f02d6,,default,2500000000.0,1082191780.8219178,rule6_over_1bn_removed,2023-04-25,2027-04-24
+N18,R18,first_part_cf_fts_ted,6424,Contracts Finder,ocds-b5fd17-d8d05e4f-ee45-408c-abac-faec4cd15cc6,,default,1500000000.0,826622843.0566968,rule6_over_1bn_removed,2021-02-03,2031-02-02
+N16,R19,first_part_cf_fts_ted,17536,Contracts Finder,ocds-b5fd17-dbc8f49c-c06d-4183-8ea7-8edc2f36502b,,default,2000000000.0,1840102217.760336,rule6_over_1bn_removed,2023-03-08,2053-03-07
+N19,R20,first_part_cf_fts_ted,17600,Contracts Finder,ocds-b5fd17-e0180643-f085-4010-bac2-ab6f3ef7e0df,,default,6000000000.0,3250684931.5068493,rule6_over_1bn_removed,2023-10-01,2027-09-30
+N20,R21,first_part_cf_fts_ted,24741,Contracts Finder,ocds-b5fd17-e5afa804-d8a4-403d-8ad7-bac58d39c427,,default,800000000.0,328767123.2876712,rule6_no_sign,2023-03-24,2027-03-23
+N21,R22,first_part_cf_fts_ted,41333,Contracts Finder,ocds-b5fd17-eb1cd982-9b72-4d0c-9516-99ee4084666b,,default,6500000000.0,881506849.3150685,rule6_over_1bn_removed,2022-02-15,2026-02-14
+N22,R23,first_part_cf_fts_ted,146358,Find a Tender,ocds-h6vhtk-02e870,020065-2025-1,1,25000000000.0,23142361111.11111,rule6_over_1bn_removed,2025-04-15,2029-03-25
+N23,R24,first_part_cf_fts_ted,79422,Find a Tender,ocds-h6vhtk-032b0b,013526-2024-1,1,1100000000.0,1025138888.888889,rule6_over_1bn_removed,2024-03-28,2043-12-14
+N24,R25,first_part_cf_fts_ted,79567,Find a Tender,ocds-h6vhtk-035b5a,010610-2024-1,1,2800000000.0,1802500000.0000002,rule6_over_1bn_removed,2024-03-05,2028-02-13
+N25,R26,first_part_cf_fts_ted,184835,Find a Tender,ocds-h6vhtk-036511,009083-2024-1,default,3500000000.0,2476982806.4337215,rule6_over_1bn_removed,2024-02-20,2029-01-27
+N26,R27,first_part_cf_fts_ted,146501,Find a Tender,ocds-h6vhtk-037589,018102-2025-HE0914 A350-1,1,21191000000.0,14127333333.333332,rule6_over_1bn_removed,2025-04-29,2026-02-02
+N27,R28,first_part_cf_fts_ted,79687,Find a Tender,ocds-h6vhtk-0391d9,036358-2024-C17CSAE/706142450-1,default,3240000000.0,2988000000.0,rule6_over_1bn_removed,2024-10-24,2034-09-02
+N28,R29,first_part_cf_fts_ted,178926,Find a Tender,ocds-h6vhtk-03a531,021627-2024-1,5,5000000000.0,2953703703.703704,rule6_over_1bn_removed,2024-05-15,2027-04-30
+N29,R30,first_part_cf_fts_ted,178927,Find a Tender,ocds-h6vhtk-03a531,021627-2024-2,default,5000000000.0,2979890310.7861056,rule6_over_1bn_removed,2024-05-15,2027-05-14
+N30,R31,first_part_cf_fts_ted,178928,Find a Tender,ocds-h6vhtk-03a531,021627-2024-3,4,5000000000.0,2953703703.703704,rule6_over_1bn_removed,2024-05-15,2027-04-30
+N31,R32,first_part_cf_fts_ted,178929,Find a Tender,ocds-h6vhtk-03a531,021627-2024-4,3,5000000000.0,2953703703.703704,rule6_over_1bn_removed,2024-05-15,2027-04-30
+N32,R33,first_part_cf_fts_ted,178930,Find a Tender,ocds-h6vhtk-03a531,021627-2024-5,2,5000000000.0,2953703703.703704,rule6_over_1bn_removed,2024-05-15,2027-04-30
+N33,R34,first_part_cf_fts_ted,178931,Find a Tender,ocds-h6vhtk-03a531,021627-2024-6,1,5000000000.0,2953703703.703704,rule6_over_1bn_removed,2024-05-15,2027-04-30
+N34,R35,first_part_cf_fts_ted,163509,Find a Tender,ocds-h6vhtk-03ad62,024940-2024-1,1,2000000000.0,1462500000.0,rule6_over_1bn_removed,2024-07-09,2028-06-18
+N35,R36,first_part_cf_fts_ted,193152,Find a Tender,ocds-h6vhtk-03bd06,035126-2024-1,1,2000000000.0,1579166666.6666665,rule6_over_1bn_removed,2024-10-01,2028-09-10
+N36,R37,first_part_cf_fts_ted,80659,Find a Tender,ocds-h6vhtk-03c6c8,036102-2024-707809450-1,default,4500000000.0,3690121786.1975646,rule6_over_1bn_removed,2024-06-27,2030-07-23
+N37,R38,first_part_cf_fts_ted,80974,Find a Tender,ocds-h6vhtk-03d0b7,037540-2024-1,Lot 1,1540500000.0,1246307291.6666667,rule6_over_1bn_removed,2024-10-29,2028-10-08
+N38,R39,first_part_cf_fts_ted,131967,Find a Tender,ocds-h6vhtk-03ea97,040362-2025-1,1,2040000000.0,2030366666.6666667,rule6_over_1bn_removed,2025-06-27,2045-03-14
+N39,R40,first_part_cf_fts_ted,179501,Find a Tender,ocds-h6vhtk-03eae0,051796-2025-C0549-1,1,800000000.0,734697251.4982435,rule6_calloff_title,2024-07-01,2037-09-30
+N40,R41,first_part_cf_fts_ted,189619,Find a Tender,ocds-h6vhtk-03ec93,032465-2024-1,1,12500000000.0,9465144230.76923,rule6_over_1bn_removed,2024-10-01,2028-03-02
+N41,R42,first_part_cf_fts_ted,148056,Find a Tender,ocds-h6vhtk-03f86e,046481-2025-1,1,500000000.0,496875000.0,rule6_flag_alone,2025-07-22,2029-07-01
+N42,R43,first_part_cf_fts_ted,70675,Find a Tender,ocds-h6vhtk-040d35,031887-2024-1,1,2322600000.0,2061307500.0,rule6_over_1bn_removed,2024-09-10,2032-07-30
+N43,R44,first_part_cf_fts_ted,70676,Find a Tender,ocds-h6vhtk-040d35,031887-2024-2,2,1063200000.0,943590000.0,rule6_over_1bn_removed,2024-09-10,2032-07-30
+N44,R45,first_part_cf_fts_ted,71481,Find a Tender,ocds-h6vhtk-041cec,039949-2024-1,1,2030000000.0,2000903333.3333335,rule6_over_1bn_removed,2024-11-15,2074-02-26
+N45,R46,first_part_cf_fts_ted,189860,Find a Tender,ocds-h6vhtk-042889,009336-2025-1,1,5000000000.0,4395833333.333333,rule6_over_1bn_removed,2025-02-07,2029-01-17
+N46,R47,first_part_cf_fts_ted,148777,Find a Tender,ocds-h6vhtk-0436cd,000581-2025-1,1,1200000000.0,1005833333.3333334,rule6_over_1bn_removed,2024-12-10,2028-11-19
+N47,R48,first_part_cf_fts_ted,185937,Find a Tender,ocds-h6vhtk-043b03,037392-2024-1,1,6500000000.0,4042465753.4246573,rule6_over_1bn_removed,2024-10-28,2026-10-28
+N48,R49,first_part_cf_fts_ted,132965,Find a Tender,ocds-h6vhtk-043b07,038131-2024-1,1,1000000000.0,490740740.7407408,rule6_flag_alone,2024-10-29,2026-04-22
+N49,R50,first_part_cf_fts_ted,165839,Find a Tender,ocds-h6vhtk-0458ba,025906-2024-001187-1,1,1560000000.0,1495378295.1044164,rule6_over_1bn_removed,2025-04-01,2033-03-31
+N50,R51,first_part_cf_fts_ted,76671,Find a Tender,ocds-h6vhtk-0478cf,035971-2024-1,1,2200000000.0,1779861111.1111112,rule6_over_1bn_removed,2024-10-29,2028-10-08
+N51,R52,first_part_cf_fts_ted,76672,Find a Tender,ocds-h6vhtk-0478cf,036094-2024-1,1,2200000000.0,1779861111.1111112,rule6_over_1bn_removed,2024-10-29,2028-10-08
+N52,R53,first_part_cf_fts_ted,76673,Find a Tender,ocds-h6vhtk-0478cf,038246-2024-1,1,2200000000.0,1779861111.1111112,rule6_over_1bn_removed,2024-10-29,2028-10-08
+N53,R54,first_part_cf_fts_ted,150697,Find a Tender,ocds-h6vhtk-04876e,021163-2025-1,1,3700000000.0,3612638888.888889,rule6_over_1bn_removed,2025-05-07,2035-03-16
+N54,R55,first_part_cf_fts_ted,151762,Find a Tender,ocds-h6vhtk-049b16,001976-2025-EEM0079-1,1,1200000000.0,1040833333.3333334,rule6_over_1bn_removed,2025-01-21,2028-12-31
+N55,R56,first_part_cf_fts_ted,152107,Find a Tender,ocds-h6vhtk-04abf4,032442-2025-1,1,6201300000.0,5644994228.094576,rule6_over_1bn_removed,2024-11-15,2032-09-30
+N56,R57,first_part_cf_fts_ted,92097,Find a Tender,ocds-h6vhtk-04b562,036380-2024-C17CSAE/702116450-1,default,4293000000.0,3572100000.0,rule6_over_1bn_removed,2024-11-06,2029-03-15
+N57,R58,first_part_cf_fts_ted,186522,Find a Tender,ocds-h6vhtk-04d509,046002-2025-1,1,355650000.0,347252708.3333333,rule6_flag_alone,2025-06-27,2029-06-06
+N58,R59,first_part_cf_fts_ted,186523,Find a Tender,ocds-h6vhtk-04d509,045650-2026-1,1,355650000.0,349969479.1666666,rule6_flag_alone,2025-07-08,2029-06-17

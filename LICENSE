@@ -1,0 +1,57 @@
+SUPDEP release: licensing
+
+Code (every file under code/ except code/fetch/retrieval_manifest.csv): MIT License
+
+Copyright (c) The SUPDEP authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Data (every file under dataset/, expected_outputs/, validation/ and docs/,
+code/fetch/retrieval_manifest.csv, and these files in the repository's root:
+README.md, DATA_DICTIONARY.md, MASKING_POLICY.md, LICENSE, CITATION.cff, .zenodo.json,
+MANIFEST.sha256, requirements.txt, .gitignore and .gitattributes): Creative Commons
+Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+
+Source credits. The derived data is built from these sources; their terms
+apply to the source content in it.
+
+- Contracts Finder, Find a Tender, Public Contracts Scotland and Sell2Wales:
+  contains public sector information licensed under the Open Government
+  Licence v3.0
+  (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+- Companies House: company-level ownership chains in
+  validation/ownership/ownership_chains.csv contain public sector information
+  licensed under the Open Government Licence v3.0; no record of an individual is
+  included.
+- Tenders Electronic Daily (ted.europa.eu): reused under the European
+  Commission's reuse policy (Commission Decision 2011/833/EU of 12 December
+  2011 on the reuse of Commission documents).
+- European Central Bank euro reference rates: reused with the source
+  acknowledged.
+- The Cabinet Office's published lists of strategic suppliers: Open
+  Government Licence v3.0.
+- The Department of Health and Social Care's published list of strategic
+  suppliers in health: Open Government Licence v3.0.
+- The Gazette (insolvency notices): contains public sector information
+  licensed under the Open Government Licence v3.0; personal data in the
+  notices is excluded from reuse and is not included.
+- The Open Contracting Partnership's Data Registry
+  (https://data.open-contracting.org/): the bulk files of Contracts Finder,
+  Find a Tender and Sell2Wales were downloaded from it; the publishers'
+  terms above apply.

@@ -1,0 +1,89 @@
+item,part,ocid,keys,r1,r2,agree,outcome,start
+concluded_001,concluded,ocds-b5fd17-18c0e0fe-e49d-4601-a40d-e5ec4a356782,first_part_cf_fts_ted:19092,concluded,concluded,True,counted,
+concluded_002,concluded,ocds-b5fd17-1e78b5ea-5891-4c28-a2cd-373b0ac3c765,first_part_cf_fts_ted:19250,concluded,concluded,True,counted,
+concluded_003,concluded,ocds-b5fd17-35823c9e-77d1-4646-8db7-d5477a56b605,first_part_cf_fts_ted:26977,concluded,concluded,True,counted,
+concluded_004,concluded,ocds-b5fd17-53ec406d-de6c-46e2-8d42-7b2fe9ff17d2,cf_award_stage_2024_2025:76988,concluded,concluded,True,counted,
+concluded_005,concluded,ocds-b5fd17-5736ec5a-f69a-43eb-bd12-480cc1606101,first_part_cf_fts_ted:43045,concluded,concluded,True,counted,
+concluded_006,concluded,ocds-b5fd17-776d35ff-efd9-49d1-a05e-45c282fe65d3,first_part_cf_fts_ted:21701,concluded,concluded,True,counted,
+concluded_007,concluded,ocds-b5fd17-7fbd90dc-0d95-4f7b-a528-cef1f9b9efa7,first_part_cf_fts_ted:51131,concluded,concluded,True,counted,
+concluded_008,concluded,ocds-b5fd17-89fb3dfe-fc5d-415f-b395-afb9c7dccc21,first_part_cf_fts_ted:10632,concluded,concluded,True,counted,
+concluded_009,concluded,ocds-b5fd17-b0dab36c-4197-4eb2-ab82-73fd87285edb,first_part_cf_fts_ted:16294,concluded,concluded,True,counted,
+concluded_010,concluded,ocds-b5fd17-d06b0b97-2186-4bad-8c6c-780373ceca21,first_part_cf_fts_ted:24245,concluded,concluded,True,counted,
+concluded_011,concluded,ocds-b5fd17-d3da35e7-be37-4845-b10e-fc27343df744,cf_award_stage_2024_2025:23834,concluded,concluded,True,counted,
+concluded_012,concluded,ocds-b5fd17-d8dc15ff-989a-43c1-a10c-1f44f3a79668,first_part_cf_fts_ted:17455,concluded,concluded,True,counted,
+concluded_013,concluded,ocds-b5fd17-e12c957d-2bb4-4850-9e6c-c85502671368,first_part_cf_fts_ted:7931,concluded,concluded,True,counted,
+start_001,start,ocds-b5fd17-172ca7a8-f0f2-42b9-bf55-e685a0e55be7,cf_award_stage_2024_2025:54481,2024-09-09,2024-09-09,True,current start stands,
+start_002,start,ocds-b5fd17-2570c558-88ae-4c88-8780-563a626fae83,cf_award_stage_2024_2025:35028,2024-05-13,2024-05-13,True,current start stands,
+start_003,start,ocds-b5fd17-2e9b020c-ebc0-4917-9c91-025d8fd1fc09,cf_award_stage_2024_2025:10410,2024-03-01,2024-03-01,True,current start stands,
+start_004,start,ocds-b5fd17-59142f6f-0095-4988-b63d-a54be37b2d2f,first_part_cf_fts_ted:20883,2015-01-01,2015-01-01,True,current start stands,
+start_005,start,ocds-b5fd17-76449930-9afe-4a66-93a2-2118d67df324,cf_award_stage_2024_2025:53991;cf_award_stage_2024_2025:53992,2024-07-15,2024-07-15,True,current start stands,
+start_006,start,ocds-b5fd17-acc44f5d-7708-48d3-a72e-4cf91fd51b4b,cf_award_stage_2024_2025:19920,2024-07-22,2024-07-22,True,current start stands,
+start_007,start,ocds-b5fd17-c07349d8-6c47-4c68-b92f-1a27dc7cb87e,first_part_cf_fts_ted:23727,2023-07-24,2023-07-24,True,current start stands,
+start_008,start,ocds-b5fd17-f42d84be-2e8d-4731-8806-fc46d10e0c5f,cf_award_stage_2024_2025:81911,2024-11-18,2024-11-18,True,current start stands,
+start_009,start,ocds-h6vhtk-034083,first_part_cf_fts_ted:178764;first_part_cf_fts_ted:178765;first_part_cf_fts_ted:178766;first_part_cf_fts_ted:178768;first_part_cf_fts_ted:178769;first_part_cf_fts_ted:178770;first_part_cf_fts_ted:178771;first_part_cf_fts_ted:178772;first_part_cf_fts_ted:178773;first_part_cf_fts_ted:178774;first_part_cf_fts_ted:178775;first_part_cf_fts_ted:178776;first_part_cf_fts_ted:178778;first_part_cf_fts_ted:178779;first_part_cf_fts_ted:178780;first_part_cf_fts_ted:178781;first_part_cf_fts_ted:178782;first_part_cf_fts_ted:178783;first_part_cf_fts_ted:178784;first_part_cf_fts_ted:178786;first_part_cf_fts_ted:178787;first_part_cf_fts_ted:178789;first_part_cf_fts_ted:178790;first_part_cf_fts_ted:178791;first_part_cf_fts_ted:178792;first_part_cf_fts_ted:178793;first_part_cf_fts_ted:178794;first_part_cf_fts_ted:178795;first_part_cf_fts_ted:178797;first_part_cf_fts_ted:178799;first_part_cf_fts_ted:178800;first_part_cf_fts_ted:178801;first_part_cf_fts_ted:178802;first_part_cf_fts_ted:178804;first_part_cf_fts_ted:178805;first_part_cf_fts_ted:178806;first_part_cf_fts_ted:178807;first_part_cf_fts_ted:178808;first_part_cf_fts_ted:178809;first_part_cf_fts_ted:178811;first_part_cf_fts_ted:178812;first_part_cf_fts_ted:178814;first_part_cf_fts_ted:178815;first_part_cf_fts_ted:178816;first_part_cf_fts_ted:178817;first_part_cf_fts_ted:178818;first_part_cf_fts_ted:178819;first_part_cf_fts_ted:178820;first_part_cf_fts_ted:178822;first_part_cf_fts_ted:178823;first_part_cf_fts_ted:178824;first_part_cf_fts_ted:178825;first_part_cf_fts_ted:178826;first_part_cf_fts_ted:178827;first_part_cf_fts_ted:178828;first_part_cf_fts_ted:178829;first_part_cf_fts_ted:178830;first_part_cf_fts_ted:178831;first_part_cf_fts_ted:178833;first_part_cf_fts_ted:178834;first_part_cf_fts_ted:178836;first_part_cf_fts_ted:178837;first_part_cf_fts_ted:178838;first_part_cf_fts_ted:178839;first_part_cf_fts_ted:178840;first_part_cf_fts_ted:178846;first_part_cf_fts_ted:178847;first_part_cf_fts_ted:178864;first_part_cf_fts_ted:178870;first_part_cf_fts_ted:178872;first_part_cf_fts_ted:178873;first_part_cf_fts_ted:178874;first_part_cf_fts_ted:178875,2026-05-11,2026-05-11,True,out of force (start after 31 July 2025),2026-05-11
+start_010,start,ocds-h6vhtk-037c78,first_part_cf_fts_ted:185030,2026-09-29,2026-09-29,True,out of force (start after 31 July 2025),2026-09-29
+start_011,start,ocds-h6vhtk-043408,first_part_cf_fts_ted:72666,not stated,not stated,True,current start stands,
+start_012,start,ocds-h6vhtk-043677,first_part_cf_fts_ted:132914,2025-08-01,2025-08-01,True,out of force (start after 31 July 2025),2025-08-01
+start_013,start,ocds-h6vhtk-043b97,first_part_cf_fts_ted:98860,not stated,not stated,True,current start stands,
+start_014,start,ocds-h6vhtk-043d3d,first_part_cf_fts_ted:165250,2025-11-10,2025-11-10,True,out of force (start after 31 July 2025),2025-11-10
+start_015,start,ocds-h6vhtk-044f99,first_part_cf_fts_ted:186047,not stated,not stated,True,current start stands,
+start_016,start,ocds-h6vhtk-046bc1,first_part_cf_fts_ted:149799,not stated,not stated,True,current start stands,
+start_017,start,ocds-h6vhtk-04711d,first_part_cf_fts_ted:166336;first_part_cf_fts_ted:166337,2025-09-01,2025-09-01,True,out of force (start after 31 July 2025),2025-09-01
+start_018,start,ocds-h6vhtk-047b74,first_part_cf_fts_ted:119582;first_part_cf_fts_ted:119583,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_019,start,ocds-h6vhtk-047e81,first_part_cf_fts_ted:134321,not stated,not stated,True,current start stands,
+start_020,start,ocds-h6vhtk-04837d,first_part_cf_fts_ted:150546,2026-04-01,2026-04-01,True,out of force (start after 31 July 2025),2026-04-01
+start_021,start,ocds-h6vhtk-048981,first_part_cf_fts_ted:134570,not stated,not stated,True,current start stands,
+start_022,start,ocds-h6vhtk-04a64c,first_part_cf_fts_ted:135472,2025-09-01,2025-09-01,True,out of force (start after 31 July 2025),2025-09-01
+start_023,start,ocds-h6vhtk-04ac1d,first_part_cf_fts_ted:78424,2025-11-01,2025-11-01,True,out of force (start after 31 July 2025),2025-11-01
+start_024,start,ocds-h6vhtk-04adae,first_part_cf_fts_ted:168178,2025-11-05,2025-11-05,True,out of force (start after 31 July 2025),2025-11-05
+start_025,start,ocds-h6vhtk-04b6d3,first_part_cf_fts_ted:153171,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_026,start,ocds-h6vhtk-04c097,first_part_cf_fts_ted:136784;first_part_cf_fts_ted:136785;first_part_cf_fts_ted:136786;first_part_cf_fts_ted:136787;first_part_cf_fts_ted:136788;first_part_cf_fts_ted:136789,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_027,start,ocds-h6vhtk-04c828,first_part_cf_fts_ted:115347,not stated,not stated,True,current start stands,
+start_028,start,ocds-h6vhtk-04c829,first_part_cf_fts_ted:92327,not stated,not stated,True,current start stands,
+start_029,start,ocds-h6vhtk-04c9ad,first_part_cf_fts_ted:169545;first_part_cf_fts_ted:169546,2025-08-01,2025-08-01,True,out of force (start after 31 July 2025),2025-08-01
+start_030,start,ocds-h6vhtk-04c9fe,first_part_cf_fts_ted:180833,not stated,not stated,True,current start stands,
+start_031,start,ocds-h6vhtk-04cd97,first_part_cf_fts_ted:122542;first_part_cf_fts_ted:122544,2025-09-01,2025-09-01,True,out of force (start after 31 July 2025),2025-09-01
+start_032,start,ocds-h6vhtk-04cf75,first_part_cf_fts_ted:153891,2025-09-01,2025-09-01,True,out of force (start after 31 July 2025),2025-09-01
+start_033,start,ocds-h6vhtk-04d45b,first_part_cf_fts_ted:169749;first_part_cf_fts_ted:169750;first_part_cf_fts_ted:169751,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_034,start,ocds-h6vhtk-04d47e,first_part_cf_fts_ted:137749,2025-09-01,2025-09-01,True,out of force (start after 31 July 2025),2025-09-01
+start_035,start,ocds-h6vhtk-04d4c2,first_part_cf_fts_ted:122846,2025-09-01,2025-09-01,True,out of force (start after 31 July 2025),2025-09-01
+start_036,start,ocds-h6vhtk-04d6ee,first_part_cf_fts_ted:170147,2025-08-01,2025-08-01,True,out of force (start after 31 July 2025),2025-08-01
+start_037,start,ocds-h6vhtk-04daf8,first_part_cf_fts_ted:138131;first_part_cf_fts_ted:138132,2025-09-01,2025-09-01,True,out of force (start after 31 July 2025),2025-09-01
+start_038,start,ocds-h6vhtk-04dc87,first_part_cf_fts_ted:170301,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_039,start,ocds-h6vhtk-04de5d,first_part_cf_fts_ted:180920,not stated,not stated,True,current start stands,
+start_040,start,ocds-h6vhtk-04de7a,first_part_cf_fts_ted:170344,not stated,not stated,True,current start stands,
+start_041,start,ocds-h6vhtk-04deb6,first_part_cf_fts_ted:123436,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_042,start,ocds-h6vhtk-04e48a,first_part_cf_fts_ted:138896,2025-08-01,2025-08-01,True,out of force (start after 31 July 2025),2025-08-01
+start_043,start,ocds-h6vhtk-04e537,first_part_cf_fts_ted:170812,not stated,not stated,True,current start stands,
+start_044,start,ocds-h6vhtk-04e5b8,first_part_cf_fts_ted:170978,2026-04-01,2026-04-01,True,out of force (start after 31 July 2025),2026-04-01
+start_045,start,ocds-h6vhtk-04e5e5,first_part_cf_fts_ted:139028,2025-10-31,2025-10-31,True,out of force (start after 31 July 2025),2025-10-31
+start_046,start,ocds-h6vhtk-04e671,first_part_cf_fts_ted:139160,2025-09-01,2025-09-01,True,out of force (start after 31 July 2025),2025-09-01
+start_047,start,ocds-h6vhtk-04e85a,first_part_cf_fts_ted:171207,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_048,start,ocds-h6vhtk-04edff,first_part_cf_fts_ted:124383;first_part_cf_fts_ted:124384;first_part_cf_fts_ted:124386;first_part_cf_fts_ted:124387;first_part_cf_fts_ted:124388;first_part_cf_fts_ted:124389;first_part_cf_fts_ted:124390;first_part_cf_fts_ted:124391;first_part_cf_fts_ted:124392;first_part_cf_fts_ted:124393,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_049,start,ocds-h6vhtk-04ef2a,first_part_cf_fts_ted:139553,2025-04-01,2025-04-01,True,current start stands,
+start_050,start,ocds-h6vhtk-05015a,first_part_cf_fts_ted:156244,2025-05-01,2025-05-01,True,current start stands,
+start_051,start,ocds-h6vhtk-05019d,first_part_cf_fts_ted:172281;first_part_cf_fts_ted:172282,2025-08-01,2025-08-01,True,out of force (start after 31 July 2025),2025-08-01
+start_052,start,ocds-h6vhtk-050230,first_part_cf_fts_ted:125099,2025-07-01,2025-07-01,True,current start stands,
+start_053,start,ocds-h6vhtk-050669,first_part_cf_fts_ted:156421,2025-11-01,2025-11-01,True,out of force (start after 31 July 2025),2025-11-01
+start_054,start,ocds-h6vhtk-050899,first_part_cf_fts_ted:195188,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_055,start,ocds-h6vhtk-050b64,first_part_cf_fts_ted:157058;first_part_cf_fts_ted:157059,2026-04-01,2026-04-01,True,out of force (start after 31 July 2025),2026-04-01
+start_056,start,ocds-h6vhtk-052392,first_part_cf_fts_ted:157776,2025-08-01,2025-08-01,True,out of force (start after 31 July 2025),2025-08-01
+start_057,start,ocds-h6vhtk-054682,first_part_cf_fts_ted:174170,2025-04-01,2025-04-01,True,current start stands,
+start_058,start,ocds-h6vhtk-054703,first_part_cf_fts_ted:174132,2025-04-01,2025-04-01,True,current start stands,
+start_059,start,ocds-h6vhtk-05470f,first_part_cf_fts_ted:126612,not stated,2025-04-01,False,current start stands,
+start_060,start,ocds-h6vhtk-054717,first_part_cf_fts_ted:141701,not stated,2025-04-01,False,current start stands,
+start_061,start,ocds-h6vhtk-05514c,first_part_cf_fts_ted:174451;first_part_cf_fts_ted:174452,2025-10-27,2025-10-27,True,out of force (start after 31 July 2025),2025-10-27
+start_062,start,ocds-h6vhtk-0558cd,first_part_cf_fts_ted:127324,2025-08-01,2025-08-01,True,out of force (start after 31 July 2025),2025-08-01
+start_063,start,ocds-h6vhtk-056260,first_part_cf_fts_ted:197877,2026-05-01,2026-05-01,True,out of force (start after 31 July 2025),2026-05-01
+start_064,start,ocds-h6vhtk-05635b,first_part_cf_fts_ted:127689,2025-10-01,2025-10-01,True,out of force (start after 31 July 2025),2025-10-01
+start_065,start,ocds-h6vhtk-0565bb,first_part_cf_fts_ted:175262,2025-08-01,2025-08-01,True,out of force (start after 31 July 2025),2025-08-01
+start_066,start,ocds-h6vhtk-056605,first_part_cf_fts_ted:127816,not stated,not stated,True,current start stands,
+start_067,start,ocds-h6vhtk-05682b,first_part_cf_fts_ted:175422,2025-08-01,2025-08-01,True,out of force (start after 31 July 2025),2025-08-01
+start_068,start,ocds-h6vhtk-0568bd,first_part_cf_fts_ted:175398,2025-09-01,2025-09-01,True,out of force (start after 31 July 2025),2025-09-01
+start_069,start,ocds-h6vhtk-058698,first_part_cf_fts_ted:186715;first_part_cf_fts_ted:186716;first_part_cf_fts_ted:186717;first_part_cf_fts_ted:186718;first_part_cf_fts_ted:186719,not stated,not stated,True,current start stands,
+start_070,start,ocds-h6vhtk-0588b1,first_part_cf_fts_ted:160164,2024-10-01,2024-10-01,True,current start stands,
+start_071,start,ocds-h6vhtk-0588b2,first_part_cf_fts_ted:128363,2024-10-01,2024-10-01,True,current start stands,
+start_072,start,ocds-h6vhtk-0588b3,first_part_cf_fts_ted:175798,2024-10-01,2024-10-01,True,current start stands,
+start_073,start,ocds-h6vhtk-064e9c,first_part_cf_fts_ted:186827,not stated,not stated,True,current start stands,
+start_074,start,ocds-h6vhtk-068482,first_part_cf_fts_ted:195405,2026-10-01,2026-10-01,True,out of force (start after 31 July 2025),2026-10-01
+start_075,start,ocds-h6vhtk-06b3eb,first_part_cf_fts_ted:195442,2026-10-01,2026-10-01,True,out of force (start after 31 July 2025),2026-10-01

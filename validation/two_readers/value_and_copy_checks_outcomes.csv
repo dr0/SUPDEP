@@ -1,0 +1,123 @@
+item,part,kind,keys,records,pair,copy_pair,value1,value2,same_figure,within_1pct_not_same,dates_ok,outcome,value_gbp,keep,start,end
+G01,awards of £250m or more,award,first_part_cf_fts_ted:2220;first_part_cf_fts_ted:2221;first_part_cf_fts_ted:2222;first_part_cf_fts_ted:2223;first_part_cf_fts_ted:2224;first_part_cf_fts_ted:2225,A;A;A;A;A;A,a/a,,231279845.0,231279845.0,True,False,True,own value,231279845.0,,2018-04-18,2029-09-30
+G02,awards of £250m or more,award,first_part_cf_fts_ted:11563;first_part_cf_fts_ted:11564,A;A,a/a,,774531681.36,774531681.36,True,False,True,own value,774531681.36,,2023-06-01,2026-03-31
+G03,awards of £250m or more,award,first_part_cf_fts_ted:79536;fts2122:70066,A;A,a/a,,874860000.0,874860000.0,True,False,True,own value,874860000.0,,2022-07-07,
+G04,awards of £250m or more,award,first_part_cf_fts_ted:58441;first_part_cf_fts_ted:58442;first_part_cf_fts_ted:58444;first_part_cf_fts_ted:58445,A;A;A;A,a/a,,486900000.0,486900000.0,True,False,True,own value,486900000.0,,2024-03-28,
+G05,awards of £250m or more,award,first_part_cf_fts_ted:138874;first_part_cf_fts_ted:138879;first_part_cf_fts_ted:138889,A;A;A,b/b,,,,False,False,True,no value (framework ceiling),,,2025-04-04,
+G06,awards of £250m or more,award,first_part_cf_fts_ted:138870;first_part_cf_fts_ted:138878;first_part_cf_fts_ted:138885,A;A;A,b/b,,,,False,False,True,no value (framework ceiling),,,2025-04-04,
+G07,awards of £250m or more,award,first_part_cf_fts_ted:191762;first_part_cf_fts_ted:191763;first_part_cf_fts_ted:191768,A;A;A,a/b,,75936371.0,,False,False,True,no value (readers a/b),,,,
+G08,awards of £250m or more,award,first_part_cf_fts_ted:148721;first_part_cf_fts_ted:148722;first_part_cf_fts_ted:148724,A;A;A,b/b,,,,False,False,True,no value (framework ceiling),,,2025-02-03,
+G09,awards of £250m or more,award,fts2122:91697;fts2122:91702,A;A,b/b,,,,False,False,True,no value (framework ceiling),,,,
+G10,awards of £250m or more,award,first_part_cf_fts_ted:29184;first_part_cf_fts_ted:29185;first_part_cf_fts_ted:29186,A;A;A,a/a,,100399276.0,100399276.0,True,False,True,own value,100399276.0,,2023-06-27,2035-12-31
+value_01,the award whose published figure lost its decimal point,single,first_part_cf_fts_ted:14992,A,d/d,,4591916.14,4591916.14,True,False,True,corrected,4591916.14,,2023-10-02,2027-10-01
+value_02,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:50303,A,a/a,,200000000.0,200000000.0,True,False,True,own value,200000000.0,,2022-10-25,2025-10-24
+value_03,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:18959,A,a/a,,96500000.0,96500000.0,True,False,True,own value,96500000.0,,2023-04-01,2030-03-31
+value_04,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:52002,A,a/a,,23200000.0,23200000.0,True,False,True,own value,23200000.0,,2022-11-21,2026-10-18
+value_05,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:52003,A,a/a,,23200000.0,23200000.0,True,False,True,own value,23200000.0,,2022-11-21,2026-10-18
+value_06,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:4338,A,d/d,,196200.0,196200.0,True,False,True,corrected,196200.0,,2019-02-11,2027-03-31
+value_07,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:50128,A,a/a,,24716861.45,24716861.45,True,False,True,own value,24716861.45,,2022-09-01,2027-08-31
+value_08,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:40403,A,a/a,,7200000.0,7200000.0,True,False,True,own value,7200000.0,,2022-07-01,2026-07-01
+value_09,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:24525,A,b/b,,,,False,False,True,no value (framework ceiling),,,2023-04-17,2026-04-17
+value_10,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:24526,A,b/b,,,,False,False,True,no value (framework ceiling),,,2023-04-17,2026-04-17
+value_11,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:18683,A,a/a,,1335014.0,1335014.0,True,False,True,own value,1335014.0,,2023-11-01,2024-11-01
+value_12,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:7281,A,b/b,,,,False,False,True,no value (framework ceiling),,,2021-12-06,2025-12-06
+value_13,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:7283,A,b/b,,,,False,False,True,no value (framework ceiling),,,2021-12-06,2025-12-06
+value_14,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:52750,A,a/a,,661275.05,661275.05,True,False,True,own value,661275.05,,2022-12-17,2025-12-16
+value_15,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:35349,A,a/a,,750000.0,750000.0,True,False,True,own value,750000.0,,2023-04-01,2026-03-31
+value_16,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:14572,A,a/a,,750000.0,750000.0,True,False,True,own value,750000.0,,2022-12-01,2025-11-30
+value_17,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:18761,A,a/a,,750000.0,750000.0,True,False,True,own value,750000.0,,2022-12-01,2025-11-30
+value_18,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:35322,A,a/a,,1221442.0,1221442.0,True,False,True,own value,1221442.0,,2022-12-01,2026-11-30
+value_19,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:35323,A,c/c,,,,False,False,True,copy: removed,,,2022-12-01,2026-11-30
+value_20,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:46926,A,a/a,,655980.0,655980.0,True,False,True,own value,655980.0,,2022-03-31,2027-03-30
+value_21,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:36327,A,a/a,,543997.0,543997.0,True,False,True,own value,543997.0,,2022-04-01,2026-03-31
+value_22,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:22467,A,a/a,,139604.47,139604.47,True,False,True,own value,139604.47,,2023-11-01,2025-07-31
+value_23,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:22941,A,a/a,,208213.5,416427.0,False,False,True,"no value (readers a/a, figures differ)",,,2023-03-01,2027-02-28
+value_24,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:47175,A,a/a,,110750.0,110750.0,True,False,True,own value,110750.0,,2021-05-14,2026-05-13
+value_25,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:26898,A,a/a,,99900.0,99900.0,True,False,True,own value,99900.0,,2023-04-01,2026-03-31
+value_26,call-offs whose own value differs from the compiled value,single,first_part_cf_fts_ted:21572,A,a/a,,142231.28,142231.28,True,False,True,own value,142231.28,,2023-04-01,2026-03-31
+T01,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:71958,A,d/d,,21600000.0,21600000.0,True,False,True,corrected,21600000.0,,2024-07-01,2027-06-30
+T02,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:76217,A,d/d,,132605.0,132605.0,True,False,True,corrected,132605.0,,2024-09-30,2028-09-29
+T03,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:28479,A,a/a,,37000000.0,37000000.0,True,False,True,own value,37000000.0,,2024-04-01,2027-03-31
+T04,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:72113,A,a/a,,24000000.0,24000000.0,True,False,True,own value,24000000.0,,2024-09-18,2029-09-17
+T05,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:48612,A,d/d,,280000.0,280000.0,True,False,True,corrected,280000.0,,2024-09-03,2026-09-02
+T06,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:57695,A,a/a,,15784053.12,15784053.12,True,False,True,own value,15784053.12,,2024-08-01,2028-07-31
+T07,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:64786,A,a/a,,15900000.0,15900000.0,True,False,True,own value,15900000.0,,2024-10-01,2027-09-30
+T08,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:76524,A,d/d,,118080.0,118080.0,True,False,True,corrected,118080.0,,2024-10-15,2027-10-14
+T09,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:13226,A,a/b,,15000000.0,,False,False,True,no value (readers a/b),,,2024-04-01,2027-03-31
+T10,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:96278,A,a/a,,9500000.0,9500000.0,True,False,True,own value,9500000.0,,2025-01-03,2028-01-02
+T11,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:77351,A,a/a,,9960000.0,9960000.0,True,False,True,own value,9960000.0,,2024-10-15,2027-04-14
+T12,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:56103,A,d/d,,1200000.0,1200000.0,True,False,True,corrected,1200000.0,,2024-08-05,2026-08-04
+T13,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:93568,A,d/d,,617152.0,617152.0,True,False,True,corrected,617152.0,,2025-04-01,2028-03-31
+T14,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:57673,A,d/d,,1000000.0,1000000.0,True,False,True,corrected,1000000.0,,2024-02-09,2027-03-31
+T15,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:50497,A,a/a,,8000000.0,8000000.0,True,False,True,own value,8000000.0,,2024-07-21,2027-07-20
+T16,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:76741,A,f/f,,,,False,False,True,no value (readers f/f),,,2024-11-07,2028-11-06
+T17,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:48928,A,f/f,,,,False,False,True,no value (readers f/f),,,2024-04-26,2027-04-25
+T18,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:95063,A,a/a,,3000000.0,3000000.0,True,False,True,own value,3000000.0,,2024-12-20,2027-12-19
+T19,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:54426,A,d/d,,29790.0,29790.0,True,False,True,corrected,29790.0,,2024-08-01,2029-07-31
+T20,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:31163,A,a/a,,3000000.0,3000000.0,True,False,True,own value,3000000.0,,2024-04-01,2029-03-31
+T21,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:75619,A,a/a,,1845233.22,1845233.22,True,False,True,own value,1845233.22,,2024-11-01,2028-10-31
+T22,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:27511,A,d/d,,260650.0,260650.0,True,False,True,corrected,260650.0,,2024-04-06,2027-04-05
+T23,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:34121,A,a/a,,3700000.0,3700000.0,True,False,True,own value,3700000.0,,2024-04-18,2026-04-17
+T24,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:87595,A,d/d,,28212.0,28212.0,True,False,True,corrected,28212.0,,2025-01-17,2026-01-16
+T25,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:78321,A,f/f,,,,False,False,True,no value (readers f/f),,,2023-11-01,2026-11-29
+T26,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:72494,A,f/d,,,87980.0,False,False,True,no value (readers f/d),,,2024-11-01,2025-10-31
+T27,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:81356,A,a/a,,250000.0,250000.0,True,False,True,own value,250000.0,,2024-12-15,2027-12-15
+T28,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:29278,A,a/a,,304000.0,304000.0,True,False,True,own value,304000.0,,2024-03-30,2027-03-29
+T29,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:79807,A,a/a,,754660.14,754660.14,True,False,True,own value,754660.14,,2024-10-19,2025-10-19
+T30,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:25703,A,a/a,,375000.0,375000.0,True,False,True,own value,375000.0,,2024-02-19,2026-02-18
+T31,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:81062,A,a/a,,243782.55,243782.55,True,False,True,own value,243782.55,,2024-10-08,2025-10-07
+T32,call-offs at 9.9 times their tender value or more,single,cf_award_stage_2024_2025:1439,A,a/a,,655767.0,655767.0,True,False,True,own value,655767.0,,2023-08-05,2025-08-04
+C01,possible copies under another name or title,pair,first_part_cf_fts_ted:93493;cf_award_stage_2024_2025:64618,A;B,a/a,yes/yes,140000000.0,140000000.0,True,False,True,copy: one contract,,B,2024-09-13,2040-03-31
+C02,possible copies under another name or title,pair,first_part_cf_fts_ted:80267;cf_award_stage_2024_2025:13020,A;B,a/a,yes/yes,147831910.86,147831910.86,True,False,True,copy: one contract,,B,2024-04-01,2034-03-31
+C03,possible copies under another name or title,pair,first_part_cf_fts_ted:188253;cf_award_stage_2024_2025:12340,A;B,a/a,yes/yes,26144026.0,26144026.0,True,False,True,copy: one contract,,A,2024-01-09,2036-09-30
+C04,possible copies under another name or title,pair,first_part_cf_fts_ted:6661;first_part_cf_fts_ted:40367,A;B,a/a,yes/yes,235000000.0,235000000.0,True,False,True,copy: one contract,,B,2019-03-01,2029-08-31
+C05,possible copies under another name or title,pair,first_part_cf_fts_ted:193143;cf_award_stage_2024_2025:12534,A;B,a/a,yes/yes,76429043.0,76429043.0,True,False,True,copy: one contract,,A,2024-01-09,2035-12-31
+C06,possible copies under another name or title,pair,first_part_cf_fts_ted:179326;cf_award_stage_2024_2025:27776,A;B,a/a,yes/yes,65470012.0,65470012.0,True,False,True,copy: one contract,,A,2024-02-16,2033-12-31
+C07,possible copies under another name or title,pair,first_part_cf_fts_ted:11620;fts2023:26022,A;B,a/a,yes/yes,97070000.0,97070000.0,True,False,True,copy: one contract,,A,2023-04-01,2028-03-31
+C08,possible copies under another name or title,pair,first_part_cf_fts_ted:178909;cf_award_stage_2024_2025:12342,A;B,a/a,yes/yes,24426127.0,24426127.0,True,False,True,copy: one contract,,A,2024-01-09,2034-03-01
+C09,possible copies under another name or title,pair,first_part_cf_fts_ted:5499;first_part_cf_fts_ted:10180,A;B,f/f,yes/yes,,,False,False,True,copy: one contract,,B,2020-12-22,2028-09-03
+C10,possible copies under another name or title,pair,first_part_cf_fts_ted:5500;first_part_cf_fts_ted:10181,A;B,f/f,yes/yes,,,False,False,True,copy: one contract,,B,2020-12-22,2028-09-03
+C11,possible copies under another name or title,pair,first_part_cf_fts_ted:178934;cf_award_stage_2024_2025:34683,A;B,a/a,yes/yes,19896512.0,19896512.0,True,False,True,copy: one contract,,A,2024-02-02,2034-12-31
+C12,possible copies under another name or title,pair,first_part_cf_fts_ted:40663;fts2122:56895,A;B,a/a,yes/yes,57259346.94,57259346.94,True,False,True,copy: one contract,,A,2022-04-30,2032-09-30
+C13,possible copies under another name or title,pair,first_part_cf_fts_ted:92437;cf_award_stage_2024_2025:43367,A;B,a/a,yes/yes,48000000.0,48000000.0,True,False,True,copy: one contract,,B,2024-07-01,2033-12-31
+C14,possible copies under another name or title,pair,first_part_cf_fts_ted:20791;fts2023:3333,A;B,a/a,yes/yes,45717765.49,45717765.49,True,False,True,copy: one contract,,A,2023-09-01,2030-08-31
+C15,possible copies under another name or title,pair,first_part_cf_fts_ted:193846;cf_award_stage_2024_2025:44155,A;B,a/a,yes/yes,41000000.0,41000000.0,True,False,True,copy: one contract,,B,2024-04-01,2029-03-31
+C16,possible copies under another name or title,pair,cf_award_stage_2024_2025:46599;cf_award_stage_2024_2025:46600,A;B,a/a,no/no,30698571.62,30698571.62,True,False,True,two contracts,,,2024-06-10,2034-06-09
+C17,possible copies under another name or title,pair,first_part_cf_fts_ted:26436;fts2023:15828,A;B,e/e,cannot tell/cannot tell,,,False,False,True,copy not agreed (cannot tell/cannot tell),,,2023-04-01,2033-03-31
+C18,possible copies under another name or title,pair,first_part_cf_fts_ted:26436;fts2023:15827,A;B,e/e,cannot tell/cannot tell,,,False,False,True,copy not agreed (cannot tell/cannot tell),,,2023-04-01,2033-03-31
+C19,possible copies under another name or title,pair,first_part_cf_fts_ted:28030;fts2023:34503,A;B,a/a,yes/yes,42357000.0,42357000.0,True,False,True,copy: one contract,,B,2022-10-01,2029-09-30
+C20,possible copies under another name or title,pair,first_part_cf_fts_ted:47071;fts2122:60936,A;B,a/a,yes/yes,53000000.0,53000000.0,True,False,True,copy: one contract,,A,2022-05-01,2028-04-30
+C21,possible copies under another name or title,pair,first_part_cf_fts_ted:15244;fts2023:26987,A;B,a/a,yes/yes,26005275.0,26005275.0,True,False,True,copy: one contract,,A,2023-04-01,2038-03-31
+C22,possible copies under another name or title,pair,first_part_cf_fts_ted:131943;cf_award_stage_2024_2025:85476,A;B,a/a,yes/yes,18998512.0,18998512.0,True,False,True,copy: one contract,,rule 12 order,2025-04-01,2032-03-31
+C23,possible copies under another name or title,pair,first_part_cf_fts_ted:99086;cf_award_stage_2024_2025:8674,A;B,a/a,yes/yes,27000000.0,27000000.0,True,False,True,copy: one contract,,B,2024-02-26,2049-03-31
+C24,possible copies under another name or title,pair,first_part_cf_fts_ted:99085;cf_award_stage_2024_2025:8673,A;B,a/a,yes/yes,27000000.0,27000000.0,True,False,True,copy: one contract,,B,2024-02-26,2049-03-31
+C25,possible copies under another name or title,pair,first_part_cf_fts_ted:185131;cf_award_stage_2024_2025:15005,A;B,a/a,yes/yes,23759557.0,23759557.0,True,False,True,copy: one contract,,A,2024-03-04,2036-02-29
+C26,possible copies under another name or title,pair,first_part_cf_fts_ted:51721;fts2122:68548,A;B,a/a,yes/yes,34216262.0,34216262.0,True,False,True,copy: one contract,,A,2022-05-31,2028-05-31
+C27,possible copies under another name or title,pair,first_part_cf_fts_ted:49490;fts2122:90841,A;B,a/a,yes/yes,23648062.42,23648062.42,True,False,True,copy: one contract,,A,2022-11-01,2030-10-31
+C28,possible copies under another name or title,pair,first_part_cf_fts_ted:108867;cf_award_stage_2024_2025:10077,A;B,a/a,yes/yes,20000000.0,20000000.0,True,False,True,copy: one contract,,B,2024-04-01,2028-03-31
+C29,possible copies under another name or title,pair,first_part_cf_fts_ted:78321;cf_award_stage_2024_2025:70078,A;B,a/a,yes/yes,19680000.0,19680000.0,True,False,True,copy: one contract,,B,2024-10-01,2027-09-30
+C30,possible copies under another name or title,pair,first_part_cf_fts_ted:21637;fts2023:25552,A;B,a/a,yes/yes,21863500.0,21863500.0,True,False,True,copy: one contract,,A,2023-07-01,2028-06-30
+C31,possible copies under another name or title,pair,first_part_cf_fts_ted:102640;cf_award_stage_2024_2025:65469,A;B,a/a,yes/yes,16437334.61,16437334.61,True,False,True,copy: one contract,,B,2024-10-01,2029-09-30
+C32,possible copies under another name or title,pair,first_part_cf_fts_ted:18055;fts2023:10719,A;B,a/a,yes/yes,16257039.14,16257039.14,True,False,True,copy: one contract,,A,2024-04-01,2029-03-31
+C33,possible copies under another name or title,pair,first_part_cf_fts_ted:86387;cf_award_stage_2024_2025:32070,A;B,a/a,yes/yes,13431000.0,13431000.0,True,False,True,copy: one contract,,B,2024-11-01,2030-03-31
+C34,possible copies under another name or title,pair,first_part_cf_fts_ted:30336;fts2023:8309,A;B,a/a,yes/yes,24000000.0,24000000.0,True,False,True,copy: one contract,,A,2023-09-05,2027-03-31
+C35,possible copies under another name or title,pair,first_part_cf_fts_ted:21942;fts2023:34032,A;B,a/a,yes/yes,33545352.1,33545352.1,True,False,True,copy: one contract,,A,2023-03-31,2026-09-30
+C36,possible copies under another name or title,pair,first_part_cf_fts_ted:151130;cf_award_stage_2024_2025:96318,A;B,a/a,yes/yes,12473114.09,12473114.09,True,False,True,copy: one contract,,B,2025-02-11,2027-04-22
+C37,possible copies under another name or title,pair,first_part_cf_fts_ted:70404;cf_award_stage_2024_2025:40247,A;B,a/a,yes/yes,10000000.0,10000000.0,True,False,True,copy: one contract,,B,2024-05-20,2033-05-19
+C38,possible copies under another name or title,pair,first_part_cf_fts_ted:11142;first_part_cf_fts_ted:31645,A;B,a/a,yes/yes,15600000.0,15600000.0,True,False,True,copy: one contract,,B,2020-03-12,2032-03-11
+C39,possible copies under another name or title,pair,first_part_cf_fts_ted:31202;fts2023:10520,A;B,a/a,yes/yes,12500000.0,12500000.0,True,False,True,copy: one contract,,A,2024-04-01,2028-03-31
+C40,possible copies under another name or title,pair,first_part_cf_fts_ted:97673;cf_award_stage_2024_2025:76150,A;B,a/a,yes/yes,12760400.0,12760400.0,True,False,True,copy: one contract,,B,2024-11-01,2026-10-31
+C41,possible copies under another name or title,pair,first_part_cf_fts_ted:109857;cf_award_stage_2024_2025:25055,A;B,a/a,yes/yes,14832860.0,14832860.0,True,False,True,copy: one contract,,B,2024-04-01,2029-04-02
+C42,possible copies under another name or title,pair,first_part_cf_fts_ted:36250;fts2023:1637,A;B,a/a,yes/yes,30464467.0,30464467.0,True,False,True,copy: one contract,,A,2023-01-12,2026-06-04
+C43,possible copies under another name or title,pair,first_part_cf_fts_ted:17945;fts2023:9205,A;B,e/e,yes/yes,,,False,False,True,copy: one contract; no value,,A,2023-04-01,2033-03-31
+C44,possible copies under another name or title,pair,first_part_cf_fts_ted:51334;fts2122:54370,A;B,a/a,yes/yes,11311233.6,11311233.6,True,False,True,copy: one contract,,A,2022-04-01,2030-03-31
+C45,possible copies under another name or title,pair,first_part_cf_fts_ted:51335;fts2122:54371,A;B,a/a,yes/yes,22297065.52,10985831.92,False,False,True,copy: one contract,,A,2022-04-01,2030-03-31
+C46,possible copies under another name or title,pair,first_part_cf_fts_ted:35243;fts2023:37119,A;B,a/a,yes/yes,8000000.0,8000000.0,True,False,True,copy: one contract,,A,2023-04-27,2033-04-26
+C47,possible copies under another name or title,pair,first_part_cf_fts_ted:19044;fts2023:19748,A;B,a/a,yes/yes,8674545.0,8674545.0,True,False,True,copy: one contract,,A,2023-10-01,2029-03-31
+C48,possible copies under another name or title,pair,first_part_cf_fts_ted:20266;first_part_cf_fts_ted:100327,A;B,a/a,yes/yes,19074327.0,19074327.0,True,False,True,copy: one contract,,A,2024-01-01,2035-12-31
+C49,possible copies under another name or title,pair,first_part_cf_fts_ted:81836;cf_award_stage_2024_2025:25701,A;B,a/a,yes/yes,8153500.0,8153500.0,True,False,True,copy: one contract,,B,2024-05-01,2028-04-30
+C50,possible copies under another name or title,pair,first_part_cf_fts_ted:27991;fts2023:17576,A;B,a/a,yes/yes,9936290.0,9936290.0,True,False,True,copy: one contract,,A,2023-10-01,2030-03-31
+I01,two notices of one facilities contract,pair,first_part_cf_fts_ted:24920;first_part_cf_fts_ted:24921,A;B,a/a,yes/yes,770000000.0,770000000.0,True,False,True,copy: one contract,,B,2023-05-31,2031-03-31
+S01,three named awards,pair,first_part_cf_fts_ted:113493;first_part_cf_fts_ted:113494,A;B,a/a,yes/yes,2282202216.0,2282202216.0,True,False,True,copy: one contract,,B,,
+S02,three named awards,pair,cf_award_stage_2024_2025:93256;first_part_cf_fts_ted:149848,A;B,a/a,yes/yes,223200000.0,186000000.0,False,False,True,copy: one contract,,rule 12 order,2024-08-01,2026-04-30
+S03,three named awards,single,first_part_cf_fts_ted:100334;first_part_cf_fts_ted:100335,A;A,e/e,,,,False,False,True,no value (sum the buyer does not pay),,,,

@@ -1,0 +1,462 @@
+[
+ [
+  "rule15_public_body_suppliers",
+  "Suppliers that are public bodies, reported separately"
+ ],
+ [
+  "rule18_largest_framework_ceiling",
+  "Largest contracts: framework ceiling, given no value"
+ ],
+ [
+  "rule18_largest_wrong_value",
+  "Largest contracts: wrong value with the right figure not shown, given no value"
+ ],
+ [
+  "rule18_largest_not_buyer_payment",
+  "Largest contracts: sum the buyer does not pay, given no value"
+ ],
+ [
+  "rule18_largest_copy_removed",
+  "Largest contracts: copy of another contract, removed"
+ ],
+ [
+  "rule18_largest_value_lowered",
+  "Largest contracts: value lowered to the figure in the notice"
+ ],
+ [
+  "rule18_largest_value_raised",
+  "Largest contracts: value raised to the figure in the notice"
+ ],
+ [
+  "rule18_largest_inferred_confirmed",
+  "Largest contracts: figure inferred and confirmed by a second reader"
+ ],
+ [
+  "rule18_largest_inferred_disagreed",
+  "Largest contracts: figure inferred, second reader disagreed, given no value"
+ ],
+ [
+  "rule18_largest_total_not_buyer_payment",
+  "Largest contracts: total that the buyer does not pay, given no value"
+ ],
+ [
+  "rule18_largest_revenue_concession",
+  "Largest contracts: revenue concession, given no value"
+ ],
+ [
+  "rule18_largest_total_not_split",
+  "Largest contracts: total for several suppliers or lots with no own part shown, given no value"
+ ],
+ [
+  "rule18_largest_split_half_kept",
+  "Largest contracts: half of a split pair kept at its value"
+ ],
+ [
+  "rule2_award_notice_without_contract_details",
+  "Contract award notice (UK6) with no contract details notice (UK7), left out"
+ ],
+ [
+  "rule2_transparency_notice_without_award",
+  "Transparency notice (UK5) with no award, left out"
+ ],
+ [
+  "rule4_vat_only_values",
+  "Values given with VAT only divided by 1.2"
+ ],
+ [
+  "rule4_euro_monthly_rate",
+  "Euro values converted at the European Central Bank's monthly rate"
+ ],
+ [
+  "rule9_earlier_notice_end",
+  "Earlier-notice end applied"
+ ],
+ [
+  "rule10_modifications_and_terminations",
+  "Modifications and terminations applied"
+ ],
+ [
+  "rule1_consortium_award",
+  "Award to a group of firms acting together, held by one supplier at full value"
+ ],
+ [
+  "rule10_update_untied",
+  "Update notice untied from an award it did not belong to"
+ ],
+ [
+  "rule12_broken_character_copies",
+  "Copies under supplier names with broken characters removed"
+ ],
+ [
+  "rule9_end_from_own_start",
+  "End taken from the award's own start (Find a Tender, 2021 and 2022)"
+ ],
+ [
+  "rule9_default_end_lengths",
+  "Default end lengths drawn from contracts with a stated end or duration"
+ ],
+ [
+  "rule12_identical_earlier_notice",
+  "Identical earlier notice of the same procedure counted once (rule 12)"
+ ],
+ [
+  "rule6_shared_values_and_approved_lists",
+  "Shared values counted across the whole procedure; approved-list wording treated as a framework sign"
+ ],
+ [
+  "rule6_negated_framework_title",
+  "Negated framework words in a title not treated as a framework sign"
+ ],
+ [
+  "rule4_ted_export_year_rate",
+  "Tenders Electronic Daily values converted back at the portal's rate for the year of export"
+ ],
+ [
+  "rule15_public_owned_suppliers",
+  "Suppliers owned by public bodies reported separately (rule 15)"
+ ],
+ [
+  "rule2_private_company_buyers",
+  "Buyers that are private companies reported separately (rule 2)"
+ ],
+ [
+  "rule4_defence_page_total",
+  "Defence notices whose data file multiplies the value by the years or months on the form: the page total kept, the product in the range top (rule 4)"
+ ],
+ [
+  "rule12_copies_after_page_totals",
+  "Copies that arise once the page totals and the real buyers are applied, counted once (rule 12, run again after rules 4 and 14)"
+ ],
+ [
+  "rule1_group_of_firms_full_value",
+  "Awards to a group of firms acting together held at the award's full value (rule 1)"
+ ],
+ [
+  "rule3_start_after_stock_date_readers",
+  "Services that start after 31 July 2025, as two blind readers judged the notice: not in force (rule 3)"
+ ],
+ [
+  "rule4_ted_round_monthly_rate",
+  "Tenders Electronic Daily euro values at the monthly rate when round, else the export-year rate (rule 4)"
+ ],
+ [
+  "rule5_one_supplier_twice_scotland_wales",
+  "Further records naming one supplier twice at their full value: Scottish and Welsh portals (rule 5)"
+ ],
+ [
+  "rule7_identical_after_rules",
+  "Identical records of one notice that remain after the rules, counted once (rule 7, run again after the rules)"
+ ],
+ [
+  "rule9_default_end_after_2100",
+  "Default ends after 2100: the start plus the median of all stated lengths (rule 9)"
+ ],
+ [
+  "rule12_copies_by_reference",
+  "Copies that carry the other notice's reference or number counted once (rule 12)"
+ ],
+ [
+  "rule5_two_spellings",
+  "Records of one award naming one company in two spellings counted once (rule 5)"
+ ],
+ [
+  "rule18_two_readers_named_award_01",
+  "The EE and British Telecommunications award at its two readers' value (rule 18)"
+ ],
+ [
+  "rule2_transparency_by_notice_type",
+  "Transparency notices found by notice type or by a later notice of the procedure: not counted on their own (rule 2)"
+ ],
+ [
+  "rule7_and_12_after_reader_verdicts",
+  "Copies and identical records tested again after the later two-reader verdicts (rules 7 and 12)"
+ ],
+ [
+  "rule18_two_readers_one_contract_records",
+  "Records of one contract judged by two blind readers: kept record, halves and copies (rules 18, 5 and 12)"
+ ],
+ [
+  "rule18_two_readers_own_values_over_1bn",
+  "Awards above £1bn left with one reader's verdict, judged by two blind readers: own values (rule 18)"
+ ],
+ [
+  "rule12_other_name_copies_kept",
+  "Copies under another buyer name or title kept: blind check below the pass mark (rule 12)"
+ ],
+ [
+  "rule2_transparency_by_own_text",
+  "Transparency notices found by their own text or by their procedure's text: not counted on their own (rule 2)"
+ ],
+ [
+  "rule7_and_12_after_transparency",
+  "Copies and identical records tested again after the transparency notices left out (rules 7 and 12)"
+ ],
+ [
+  "rule4_lost_decimal_point",
+  "An award whose published figure lost its decimal point, taken at its own figure once (rule 4)"
+ ],
+ [
+  "rule18_awards_250m_after_merging",
+  "Awards of £250m or more once copies are merged: two blind readers (rule 18)"
+ ],
+ [
+  "rule6_framework_award_notices",
+  "Framework award notices with several suppliers per lot: no value (rule 6)"
+ ],
+ [
+  "rule4_calloffs_own_value",
+  "Call-offs restored at the award notice's own value (rule 4)"
+ ],
+ [
+  "rule18_calloffs_own_value_differs",
+  "Call-offs whose own value differs from the compiled value: two blind readers (rule 18)"
+ ],
+ [
+  "rule18_calloffs_tender_ratio",
+  "Call-offs at 9.9 or more times their tender value, as an audit listed them: two blind readers (rule 18)"
+ ],
+ [
+  "rule12_other_name_copies",
+  "Copies under another buyer name or title counted once (rule 12)"
+ ],
+ [
+  "rule7_identical_records",
+  "Identical records of one notice counted once (rule 7)"
+ ],
+ [
+  "rule12_two_readers_named_award_02",
+  "Two notices of one facilities contract counted once: two blind readers (rule 12)"
+ ],
+ [
+  "rule12_copies_after_restores",
+  "Copies found after the restores counted once (rule 12)"
+ ],
+ [
+  "rule10_two_readers_named_award_03",
+  "An earlier award replaced by the later award of the same requirement: two blind readers (rule 10)"
+ ],
+ [
+  "rule18_two_readers_named_award_04",
+  "A sum the buyer does not pay: no value, two blind readers (rule 18)"
+ ],
+ [
+  "rule12_two_readers_named_award_05",
+  "One contract on two portals counted once: two blind readers (rule 12)"
+ ],
+ [
+  "rule15_nhs_bodies_by_name",
+  "Suppliers that are public bodies: NHS bodies by name, reported separately (rule 15)"
+ ],
+ [
+  "rule1_placeholders_pointing_elsewhere",
+  "Placeholder supplier text that refers to another document, such as 'as per attachment': no value (rule 1)"
+ ],
+ [
+  "rule6_framework_descriptions",
+  "Descriptions that set up a framework: no value (rule 6)"
+ ],
+ [
+  "rule4_ted_pound_figure_of_award",
+  "A Tenders Electronic Daily record given the pound figure of the same award (rule 4)"
+ ],
+ [
+  "rule7_and_12_copies_after_full_values",
+  "Copies found after those full values counted once (rules 7 and 12)"
+ ],
+ [
+  "rule5_one_supplier_twice",
+  "A record naming one supplier twice counted once at its full value (rule 5)"
+ ],
+ [
+  "rule12_kept_copy_order",
+  "Kept copy chosen by rule 12's order in every copy group (rule 12)"
+ ],
+ [
+  "rule10_one_contract_identifier",
+  "Award notices under one contract identifier: the latest figure kept (rule 10)"
+ ],
+ [
+  "rule12_department_alias_copies",
+  "Copies under the department's alias for Building Digital UK counted once (rule 12)"
+ ],
+ [
+  "rule12_readers_named_copy",
+  "The copy the blind readers named kept (rule 12)"
+ ],
+ [
+  "rule18_awards_250m_after_copy_ends",
+  "Awards reaching £250m once the copy ends apply: two blind readers (rule 18)"
+ ],
+ [
+  "rule6_framework_flag_several_suppliers",
+  "Framework flag and several suppliers per lot: framework awards given no value, except those two blind readers judged own values (rule 6)"
+ ],
+ [
+  "rule6_further_framework_descriptions",
+  "Further descriptions that set up a framework: no value (rule 6)"
+ ],
+ [
+  "rule6_framework_title_wording",
+  "Framework title wording without call-off wording: no value (rule 6)"
+ ],
+ [
+  "rule5_further_one_supplier_twice",
+  "Further records naming one supplier twice at their full value (rule 5)"
+ ],
+ [
+  "rule5_further_two_suppliers_half",
+  "Further values shared by two suppliers split in half (rule 5)"
+ ],
+ [
+  "rule2_procurement_act_not_award",
+  "Procurement Act notices that are not award notices left out (rule 2)"
+ ],
+ [
+  "rule18_two_readers_named_award_06",
+  "A second judgment of the largest one-reader awards: a copy removed (rule 18)"
+ ],
+ [
+  "rule9_and_12_copy_stated_end",
+  "A kept copy with no stated end takes the stated end of its removed copy (rules 9 and 12)"
+ ],
+ [
+  "rule5_one_supplier_three_times",
+  "A record naming one supplier three times counted once at its full value (rule 5)"
+ ],
+ [
+  "rule6_calloff_held_as_place",
+  "A call-off held as a framework place given its own value (rule 6)"
+ ],
+ [
+  "rule1_empty_supplier_text",
+  "Empty supplier text given no value (rule 1)"
+ ],
+ [
+  "rule5_further_small_shared_values",
+  "Further small values shared by three or more suppliers: no value (rule 5)"
+ ],
+ [
+  "rule2_transparency_by_title",
+  "Transparency notices found by their titles not counted (rule 2)"
+ ],
+ [
+  "rule12_copies_left_by_fixes",
+  "Copies left by the fixes counted once (rule 12)"
+ ],
+ [
+  "rule4_award_own_amount",
+  "Single-award records given the award's own amount (rule 4)"
+ ],
+ [
+  "rule7_identical_left_by_fixes",
+  "Identical records left by the fixes counted once (rule 7)"
+ ],
+ [
+  "rule18_values_1bn_two_readers",
+  "Published values above £1bn, and values that reach that size under rules 5 and 6: two blind readers, agreed values kept (rule 18)"
+ ],
+ [
+  "rule10_latest_notice_value",
+  "Modifications: the latest notice's value kept (rule 10)"
+ ],
+ [
+  "rule12_copy_across_portals",
+  "Copies of one award on two portals counted once (rule 12)"
+ ],
+ [
+  "rule12_one_award_counted_once",
+  "Two records of one award counted once (rule 12)"
+ ],
+ [
+  "rule12_ted_pound_twin",
+  "Tenders Electronic Daily copies of an award with a pound figure elsewhere counted once (rule 12)"
+ ],
+ [
+  "rule15_public_body_supplier",
+  "Suppliers that are public bodies reported separately (rule 15)"
+ ],
+ [
+  "rule18_own_value",
+  "Single-supplier awards given no value as framework places, restored at the readers' agreed own value (rule 18)"
+ ],
+ [
+  "rule18_calloffs_20_largest",
+  "Call-offs by procurement method, the 20 largest: two readers' verdicts (rule 18)"
+ ],
+ [
+  "rule18_largest_judged_again",
+  "Largest contracts judged again by two blind readers, no agreed value, given no value (rule 18)"
+ ],
+ [
+  "rule18_calloffs_250m",
+  "Call-offs of £250m or more remaining: two blind readers (rule 18)"
+ ],
+ [
+  "rule18_no_earlier_verdict",
+  "Large contracts with no earlier verdict: two blind readers (rule 18)"
+ ],
+ [
+  "rule1_placeholder_extended",
+  "Placeholder supplier names, further patterns, given no value (rule 1)"
+ ],
+ [
+  "rule1_placeholder_no_value",
+  "Placeholder supplier names given no value (rule 1)"
+ ],
+ [
+  "rule2_veat_not_counted",
+  "Transparency (VEAT) notices not counted as awards (rule 2)"
+ ],
+ [
+  "rule3_starts_after_stock_date",
+  "Contracts starting after 31 July 2025 left out (rule 3)"
+ ],
+ [
+  "rule4_ecb_rates_from_2024",
+  "Euro values from 2024 converted at the European Central Bank's monthly rate"
+ ],
+ [
+  "rule5_half_two_suppliers",
+  "Value shared by two suppliers split in half (rule 5)"
+ ],
+ [
+  "rule5_small_shared_values",
+  "Small value shared by three or more suppliers: no value (rule 5)"
+ ],
+ [
+  "rule5_shared_ceilings",
+  "Shared framework ceilings: no value (rule 5)"
+ ],
+ [
+  "rule6_calloff_title",
+  "Call-off title keeps its value (rule 6)"
+ ],
+ [
+  "rule6_flag_alone",
+  "Structured framework flag alone does not remove a value (rule 6)"
+ ],
+ [
+  "rule6_no_sign",
+  "No framework sign: value kept (rule 6)"
+ ],
+ [
+  "rule6_title_sign_without_calloff",
+  "Framework title sign without call-off wording: no value (rule 6)"
+ ],
+ [
+  "rule9_contract_period_start",
+  "Start taken from the award notice's contract period (rule 9)"
+ ],
+ [
+  "rule9_end_after_2100_missing",
+  "Ends after 2100 taken as missing (rule 9)"
+ ],
+ [
+  "rule6_calloff_title.title",
+  "Call-off wording in the title keeps its value (rule 6)"
+ ],
+ [
+  "rule6_calloff_title.method",
+  "Call-off by procurement method keeps its value (rule 6)"
+ ]
+]

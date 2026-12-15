@@ -1,0 +1,15 @@
+item,group,r1,r2,agree,entry,final_status
+M01,norm:jacobs europe holdco,cabinet_office,cabinet_office,True,Jacobs,on a list
+M02,norm:motorola solutions holding one,neither,neither,True,,on neither
+M03,norm:bt,cabinet_office,cabinet_office,True,BT,on a list
+M04,norm:ibm north region,cabinet_office,cabinet_office,True,IBM,on a list
+M05,norm:hardwicke investments,neither,neither,True,,on neither
+M06,norm:reed in partnership,neither,neither,True,,on neither
+M07,norm:john graham,neither,neither,True,,on neither
+M08,norm:veolia,neither,neither,True,,on neither
+M09,norm:mace finance,neither,neither,True,,on neither
+M10,norm:bytes technology,neither,neither,True,,on neither
+M11,norm:cgi europe,cabinet_office,cabinet_office,True,CGI,on a list
+M12,norm:edf energy,neither,neither,True,,on neither
+M13,norm:wates,neither,neither,True,,on neither
+M14,norm:morgan sindall,neither,neither,True,,on neither

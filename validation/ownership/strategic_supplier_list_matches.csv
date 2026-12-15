@@ -1,0 +1,440 @@
+strategic_supplier,list_name,list_version,valid_from,valid_to,group_id,ch_number,in_main,census_verdict,census_confirmed
+Accenture,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,norm:accenture,04757301,True,correct,True
+Accenture,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G047033,04757301,True,correct,True
+Amey,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,STEM:amey,02564794;01922327;05428762,True,cannot_judge,False
+Amey,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G022822,,True,correct,True
+Amey,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G035568,,False,,False
+Arqiva,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080325,,True,correct,True
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G020419,00688424,True,cannot_judge,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G001774,00688424;04370899,True,correct,True
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G016777,00688424,True,cannot_judge,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G023865,02236832,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G021492,02236832,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G039627,,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G079458,00688424,True,cannot_judge,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G025310,,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G049662,,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G067301,00688424,True,cannot_judge,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G008601,00688424,True,correct,True
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G044398,,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G016754,03062722,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G078253,,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080340,,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080342,00688424,True,correct,True
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080328,,False,,False
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G035932,00688424,True,correct,True
+Atkins,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G058986,,False,,False
+Atos,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,norm:atos it services,01245534,False,,False
+Atos,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G053766,,False,,False
+Atos,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G011768,10208312,False,,False
+Atos,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G042947,,False,,False
+Babcock,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G043314,00434529,False,,False
+Babcock,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G073891,02342138,False,,False
+Babcock,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G036249,06717269,False,,False
+Babcock,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G018108,02817838,False,,False
+Babcock,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G032212,,False,,False
+Babcock,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G045166,,False,,False
+Babcock,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G018206,SC220243,False,,False
+Babcock,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G078019,02959785,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G047451,06160534,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G055966,01996687,True,cannot_judge,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G037266,01337451,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G052436,01470151,True,correct,True
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G045105,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G078432,04164801,False,cannot_judge,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G005967,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G030113,01842252,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G016538,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G032105,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G017508,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G046288,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G023317,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G040591,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080332,01996687,True,cannot_judge,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080317,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G065804,,False,,False
+BAE Systems,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G071196,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080296,01800000;02382161,False,cannot_judge,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080298,01800000,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,norm:bt,04190816;02216369,True,correct,True
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G058265,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G058470,10690039,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G078431,01800000,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G069972,04190816,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080331,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080338,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G065305,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080318,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080316,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G018697,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080344,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G005308,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080314,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G047530,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080330,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G039061,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G061222,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080329,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G022376,04190816,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G015721,,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G026022,01800000,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G052007,02410810,False,,False
+BT Plc,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080341,,False,,False
+Capgemini,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,norm:capgemini,00943935,False,,False
+Capgemini,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G056334,,False,,False
+Capgemini,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G064472,,False,,False
+Capgemini,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G066961,03282049,False,cannot_judge,False
+Capita,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,STEM:capita,02299747;02018542;01094729,True,cannot_judge,False
+Capita,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G003639,,True,correct,True
+Capita,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G052045,15370298,False,,False
+Capita,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G047868,,False,,False
+Capita,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G002578,,False,,False
+Capita,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G023632,,False,,False
+Capita,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G022199,,False,,False
+Capita,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G026798,,True,correct,True
+Capita,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G014215,,False,,False
+Carillion,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080333,00594581,False,,False
+Carillion,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080322,,True,correct,True
+Carillion,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080343,,False,,False
+CGI,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080285,00947968,False,cannot_judge,False
+CGI,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080313,,False,,False
+DHL,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G058168,00528867;02209019,False,,False
+DHL,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G022234,01184988,False,cannot_judge,False
+DHL,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G063865,,False,,False
+DHL,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G032846,,False,,False
+DHL,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G053116,,False,,False
+DHL,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080326,01671114,False,,False
+DXC,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G013091,00053419,False,,False
+DXC,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G064544,00963578,False,,False
+DXC,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G012547,,False,,False
+DXC,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G007117,,False,,False
+DXC,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G019708,,False,,False
+DXC,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G027982,,False,,False
+DXC,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G036248,00053419,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,norm:equans regeneration,01738371,False,cannot_judge,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G051586,01738371,False,cannot_judge,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G003527,00598379,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G003800,00598379,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G023396,01738371,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G052291,07214557,False,wrong,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G066441,,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080335,04243192,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G050055,,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G026500,,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G014425,,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G057927,03820315,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G071760,03814495,False,,False
+Engie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G019060,08155362,False,cannot_judge,False
+Fujitsu,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,norm:fujitsu services,00096056;NF000668,False,,False
+Fujitsu,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G056875,,True,correct,True
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,STEM:g4s,00390328;01046019;05121608,False,cannot_judge,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G013064,,True,correct,True
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G045115,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G066393,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G026017,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G053111,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G004649,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G013116,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G030576,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080337,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G016305,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G013225,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G023969,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G010422,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G066143,,False,,False
+G4S,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G064215,,False,,False
+IBM,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080312,00741598,False,cannot_judge,False
+IBM,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080299,00741598;01503908,True,cannot_judge,False
+Interserve,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G024567,00303359,False,cannot_judge,False
+Interserve,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G070974,05266443,False,,False
+Interserve,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G064449,00303359,False,cannot_judge,False
+Interserve,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G057694,03044398,False,,False
+Interserve,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G012174,,False,,False
+Interserve,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G076009,,True,correct,True
+ISS Facility Services Ltd,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G010132,01659837,False,wrong,False
+ISS Facility Services Ltd,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G055203,00890885,True,correct,True
+ISS Facility Services Ltd,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G006468,,False,,False
+ISS Facility Services Ltd,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G016345,,False,,False
+ISS Facility Services Ltd,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G077141,,False,,False
+Microsoft,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G026693,01624297,True,correct,True
+Microsoft,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G016892,01624297,True,correct,True
+Mitie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,STEM:mitie,02938041;02935593;00906936,False,cannot_judge,False
+Mitie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G078102,,True,correct,True
+Mitie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G021601,,False,,False
+Mitie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G064091,,False,,False
+Mitie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G059202,,False,,False
+Mitie,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G020504,,False,,False
+Motorola,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080302,00912182,False,,False
+Motorola,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G068278,00912182,True,cannot_judge,False
+Motorola,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G072487,00912182,False,,False
+Motorola,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080323,03985643,False,,False
+Oracle,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,norm:oracle corporation,01782505;05372540,False,,False
+Oracle,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G046793,,False,,False
+Oracle,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G018191,,False,,False
+Serco,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,STEM:serco,00242246;02048608;04687478,True,correct,True
+Serco,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G018551,,True,correct,True
+Sodexo,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G000258,00842846;14270762,True,correct,True
+Sodexo,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G004843,02680629,False,,False
+Sodexo,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G027248,,True,correct,True
+Sodexo,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G032568,02680629,False,,False
+Sodexo,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G068693,,True,correct,True
+Sopra Steria,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,norm:sopra steria,04077975,True,correct,True
+Sopra Steria,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G011873,,False,,False
+Virgin Media,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G038944,01785381,False,,False
+Virgin Media,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G043074,01785381,True,cannot_judge,False
+Virgin Media,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G003625,01785381,False,,False
+Virgin Media,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G050143,,False,,False
+Vodafone,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,norm:vodafone,01471587,True,correct,True
+Vodafone,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G052297,02225919,False,,False
+Vodafone,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G003395,02186565,False,cannot_judge,False
+Vodafone,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G017609,,False,,False
+Vodafone,Crown Representatives and Strategic Suppliers (September 2017),2017-09,2017-09-25,2018-01-14,G080334,,False,,False
+Accenture,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:accenture,04757301,True,correct,True
+Accenture,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G047033,04757301,True,correct,True
+Amey,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,STEM:amey,02564794;01922327;05428762,True,cannot_judge,False
+Amey,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G022822,,True,correct,True
+Amey,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G035568,,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G020419,00688424,False,cannot_judge,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G001774,00688424;04370899,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G016777,00688424,False,cannot_judge,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G023865,02236832,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G021492,02236832,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G039627,,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G079458,00688424,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G025310,,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G049662,,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G067301,00688424,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G008601,00688424,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G044398,,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G016754,03062722,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G078253,,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080340,,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080342,00688424,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080328,,False,,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G035932,00688424,False,cannot_judge,False
+AtkinsRéalis,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G058986,,False,,False
+Atos,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:atos it services,01245534,False,cannot_judge,False
+Atos,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G053766,,False,,False
+Atos,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G011768,10208312,False,,False
+Atos,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G042947,,False,,False
+AWS,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G050971,FC034225,False,,False
+AWS,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G056281,,False,,False
+AWS,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:amazon web services emea sarl branch,FC034225,False,,False
+AWS,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G026028,,False,,False
+Babcock,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G043314,00434529,False,,False
+Babcock,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G073891,02342138,False,,False
+Babcock,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G036249,06717269,False,,False
+Babcock,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G018108,02817838,False,,False
+Babcock,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G032212,,False,,False
+Babcock,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G045166,,False,,False
+Babcock,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G018206,SC220243,False,,False
+Babcock,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G078019,02959785,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G047451,06160534,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G055966,01996687,True,cannot_judge,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G037266,01337451,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G052436,01470151,True,correct,True
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G045105,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G078432,04164801,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G005967,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G030113,01842252,False,cannot_judge,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G016538,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G032105,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G017508,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G046288,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G023317,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G040591,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080332,01996687,True,cannot_judge,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080317,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G065804,,False,,False
+BAE Systems,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G071196,,False,,False
+Balfour Beatty,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,STEM:balfour,04482405;01062438;02067112,True,cannot_judge,False
+Balfour Beatty,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G015259,,False,,False
+Balfour Beatty,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G046524,,False,,False
+Balfour Beatty,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080320,,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:equans regeneration,01738371,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G070175,02644726,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G003527,00598379,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G056207,02995525,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G071593,03460378;00707875,False,wrong,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G012622,,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G023396,01738371,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G052291,07214557,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G071079,,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080335,04243192,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G050055,,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G033529,,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G014425,,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G072357,,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G017219,,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G056794,,False,,False
+Bouygues Group UK,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G019060,08155362,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080296,01800000;02382161,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080298,01800000,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:bt,04190816;02216369,True,correct,True
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G058265,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G058470,10690039,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G078431,01800000,False,cannot_judge,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G069972,04190816,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080331,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080338,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G065305,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080318,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080316,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G018697,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080344,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G005308,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080314,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G047530,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080330,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G039061,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G061222,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080329,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G022376,04190816,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G015721,,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G026022,01800000,False,cannot_judge,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G052007,02410810,False,,False
+BT,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080341,,False,,False
+Capgemini,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:capgemini,00943935,False,,False
+Capgemini,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G056334,,False,,False
+Capgemini,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G064472,,False,,False
+Capgemini,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G066961,03282049,False,cannot_judge,False
+Capita,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,STEM:capita,02299747;02018542;01094729,True,cannot_judge,False
+Capita,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G003639,,True,correct,True
+Capita,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G052045,15370298,False,wrong,False
+Capita,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G047868,,False,,False
+Capita,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G002578,,False,,False
+Capita,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G023632,,False,,False
+Capita,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G022199,,False,,False
+Capita,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G026798,,True,correct,True
+Capita,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G014215,,False,,False
+CGI,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080285,00947968,False,,False
+CGI,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080313,,False,,False
+Computacenter,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:computacenter,01584718;03110569,True,cannot_judge,False
+Computacenter,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G022327,01584718,True,correct,True
+Deloitte,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:deloitte,OC303675;OC353059,False,correct,False
+Deloitte,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G018809,,False,,False
+Deloitte,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G071002,,False,,False
+Deloitte,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G028629,,False,,False
+Deloitte,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G042729,,False,,False
+Deloitte,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080319,,False,,False
+DXC Technology,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G013091,00053419,False,,False
+DXC Technology,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G064544,00963578,False,,False
+DXC Technology,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G012547,,False,,False
+DXC Technology,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G007117,,True,correct,True
+DXC Technology,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G019708,,False,,False
+DXC Technology,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G027982,,False,,False
+DXC Technology,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G036248,00053419,False,,False
+EY,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:ernst & young,OC300001;05458987,False,,False
+EY,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G077992,OC300001,False,,False
+EY,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G079011,OC300001,False,,False
+EY,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G073025,,False,,False
+EY,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G034127,,False,,False
+Fujitsu,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:fujitsu services,00096056;NF000668,False,cannot_judge,False
+Fujitsu,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G056875,,True,correct,True
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,STEM:g4s,00390328;01046019;05121608,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G013064,,False,correct,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G045115,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G066393,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G026017,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G053111,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G004649,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G013116,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G030576,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080337,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G016305,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G013225,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G023969,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G010422,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G066143,,False,,False
+G4S - Allied Universal (AU),Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G064215,,False,,False
+IBM,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080312,00741598,False,,False
+IBM,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080299,00741598;01503908,True,cannot_judge,False
+ISS,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G010132,01659837,False,,False
+ISS,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G055203,00890885,False,,False
+ISS,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G006468,,False,,False
+ISS,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G016345,,False,,False
+ISS,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G077141,,False,,False
+Jacobs,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080287,02594504,False,cannot_judge,False
+Jacobs,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G030719,01120437,False,wrong,False
+Jacobs,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G029413,01120437,False,,False
+Jacobs,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G016038,,False,,False
+Jacobs,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G075659,02594504,False,,False
+Jacobs,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080321,02594504,False,,False
+KBR,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G023063,00645125,False,,False
+KBR,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G034847,00645125,False,,False
+Kier,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G000793,02651873,True,cannot_judge,False
+Kier,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G063740,,False,,False
+Kier,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G038928,,False,,False
+Kier,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G056142,,False,,False
+Kier,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G051553,,False,,False
+Kier,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G032755,,False,,False
+Kier,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G017608,,False,,False
+KPMG,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:kpmg,OC301540;03580549,False,,False
+KPMG,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G063144,,False,,False
+KPMG,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G063246,,False,,False
+KPMG,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G011001,03110745,False,,False
+KPMG,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G028566,,False,,False
+KPMG,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080336,,False,,False
+Laing O’Rourke,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G020381,04309402,False,,False
+Laing O’Rourke,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G042120,04309402,False,cannot_judge,False
+Laing O’Rourke,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G063213,,False,,False
+Leidos,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G059521,SC112421,False,cannot_judge,False
+Leidos,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080339,,False,,False
+Leidos,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G017321,,True,correct,True
+Leidos,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G012861,,False,,False
+Leidos,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080324,,False,,False
+Microsoft,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G026693,01624297,True,correct,True
+Microsoft,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G016892,01624297,True,correct,True
+Mitie,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,STEM:mitie,02938041;02935593;00906936,True,cannot_judge,False
+Mitie,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G078102,,True,correct,True
+Mitie,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G021601,,False,,False
+Mitie,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G064091,,False,,False
+Mitie,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G059202,,False,,False
+Mitie,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G020504,,False,,False
+Mott MacDonald,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:mott macdonald,01243967,True,correct,True
+Mott MacDonald,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G077717,,True,correct,True
+Mott MacDonald,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G023406,,False,,False
+Mott MacDonald,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080327,,False,,False
+Mott MacDonald,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G022019,01243967,True,correct,True
+Mott MacDonald,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G012208,01110949,True,correct,True
+Mott MacDonald,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G030815,,False,,False
+Oracle,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:oracle corporation,01782505;05372540,False,,False
+Oracle,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G046793,,False,,False
+Oracle,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G018191,,False,,False
+PwC,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:pricewaterhousecoopers,OC303525,False,,False
+PwC,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G004827,,False,,False
+PwC,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G008287,,False,,False
+PwC,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G062783,,False,,False
+PwC,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G027117,,False,,False
+PwC,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G007074,,False,,False
+PwC,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G007964,OC303525,False,,False
+PwC,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G032068,,False,,False
+Serco,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,STEM:serco,00242246;02048608;04687478,True,correct,True
+Serco,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G018551,,True,correct,True
+Sodexo,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G000258,00842846;14270762,True,correct,True
+Sodexo,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G004843,02680629,False,,False
+Sodexo,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G027248,,True,correct,True
+Sodexo,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G032568,02680629,False,wrong,False
+Sodexo,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G068693,,True,correct,True
+Sopra Steria,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:sopra steria,04077975,True,correct,True
+Sopra Steria,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G011873,,False,,False
+Thales,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G060424,00868273,False,,False
+Thales,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G009023,,False,,False
+Thales,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G000983,,False,,False
+Thales,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G046538,,False,,False
+Thales,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G062714,,False,,False
+Tilbury Douglas,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G024567,00303359,False,,False
+Tilbury Douglas,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G070974,05266443,False,,False
+Tilbury Douglas,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G064449,00303359,True,correct,True
+Tilbury Douglas,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G057694,03044398,False,cannot_judge,False
+Tilbury Douglas,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G012174,,False,,False
+Tilbury Douglas,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G076009,,False,,False
+Virgin Media O2,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G038944,01785381,False,,False
+Virgin Media O2,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G043074,01785381,False,,False
+Virgin Media O2,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G003625,01785381,False,cannot_judge,False
+Virgin Media O2,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G050143,,False,,False
+Vodafone,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,norm:vodafone,01471587,True,correct,True
+Vodafone,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G052297,02225919,False,,False
+Vodafone,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G003395,02186565,False,cannot_judge,False
+Vodafone,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G017609,,False,,False
+Vodafone,Crown Representatives and strategic suppliers,2025-07-01,2025-07-01,2025-07-31,G080334,,False,,False

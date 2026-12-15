@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "SUPDEP: data and code for 'What the Record Knew: Strength of Knowledge About Supplier Dependence in Open UK Procurement Data'"
+version: 1.0.0
+type: dataset
+authors:
+  - name: "The SUPDEP authors"
+url: "https://github.com/dr0/SUPDEP"
+repository-code: "https://github.com/dr0/SUPDEP"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - "supplier dependence"
+  - "public procurement"
+  - "strength of knowledge"
+  - "fat tails"
+  - "cautionary principle"

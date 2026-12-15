@@ -1,0 +1,34 @@
+merged_group,member_group,main_member,parent_uk,ultimate
+norm:jacobs europe holdco,G080308,True,JACOBS EUROPE HOLDCO LIMITED,Jacobs Solutions Inc 
+norm:jacobs europe holdco,G080287,False,JACOBS EUROPE HOLDCO LIMITED,Jacobs Solutions Inc 
+norm:jacobs europe holdco,G080290,False,JACOBS EUROPE HOLDCO LIMITED,Jacobs Solutions Inc 
+norm:jacobs europe holdco,G080291,False,JACOBS EUROPE HOLDCO LIMITED,Jacobs Solutions Inc 
+norm:motorola solutions holding one,G080306,True,MOTOROLA SOLUTIONS UK HOLDING ONE LIMITED,"Motorola Solutions, Inc"
+norm:motorola solutions holding one,G080302,False,MOTOROLA SOLUTIONS UK HOLDING ONE LIMITED,"Motorola Solutions, Inc"
+norm:bt,G080296,True,BT GROUP PLC,BT GROUP PLC
+norm:bt,G080298,False,BT GROUP PLC,BT GROUP PLC
+norm:bt,norm:bt,False,BT GROUP PLC,BT GROUP PLC
+norm:ibm north region,G080299,False,IBM NORTH REGION HOLDINGS,International Business Machines Corporation
+norm:ibm north region,G080312,True,IBM NORTH REGION HOLDINGS,International Business Machines Corporation
+norm:hardwicke investments,G080288,False,HARDWICKE INVESTMENTS LIMITED,HARDWICKE INVESTMENTS LIMITED
+norm:hardwicke investments,G080293,True,HARDWICKE INVESTMENTS LIMITED,HARDWICKE INVESTMENTS LIMITED
+norm:reed in partnership,norm:reed in partnership,True,REED IN PARTNERSHIP LIMITED,REED IN PARTNERSHIP LIMITED
+norm:reed in partnership,G080311,False,REED IN PARTNERSHIP LIMITED,REED IN PARTNERSHIP LIMITED
+norm:john graham,G080286,True,JOHN GRAHAM HOLDINGS LIMITED,JOHN GRAHAM HOLDINGS LIMITED
+norm:john graham,G080295,False,JOHN GRAHAM HOLDINGS LIMITED,JOHN GRAHAM HOLDINGS LIMITED
+norm:veolia,G080300,True,VEOLIA UK LIMITED,Veolia Environnement Sa
+norm:veolia,G080310,False,VEOLIA UK LIMITED,Veolia Environnement Sa
+norm:mace finance,G080315,True,MACE FINANCE LIMITED,MACE FINANCE LIMITED
+norm:mace finance,G080304,False,MACE FINANCE LIMITED,MACE FINANCE LIMITED
+norm:bytes technology,G080303,True,BYTES TECHNOLOGY GROUP PLC,BYTES TECHNOLOGY GROUP PLC
+norm:bytes technology,G080301,False,BYTES TECHNOLOGY GROUP PLC,BYTES TECHNOLOGY GROUP PLC
+norm:cgi europe,G080307,True,CGI GROUP HOLDINGS EUROPE LIMITED,Cgi Inc.
+norm:cgi europe,G080313,False,CGI GROUP HOLDINGS EUROPE LIMITED,Cgi Inc.
+norm:cgi europe,G080285,False,CGI GROUP HOLDINGS EUROPE LIMITED,Cgi Inc.
+norm:edf energy,norm:edf energy,False,EDF ENERGY (UK) LIMITED,EDF ENERGY (UK) LIMITED
+norm:edf energy,G080289,True,EDF ENERGY (UK) LIMITED,EDF ENERGY (UK) LIMITED
+norm:wates,G080305,False,WATES GROUP LIMITED,WATES GROUP LIMITED
+norm:wates,G080292,False,WATES GROUP LIMITED,WATES GROUP LIMITED
+norm:wates,G080297,True,WATES GROUP LIMITED,WATES GROUP LIMITED
+norm:morgan sindall,G080294,False,MORGAN SINDALL GROUP PLC,MORGAN SINDALL GROUP PLC
+norm:morgan sindall,G080309,True,MORGAN SINDALL GROUP PLC,MORGAN SINDALL GROUP PLC

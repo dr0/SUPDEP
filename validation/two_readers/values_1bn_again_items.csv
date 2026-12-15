@@ -1,0 +1,8 @@
+item,kind,record,key,ocid,source,buyer,lot_key,published_gbp,remaining_gbp
+N01,single,A,fts2023:174,ocds-h6vhtk-02b402,fts,Ministry of Defence,default,1634221030,583326118
+N02,single,A,first_part_cf_fts_ted:104062,ocds-h6vhtk-03128f,fts,Eastern Green Link 2 Limited,default,1307000000,842388356
+N03,single,A,first_part_cf_fts_ted:3139,ocds-b5fd17-7dfad696-628a-48c9-adcd-33a47b7dfa11,cf,"NHS SOUTH, CENTRAL AND WEST COMMISSIONING SUPPORT UNIT",default,1056052696,492882442
+P01,pair_copy,A,first_part_cf_fts_ted:42392,ocds-b5fd17-2c99abd8-95fb-48de-9b37-c277fc9868b6,cf,ATAMIS LTD,default,1561919689,554160547
+P01,pair_copy,B,fts2122:47056,ocds-h6vhtk-030d0f,fts,Secretary of State for the Home Department - Home Office (Police),1,1561919689,131244641
+P02,pair_in_force,A,first_part_cf_fts_ted:8370,ocds-b5fd17-28f18ec8-a1ef-4c00-b302-522d3cece699,cf,NEST Scheme Administration,default,1500000000,826622843
+P02,pair_in_force,B,fts2023:32615,ocds-h6vhtk-03d82e,fts,NATIONAL EMPLOYMENT SAVINGS TRUST (NEST) CORPORATION,1,1500000000,443835616

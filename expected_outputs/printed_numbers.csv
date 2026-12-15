@@ -1,0 +1,2123 @@
+n,kind,printed_in,row,column,display,key,table_check
+1,figure,Section 4.1,,,£18.61bn,cutoff.cf_gap.bound_missing_gbp,
+2,figure,Section 4.3,,,24,rule_texts.inclusive_one_day_brackets,
+3,figure,Section 4.3,,,8,carillion.link.by_name,
+4,figure,Section 4.3,,,11,carillion.rows_with_value,
+5,figure,Section 4.3,,,26,failure_cases_full_record.nrs.contracts_tied_by_name,
+6,figure,Section 4.3,,,31,failure_cases_full_record.nrs.contracts_with_value,
+7,figure,Section 4.4,,,71,list_status_readers.two_blind_readers,
+8,figure,Section 4.4,,,92,list_status_readers.ls_all.groups,
+9,figure,Section 4.4,,,5,list_status_readers.two_readers_on_a_list,
+10,figure,Section 4.7,,,14,validation.n_rows,
+11,figure,Section 5.1,,,"341,255",paper.field_share.rows,
+12,figure,Section 5.1,,,£232.54bn,headline_stock.in_force.best.live,
+13,figure,Section 5.1,,,£212.17bn,paper.end_alt_low_total.best,
+14,figure,Section 5.1,,,£243.98bn,paper.end_alt_high_total.best,
+15,figure,Section 5.1,,,"130,000",consistency_checks.kappa_base.rows.N,
+16,figure,Section 5.1,,,36,framework_flag_check.combined.ceiling,
+17,figure,Section 5.1,,,"1,672",framework_flag_b.population.rows,
+18,figure,Section 5.1,,,£3.56bn,framework_flag_ceiling_adjustment.value,
+19,figure,Section 5.1,,,£2.77bn,framework_flag_ceiling_adjustment.value_lo,
+20,figure,Section 5.1,,,£4.26bn,framework_flag_ceiling_adjustment.value_hi,
+21,figure,Section 5.1,,,£228.98bn,adjusted_headline.value,
+22,figure,Section 5.1,,,£228.29bn,adjusted_headline.value_lo,
+23,figure,Section 5.1,,,£229.77bn,adjusted_headline.value_hi,
+24,figure,Section 5.1,,,£438.15bn,mech.value,
+25,figure,Figure 2,,,84,figure2.other_lines,
+26,figure,Section 5.1,,,"39,769",consistency_checks.kappa_base.groups.N,
+27,figure,Section 5.1,,,0.82,kappa_100.mean,
+28,figure,Section 5.1,,,0.77,kappa_100.min,
+29,figure,Section 5.1,,,0.87,kappa_100.max,
+30,figure,Section 5.1,,,0.82,limitation_checks.kappa_variants.mean_lo,
+31,figure,Section 5.1,,,0.85,limitation_checks.kappa_variants.mean_hi,
+32,figure,Section 5.1,,,0.32,paper.cal_project.alpha_3.5.line3_used,
+33,figure,Section 5.1,,,398,paper.top_percentile_share.best.groups,
+34,figure,Section 5.1,,,68.6%,paper.top_percentile_share.best,
+35,figure,Section 5.1,,,15.6%,paper.top_ten_share.best,
+36,figure,Figure 3,,,"39,769",consistency_checks.kappa_base.groups.N,
+37,figure,Section 5.2,,,92,paper.footprint_groups.best,
+38,figure,Section 5.2,,,89,footprint.after_stock_date_left_out.groups,
+39,figure,Section 5.2,,,110,placement.footprint.groups_all_30_alternatives,
+40,figure,Section 5.2,,,66,paper.footprint_offlist.best,
+41,figure,Section 5.2,,,2,b2.two_readers_cannot_tell_both,
+42,figure,Section 5.2,,,26,paper.footprint_onlist.best,
+43,figure,Section 5.2,,,67,one_group_moved.on_neither_plus_1,
+44,figure,Section 5.2,,,27,strict.of_92_keep_footprint,
+45,figure,Section 5.2,,,11,strict.of_92_keep_footprint.on_neither,
+46,figure,Section 5.2,,,Fifteen,footprint_count.knife.count,
+47,figure,Figure 4,,,92,paper.footprint_groups.best,
+48,figure,Section 5.2,,,60,paper.footprint_groups_more_bodies.best,
+49,figure,Section 5.2,,,150,paper.footprint_groups_low_value.best,
+50,figure,Section 5.3,,,89.8%,assumption_share.any_flag.value_share,
+51,figure,Section 5.3,,,86.6%,paper.assumption_share_stem_value.best,
+52,figure,Section 5.3,,,64.7%,assumption_share.group_by_name_stem.sole_value_share,
+53,figure,Section 5.3,,,16.0%,assumption_share.default_end.value_share,
+54,figure,Section 5.3,,,1.7%,paper.assumption_share_inferred_date.best,
+55,figure,Section 5.3,,,98.3%,dates.class.source.share,
+56,figure,Section 5.3,,,39.6%,assumption_share.new_batches.share,
+57,figure,Section 5.3,,,1 | one,validation.main.rows_differing,
+58,figure,Section 5.3,,,14,validation.n_rows,
+59,figure,Section 5.3,,,7.1%,validation.main.share,
+60,figure,Section 5.3,,,95%,validation.binomial_interval_level,
+61,figure,Section 5.3,,,0.2%,b.validation_share.1_of_14.exact_95_lower,
+62,figure,Section 5.3,,,33.9%,b.validation_share.1_of_14.exact_95_upper,
+63,figure,Section 5.3,,,0%,validation.main.share_lo,
+64,figure,Section 5.3,,,21.4%,validation.main.share_hi,
+65,figure,Section 5.3,,,106,rule4.defence.bridge_rows_touched,
+66,figure,Section 5.3,,,105,rule4.defence.bridge_contracts,
+67,figure,Section 5.3,,,£8.56bn,rule4.defence.product_range_top,
+68,figure,Section 5.3,,,0.78,independent.kappa.theirs_headline,
+69,figure,Section 5.3,,,0.82,independent.kappa.ours_mean,
+70,figure,Section 5.3,,,58,independent.claim2.theirs,
+71,figure,Section 5.3,,,57,f.claim2.merged.theirs_groups_merged,
+72,figure,Section 5.3,,,92,paper.footprint_groups.best,
+73,figure,Section 5.3,,,53,f.claim2.merged.common,
+74,figure,Section 5.3,,,£10.32bn,abs.independent.cause.best.row_match_total,
+75,figure,Section 5.3,,,4.4%,abs.independent.totals.best.diff_share,
+76,figure,Section 5.3,,,£52.96bn,abs.framework_values_kept,
+77,figure,Section 5.3,,,£29.39bn,comparison.cause.one_side_rows_net,
+78,figure,Section 5.3,,,18,claim_ratings.tally.above,
+79,figure,Section 5.3,,,11,claim_ratings.tally.equal,
+80,figure,Section 5.3,,,1,claim_ratings.tally.below,
+81,figure,Section 5.3,,,0.75,claim_ratings.ac2.quadratic,
+82,figure,Section 5.3,,,six,claim_ratings.n_claims,
+83,figure,Section 5.3,,,0.68,claim_ratings.ac2.quadratic_lo,
+84,figure,Section 5.3,,,0.90,claim_ratings.ac2.quadratic_hi,
+85,figure,Section 5.4,,,one,decision_test.main.n_10.m_2n.r3_not_in_r1,
+86,figure,Section 5.4,,,£11.05bn,a.added_group.p75_award.value,
+87,figure,Section 5.4,,,four,decision_test.main.n_20.m_2n.r3_not_in_r1,
+88,figure,Section 5.4,,,"36,833",decision_test.main.class.weak,
+89,figure,Section 5.4,,,"39,769",decision_test.eligible_groups,
+90,figure,Section 5.4,,,495,decision_test.main.class.medium,
+91,figure,Section 5.4,,,"2,437",decision_test.main.class.strong,
+92,figure,Section 5.4,,,4,rule_texts.decision_test.unclassified_groups,
+93,figure,Section 5.4,,,19,decision_test.material.n_10.m_2n.class.weak,
+94,figure,Section 5.4,,,20,decision_test.material.n_10.m_2n.groups,
+95,figure,Section 5.4,,,39,decision_test.material.n_20.m_2n.class.weak,
+96,figure,Section 5.4,,,40,decision_test.material.n_20.m_2n.groups,
+97,figure,Section 5.4,,,one,decision_test.main.n_20.m_2n.r3_not_in_r2,
+98,figure,Section 5.4,,,80.2%,decision_test.res.L.name_only_value_share_all,
+99,figure,Section 5.4,,,394,decision_test.wording.live_rows_dated_control,
+100,figure,Section 5.4,,,"130,000",consistency_checks.kappa_base.rows.N,
+101,figure,Section 5.4,,,86.6%,paper.assumption_share_stem_value.best,
+102,figure,Section 5.4,,,"15,608",decision_test.no_iv.main.class.weak,
+103,figure,Section 5.4,,,"3,542",decision_test.no_iv.main.class.medium,
+104,figure,Section 5.4,,,"20,615",decision_test.no_iv.main.class.strong,
+105,figure,Section 5.4,,,3,decision_test.no_iv.n_10.m_2n.vs_R2.n_added,
+106,figure,Section 5.4,,,6,decision_test.no_iv.n_20.m_2n.vs_R2.n_added,
+107,figure,Section 5.4,,,"2,187",decision_test.grid.cells_differing,
+108,figure,Section 5.4,,,"6,561",decision_test.grid.cells,
+109,figure,Section 5.4,,,729,a.selection_differences.main_grid.n_10.groups_1,
+110,figure,Section 5.4,,,"1,458",a.selection_differences.main_grid.n_10.groups_2,
+111,figure,Section 5.4,,,65th,decision_test.nrs_rank.value_per_year_rule,
+112,figure,Section 5.4,,,76th,decision_test.nrs_rank.highest_plausible_value_rule,
+113,figure,Section 5.4,,,70th,decision_test.nrs_rank.cautionary_rule_all_groups,
+114,figure,Section 5.5,,,15,failure_cases.selection.failures_considered,
+115,figure,Section 5.5,,,3,failure_cases.selection.failures_meeting_the_case_rule,
+116,figure,Section 5.5,,,0.01%,hidden_share_bounds.nrs.strict_upper,
+117,figure,Section 5.5,,,0,hidden_share_bounds.isg.strict_upper,
+118,figure,Section 5.5,,,£443.4m,failure_cases_full_record.nrs.remaining_value,
+119,figure,Section 5.5,,,£194.6m,failure_cases_full_record.isg.remaining_value,
+120,figure,Section 5.5,,,£422.5m,independent.claim6.carillion.ours_T,
+121,figure,Section 5.5,,,31,failure_cases_full_record.nrs.contracts_with_value,
+122,figure,Section 5.5,,,13,failure_cases_full_record.isg.contracts_with_value,
+123,figure,Section 5.5,,,11,table_d2.carillion.rows_with_value,
+124,figure,Section 5.5,,,420,carillion.numbers.nao_contracts_estimate,
+125,figure,Section 5.5,,,Two,nrs_case.hereford.awards,
+126,figure,Section 5.5,,,£9.1m,nrs_councils.hereford_pair.remaining_2025_07_31,
+127,figure,Section 5.5,,,2.0%,failure_cases_full_record.nrs.herefordshire_share_of_remaining_value,
+128,figure,Section 5.5,,,43,paper.nrs_councils_listed,
+129,figure,Section 5.5,,,38,nrs_councils.confirmed,
+130,figure,Section 5.5,,,16,nrsref.spot_checked,
+131,figure,Section 5.5,,,10,nrs_councils.strict_own_contract,
+132,figure,Section 5.5,,,10,nrs_councils.strict_not_found,
+133,figure,Section 5.5,,,6,paper.nrs_councils_consortium,
+134,figure,Section 5.5,,,17,nrs_councils_ambiguous,
+135,figure,Section 5.5,,,6,nrs_councils.resolved_by_wider_match,
+136,figure,Section 5.5,,,16,nrs_councils.wider_own_contract,
+137,figure,Section 5.5,,,one,failure_cases_full_record.nrs.outside_case_records_with_value,
+138,figure,Section 5.5,,,£7.2m,failure_cases_full_record.nrs.outside_case_record_remaining_value,
+139,figure,Section 5.5,,,96.0%,paper.catchup_day_zero.best.date_rule_inclusive,
+140,figure,Section 5.5,,,98.7%,paper.catchup_one_year.best.date_rule_inclusive,
+141,figure,Section 5.5,,,95.4%,paper.catchup_day_zero.best.date_rule_strict,
+142,figure,Section 5.5,,,98.1%,paper.catchup_one_year.best.date_rule_strict,
+143,figure,Section 6.1,,,three,claim_ratings.expert_weak,
+144,figure,Section 6.1,,,six,claim_ratings.n_claims,
+145,figure,Section 6.1,,,three,claim_ratings.expert_medium,
+146,figure,Section 6.1,,,19,decision_test.material.n_10.m_2n.class.weak,
+147,figure,Section 6.1,,,20,decision_test.material.n_10.m_2n.size,
+148,figure,Section 6.3,,,3,decision_test.no_iv.n_10.m_2n.vs_R2.n_added,
+149,figure,Section 6.4,,,2.8%,limitation_checks.round.to_1m.row_share_pct,
+150,figure,Section 6.4,,,"130,000",whole_million.base_rows,
+151,figure,Section 6.4,,,44.3%,limitation_checks.round.to_1m.value_share_pct,
+152,figure,Section 6.4,,,1.8,limitation_checks.sample.row_10.ratio,
+153,figure,Section 6.4,,,£1.26bn,limitation_checks.sample.row_8.remaining_gbp,
+154,figure,Section 6.4,,,£949m,limitation_checks.sample.row_14.max_overstatement_gbp,
+155,figure,Section 6.4,,,18.5%,limitation_checks.cpv_45.share_pct,
+156,figure,Section 6.4,,,53,f.claim2.merged.common,
+157,figure,Section 6.4,,,92,paper.footprint_groups.best,
+158,figure,Section 6.4,,,6.1%,paper.company_number.dated_ownership.value_share,
+159,figure,Section 6.4,,,810,paper.company_number.dated_ownership.rows,
+160,figure,Section 6.4,,,"341,255",headline_stock.in_force.best.rows,
+161,figure,Section 6.4,,,60,group_match_check.items,
+162,figure,Section 6.4,,,53,group_match_check.agreed_same_group,
+163,figure,Section 6.4,,,5,group_match_check.agreed_cannot_tell,
+164,figure,Section 6.4,,,2,blind_checks.rule13_name_alone.disagreed,
+165,figure,Section 7,,,92,paper.footprint_groups.best,
+166,figure,Section 7,,,66,paper.footprint_offlist.best,
+167,figure,Section 7,,,3,decision_test.no_iv.n_10.m_2n.vs_R2.n_added,
+168,figure,Appendix A,,,four,rule_texts.appendix_a.fts_notices_before_2024,
+169,figure,Appendix A,,,39.6%,assumption_share.new_batches.share,
+170,figure,Appendix A,,,£18.61bn,cutoff.cf_gap.bound_missing_gbp,
+171,figure,Appendix A,,,130,measures.data_check.classA.contracts,
+172,figure,Appendix A,,,£8.2m,measures.data_check.classA.remaining_median,
+173,figure,Appendix A,,,"4,508",rule_texts.errors.went_entering_rows,
+174,figure,Appendix A,,,"4,378",rule_texts.errors.went_entering_rows_not_classA,
+175,figure,Appendix A,,,"4,479",rule_texts.errors.went_minus_stock_rows,
+176,figure,Appendix A,,,29,rule_texts.went_entered_rows_taken_out_again,
+177,figure,Appendix A,,,43,appendix.A.ted.month_2024_01.rows,
+178,figure,Appendix A,,,one,appendix.A.ted.month_2025_03.rows,
+179,figure,Appendix A,,,10,rule_texts.appendix_a.cf_known_after_earliest,
+180,figure,Appendix A,,,"11,208",measures_rest.c.cf_award_months.cf_award_month_before_publication_month,
+181,figure,Appendix A,,,"4,014",measures_rest.c.cf_award_months.cf_award_month_after_publication_month,
+182,figure,Appendix A,,,12.4%,paper.company_number.all_rows.row_share,
+183,figure,Appendix A,,,19.8%,paper.company_number.all_rows.value_share,
+184,figure,Appendix A,,,0.85,rule_texts.appendix_a.near_ratio,
+185,figure,Appendix A,,,290,rule_texts.appendix_a.near_numbers,
+186,figure,Appendix A,,,"12,830",rule_texts.appendix_a.numbers,
+187,figure,Appendix A,,,404,rule_texts.appendix_a.near_records,
+188,figure,Appendix A,,,262,rule_texts.appendix_a.first_part_unconfirmed,
+189,figure,Appendix A,,,"7,181",unconfirmed_valid.n,
+190,figure,Appendix A,,,2.4%,unconfirmed_valid.share_of_stock_live,
+191,figure,Appendix A,,,"5,864",unconfirmed_valid.not_looked_up.n,
+192,figure,Appendix A,,,14.0%,upper_bound.confirmed_row_share,
+193,figure,Appendix A,,,21.7%,upper_bound.confirmed_value_share,
+194,figure,Appendix A,,,98.3%,dates.class.source.share,
+195,figure,Appendix A,,,"326,330",dates.class.source.rows,
+196,figure,Appendix A,,,0.6%,dates.class.month_end.share,
+197,figure,Appendix A,,,"10,283",dates.class.month_end.rows,
+198,figure,Appendix A,,,1.1%,dates.class.rule_based.share,
+199,figure,Appendix A,,,"4,618",dates.class.rule_based.rows,
+200,figure,Appendix A,,,0.013%,dates.class.not_from_source.share,
+201,figure,Appendix A,,,24,dates.class.not_from_source.rows,
+202,figure,Appendix A,,,0.0022,limitation_checks.benford.mad_all,
+203,figure,Appendix A,,,0.0226,limitation_checks.benford.mad_ted,
+204,figure,Appendix A,,,26,paper.footprint_onlist.best,
+205,figure,Appendix B.1,,,476,rule_texts.rule2.no_value_transparency,
+206,figure,Appendix B.1,,,13,rule2.read.notices,
+207,figure,Appendix B.1,,,"8,454",rule2.rows,
+208,figure,Appendix B.1,,,"1,110",bridge.rule2_private_company_buyers.rows,
+209,figure,Appendix B.1,,,£4.47bn,rule2.remaining,
+210,figure,Appendix B.1,,,£3.03bn,rule2.utilities.remaining,
+211,figure,Appendix B.1,,,42,rule3.read.out_of_force,
+212,figure,Appendix B.1,,,75,rule3.read.notices,
+213,figure,Appendix B.1,,,106,rule4.defence.bridge_rows_touched,
+214,figure,Appendix B.1,,,12,readers.defence_pages,
+215,figure,Appendix B.1,,,8,readers.other_pages,
+216,figure,Appendix B.1,,,7,readers.other_showing_data_value,
+217,figure,Appendix B.1,,,1,drawn_pages.rule4.other_pages_not_data_value,
+218,figure,Appendix B.1,,,One,rule_texts.rule4.ted_pound_figure_rows,
+219,figure,Appendix B.1,,,54,best.census_corr.check_60.all.corrected_right,
+220,figure,Appendix B.1,,,60,best.census_corr.check_60.all.n,
+221,figure,Appendix B.1,,,21,framework_award_check.ceilings,
+222,figure,Appendix B.1,,,30,framework_award_check.read,
+223,figure,Appendix B.1,,,91.2%,framework_award_check.ceiling_share,
+224,figure,Appendix B.1,,,20,calloff.sample.largest_read,
+225,figure,Appendix B.1,,,60,calloff.sample.drawn_by_value,
+226,figure,Appendix B.1,,,80,calloff.sample.read,
+227,figure,Appendix B.1,,,6,calloff.sample.framework_own_notice,
+228,figure,Appendix B.1,,,7.3%,calloff.share,
+229,figure,Appendix B.1,,,2.4%,calloff.share_lo,
+230,figure,Appendix B.1,,,13.5%,calloff.share_hi,
+231,figure,Appendix B.1,,,£2.26bn,calloff.moved,
+232,figure,Appendix B.1,,,£0.74bn,calloff.moved_lo,
+233,figure,Appendix B.1,,,£4.17bn,calloff.moved_hi,
+234,figure,Appendix B.1,,,13,rule_texts.rule6.calloffs_unclear,
+235,figure,Appendix B.1,,,£1.93bn,calloff.staffing_remaining,
+236,figure,Appendix B.1,,,53,check.framework_sign_check.framework_place,
+237,figure,Appendix B.1,,,60,check.framework_sign_check.sample_n,
+238,figure,Appendix B.1,,,38,placement.repeated_values_check.same,
+239,figure,Appendix B.1,,,60,placement.repeated_values_check.n,
+240,figure,Appendix B.1,,,£2.03bn,measures_rest.a.repeated_values.value_moved,
+241,figure,Appendix B.1,,,"1,287",case_and_rule_figures.rule7.lines,
+242,figure,Appendix B.1,,,"1,065",case_and_rule_figures.rule7.identical_all_stock_fields_but_flags,
+243,figure,Appendix B.1,,,222,case_and_rule_figures.rule7.differ_stock_fields_but_flags,
+244,figure,Appendix B.1,,,125,case_and_rule_figures.rule7.differ_only_known_date,
+245,figure,Appendix B.1,,,796,case_and_rule_figures.rule7.within_flag,
+246,figure,Appendix B.1,,,54,dedupe_check.within.same,
+247,figure,Appendix B.1,,,60,dedupe_check.within.pairs,
+248,figure,Appendix B.1,,,6,dedupe_check.within.separate,
+249,figure,Appendix B.1,,,"£3,685",rule7.sample.separate_value_gbp,
+250,figure,Appendix B.1,,,£301m,rule7.sample.value_gbp,
+251,figure,Appendix B.1,,,"1,331",bridge.rule7_identical_records.rows,
+252,figure,Appendix B.1,,,44,identical_records.back_n,
+253,figure,Appendix B.1,,,One,rule_texts.rule10.two_readers_award_rows,
+254,figure,Appendix B.1,,,£827m,named.atos_nest.remaining,
+255,figure,Appendix B.1,,,12,rule_texts.rule10.isg_group_records_with_value,
+256,figure,Appendix B.1,,,£96.2m,rule_texts.rule10.isg_group_value_gbp,
+257,figure,Appendix B.1,,,11,rule_texts.rule10.isg_group_published_end,
+258,figure,Appendix B.1,,,24,rule_texts.inclusive_one_day_brackets,
+259,figure,Appendix B.1,,,10,rule_texts.rule12.agents,
+260,figure,Appendix B.1,,,50,rule_texts.rule12.copy50_pairs,
+261,figure,Appendix B.1,,,47,rule_texts.rule12.copy50_copy_outcomes,
+262,figure,Appendix B.1,,,46,rule_texts.rule12.copy50_one_removed,
+263,figure,Appendix B.1,,,2,rule_texts.rule12.copy50_not_settled,
+264,figure,Appendix B.1,,,391,b5.other_name_copies_kept.pairs,
+265,figure,Appendix B.1,,,738,b5.other_name_copies_kept.records,
+266,figure,Appendix B.1,,,"1,010",bridge.rule12_identical_earlier_notice.rows,
+267,figure,Appendix B.1,,,21,removal_after.earlier_notice_candidates,
+268,figure,Appendix B.1,,,£25.8m,b5.EARLY.surplus_gbp,
+269,figure,Appendix B.1,,,£425.6m,limitation_checks.cf_identical.all.surplus_gbp,
+270,figure,Appendix B.1,,,19,rule_texts.rule12.pairs_spelling,
+271,figure,Appendix B.1,,,£14.4m,rule_texts.rule12.pairs_spelling_value,
+272,figure,Appendix B.1,,,11,grouping.dated_control_groups,
+273,figure,Appendix B.1,,,810,paper.company_number.dated_ownership.rows,
+274,figure,Appendix B.1,,,6.1%,paper.company_number.dated_ownership.value_share,
+275,figure,Appendix B.1,,,4,rule_texts.rule13.listed_entry_notices_beside_member,
+276,figure,Appendix B.1,,,"1,352",measures.framework_rule.joint_venture_split.records,
+277,figure,Appendix B.1,,,£1.28bn,measures.framework_rule.joint_venture_split.remaining,
+278,figure,Appendix B.1,,,0.1%,grouping.split_share,
+279,figure,Appendix B.1,,,30,rule_texts.rule13.groups_unchecked,
+280,figure,Appendix B.1,,,7.3%,rule_texts.rule13.groups_unchecked_share,
+281,figure,Appendix B.1,,,14,rule13.sets,
+282,figure,Appendix B.1,,,33,rule13.member_groups,
+283,figure,Appendix B.1,,,7.1%,grouping.rule13_merge_share,
+284,figure,Appendix B.1,,,£11.5bn,named.boxer_occar.value,
+285,figure,Appendix B.1,,,£7.10bn,named.boxer_occar.remaining,
+286,figure,Appendix B.1,,,79,rule_texts.rule14.changed_names,
+287,figure,Appendix B.1,,,"1,776",rule_texts.rule14.changed_contracts,
+288,figure,Appendix B.1,,,one,rule_texts.rule14.kept_contracts,
+289,figure,Appendix B.1,,,"1,513",measures.framework_rule.buyer_type_changes.type_differs,
+290,figure,Appendix B.1,,,4,rule_texts.rule14.replacements_that_are_contract_titles,
+291,figure,Appendix B.1,,,11,rule_texts.rule14.gigabit_buyer_contracts,
+292,figure,Appendix B.1,,,14,rule_texts.rule14.central_list,
+293,figure,Appendix B.1,,,4.5%,buyer_type.other_default.share_of_total,
+294,figure,Appendix B.1,,,11.1%,buyer_type.other.value_share,
+295,figure,Appendix B.1,,,14,measures.coverage.rule15.suppliers,
+296,figure,Appendix B.1,,,£402.8m,rule15.remaining,
+297,figure,Appendix B.1,,,11,rule_texts.rule15.university_contracts,
+298,figure,Appendix B.1,,,£12.4m,rule_texts.rule15.university_value,
+299,figure,Appendix B.1,,,two,rule_texts.rule17.petition_date_companies,
+300,figure,Appendix B.1,,,27,rule_texts.rule18.awards_value_above_1bn,
+301,figure,Appendix B.1,,,Two | two,rule_texts.rule18.awards_published_1bn_no_two,
+302,figure,Appendix B.1,,,316,measures_rest.a.awards_at_1bn.records_differing,
+303,figure,Appendix B.1,,,one,largest_awards.p75_only_1bn,
+304,figure,Appendix B.1,,,60,verdicts.random_check_100m.drawn,
+305,figure,Appendix B.1,,,333,rule_texts.rule18.band_frame,
+306,figure,Appendix B.1,,,11,verdicts.random_check_100m.changed,
+307,figure,Appendix B.1,,,110,rule_texts.rule18.stated_end_contracts,
+308,figure,Appendix B.1,,,66,rule_texts.rule18.end_p25_differs_from_stated,
+309,figure,Appendix B.1,,,19,rule_texts.rule18.end_p25_differs_from_stated_with_value,
+310,figure,Appendix B.1,,,£1.08bn,rule_texts.rule18.end_p25_differs_from_stated_value_gbp,
+311,figure,Appendix B.1,,,9,rule_texts.rule18.end_p75_differs_from_stated,
+312,figure,Appendix B.1,,,3,rule_texts.rule18.end_p75_differs_from_stated_with_value,
+313,figure,Appendix B.1,,,£0.30bn,rule_texts.rule18.end_p75_differs_from_stated_value_gbp,
+314,figure,Appendix B.1,,,3,rule_texts.rule18.verdicts_rule4_defence,
+315,figure,Appendix B.1,,,3,rule_texts.rule18.verdicts_rule10_later_notice,
+316,figure,Appendix B.1,,,9,rule_texts.rule18.judged_award_copies_kept,
+317,figure,Appendix B.1,,,£4.2bn,named.gxo_scc.value,
+318,figure,Appendix B.1,,,107,rule_texts.rule19.alias_numbers,
+319,figure,Appendix B.1,,,95,rule_texts.rule19.alias_owned,
+320,figure,Appendix B.1,,,10,rule_texts.rule19.alias_sold_or_dissolved,
+321,figure,Appendix B.1,,,2,rule_texts.rule19.alias_not_shown,
+322,figure,Appendix B.2,,,"377,788",independent.totals.mech.rows.ours,
+323,figure,Appendix B.2,,,"369,357",stock_and_cases.a.first_step.rows,
+324,figure,Appendix B.2,,,seven,b2.nv_lines.lines,
+325,figure,Appendix B.2,,,65,b2.nv_lines.rows,
+326,figure,Appendix B.2,,,one,bridge.rule18_largest_not_buyer_payment.rows_out,
+327,figure,Appendix B.2,,,£405.56bn,range.top,
+328,figure,Appendix B.2,,,305,measures.coverage.range.rows,
+329,figure,Appendix B.2,,,9,rule_texts.rule18.judged_award_copies_kept,
+330,figure,Appendix B.2,,,35,range.placeholder_rows,
+331,figure,Appendix B.2,,,£438.15bn,independent.totals.mech.value.ours,
+332,figure,Appendix B.2,,,£374.42bn,bridge.start,
+333,figure,Appendix B.2,,,£93.79bn,public_body.lines.gbp,
+334,figure,Appendix B.2,,,"3,789",public_body.lines.rows,
+335,figure,Appendix B.2,,,28.7%,public_body.lines.share,
+336,figure,Appendix B.2,,,106,rule15.rows,
+337,figure,Appendix B.2,,,£402.8m,rule15.remaining,
+338,figure,Appendix B.3,,,19,rule_texts.rule12.pairs_spelling,
+339,figure,Appendix B.3,,,Ten,blind_checks.change_history.readers,
+340,figure,Appendix B.3,,,seven,blind_checks.change_history.records,
+341,figure,Appendix B.3,,,293,consistency_checks.net_amount.pa_rows_value_and_net,
+342,figure,Appendix B.3,,,286,consistency_checks.net_amount.pa_rows_stock_value_is_net_over_integer,
+343,figure,Appendix B.3,,,172,consistency_checks.terminations.stock_rows_term_date,
+344,figure,Appendix B.3,,,7,consistency_checks.terminations.stock_rows_term_date_on_or_before_asof,
+345,figure,Appendix B.4,,,96.0%,paper.catchup_day_zero.best.date_rule_inclusive,
+346,figure,Appendix B.4,,,98.7%,paper.catchup_one_year.best.date_rule_inclusive,
+347,figure,Appendix B.4,,,95.4%,paper.catchup_day_zero.best.date_rule_strict,
+348,figure,Appendix B.4,,,98.1%,paper.catchup_one_year.best.date_rule_strict,
+349,figure,Appendix B.6,,,19,rule_texts.rule12.pairs_spelling,
+350,figure,Table B.5,,,551,b5.SWT.id_n,
+351,figure,Table B.5,,,744,b5.SWT.id_of,
+352,figure,Table B.5,,,15,b5.SWT.note.ref_same_group_value_records,
+353,figure,Table B.5,,,£58.9m,b5.SWT.note.ref_same_group_value_gbp,
+354,figure,Table B.5,,,18,b5.SWX.read_n,
+355,figure,Table B.5,,,19,b5.EARLY.read_n,
+356,figure,Appendix C,,,"20,000",concentration.resamples,
+357,figure,Appendix C,,,1,concentration.m_small_sample_size,
+358,figure,Appendix C,,,30,concentration.m_large_sample_size,
+359,figure,Appendix C,,,0.32,paper.cal_project.alpha_3.5.line3_used,
+360,figure,Appendix C,,,"39,769",paper.cal_project.alpha_3.5.n,
+361,figure,Appendix C,,,0.25,paper.cal_project.alpha_3.5.line4_used,
+362,figure,Appendix C,,,0.82,kappa_100.mean,
+363,figure,Appendix C,,,0.021,independent.kappa.ours_sd,
+364,figure,Appendix C,,,0.77,kappa_100.min,
+365,figure,Appendix C,,,0.87,kappa_100.max,
+366,figure,Appendix C,,,0.84,kappa_checks.stock_frame.kappa_m1_exact_same_m_30,
+367,figure,Appendix C,,,0.80,kappa_checks.stock_frame.boot_exact_m1.lo,
+368,figure,Appendix C,,,0.85,kappa_checks.stock_frame.boot_exact_m1.hi,
+369,figure,Appendix C,,,"130,000",paper.kappa_rows_point.N,
+370,figure,Appendix C,,,0.82,kappa_rows_100.mean,
+371,figure,Appendix C,,,0.74,kappa_rows_100.min,
+372,figure,Appendix C,,,0.88,kappa_rows_100.max,
+373,figure,Appendix C,,,0.32,kappa_rows_100.line_alpha3,
+374,figure,Appendix C,,,0.25,kappa_rows_100.line_alpha4,
+375,figure,Appendix C,,,0.82,paper.kappa_alts_range.mean_min,
+376,figure,Appendix C,,,0.84,paper.kappa_alts_range.mean_max,
+377,figure,Appendix C,,,0.75,paper.kappa_alts_range.seed_min,
+378,figure,Appendix C,,,0.90,paper.kappa_alts_range.seed_max,
+379,figure,Appendix C,,,0.82,limitation_checks.kappa_variants.mean_lo,
+380,figure,Appendix C,,,0.85,limitation_checks.kappa_variants.mean_hi,
+381,figure,Appendix C,,,0.43,limitation_checks.kappa_variants.min_margin_above_alpha3,
+382,figure,Appendix C,,,0.78,consistency_checks.reference_distributions.lognormal_2.5.own_kappa_mean_8,
+383,figure,Appendix C,,,0.86,consistency_checks.reference_distributions.lognormal_3.0.own_kappa_mean_8,
+384,figure,Appendix C,,,0.012,kappa_spread.eight_run_spread.max,
+385,figure,Appendix C,,,0.003,kappa_spread.eight_run_spread.pareto_plain_max,
+386,figure,Appendix C,,,0.006,kappa_spread.eight_run_spread.pareto_max,
+387,figure,Appendix C,,,398,paper.top_percentile_share.best.groups,
+388,figure,Appendix C,,,68.6%,paper.top_percentile_share.best,
+389,figure,Appendix C,,,300,paper.cal_project.alpha_3.5.reps,
+390,figure,Appendix C,,,200,paper.cal_project.alpha_3.5.boot,
+391,figure,Appendix C,,,0.28,paper.cal_project.alpha_3.5.median_estimate,
+392,figure,Appendix C,,,0.26,paper.cal_project.alpha_3.5.p05_estimate,
+393,figure,Appendix C,,,0.30,paper.cal_project.alpha_3.5.p95_estimate,
+394,figure,Appendix C,,,0.28,paper.cal_project.alpha_3.5.own_kappa,
+395,figure,Appendix C,,,0.21,paper.cal_project.alpha_5.0.median_estimate,
+396,figure,Appendix C,,,0.19,paper.cal_project.alpha_5.0.p05_estimate,
+397,figure,Appendix C,,,0.23,paper.cal_project.alpha_5.0.p95_estimate,
+398,figure,Appendix C,,,0.21,paper.cal_project.alpha_5.0.own_kappa,
+399,figure,Appendix C,,,"1,989",kappa_checks.stock_frame.top_5pct.k,
+400,figure,Appendix C,,,0.78,kappa_checks.stock_frame.top_5pct.hill_survival_index,
+401,figure,Appendix C,,,0.018,kappa_checks.stock_frame.top_5pct.hill_se,
+402,figure,Appendix C,,,50,kappa_checks.stock_frame.top_50.k,
+403,figure,Appendix C,,,1.37,kappa_checks.stock_frame.top_50.hill_survival_index,
+404,figure,Appendix C,,,0.193,kappa_checks.stock_frame.top_50.hill_se,
+405,figure,Appendix D.1,,,15,failure_cases.selection.failures_considered,
+406,figure,Appendix D.1,,,2,carillion.link.other_companies,
+407,figure,Appendix D.1,,,Four,failure_cases_full_record.companies_meeting_case_rule,
+408,figure,Appendix D.1,,,11,table_d4.contracts,
+409,figure,Appendix D.1,,,8,carillion.link.by_name,
+410,figure,Appendix D.1,,,2,carillion.link.cc_name,
+411,figure,Appendix D.1,,,4,carillion.link.ces_name,
+412,figure,Appendix D.1,,,10,carillion_companies.ch_03858865.order_days_after_failure,
+413,figure,Appendix D.1,,,£342.2m,carillion_companies.ces.remaining_2018_01_14,
+414,figure,Appendix D.1,,,1,carillion.link.cs_name,
+415,figure,Appendix D.1,,,1,carillion.link.bare_name,
+416,figure,Appendix D.1,,,13,failure_cases_full_record.isg.contracts_with_value,
+417,figure,Appendix D.1,,,6,failure_cases_full_record.isg.contracts_tied_by_exact_legal_name,
+418,figure,Appendix D.1,,,31,failure_cases_full_record.nrs.contracts_with_value,
+419,figure,Appendix D.1,,,26,failure_cases_full_record.nrs.contracts_tied_by_name,
+420,figure,Appendix D.1,,,17,failure_cases_full_record.nrs.contracts_tied_by_legal_name_nottingham_rehab,
+421,figure,Appendix D.1,,,1,failure_cases_full_record.nrs.contracts_tied_by_legal_name_nrs_healthcare_limited,
+422,figure,Appendix D.1,,,8,failure_cases_full_record.nrs.contracts_tied_by_trading_name,
+423,figure,Appendix D.1,,,£278.7m,failure_cases_full_record.nrs.remaining_value_tied_by_trading_name,
+424,figure,Appendix D.2,,,0,hidden_share_bounds.nrs.strict_lower_max_over_alternatives,
+425,figure,Appendix D.2,,,"£45,993",hidden_share_bounds.nrs.strict_u_gbp,
+426,figure,Appendix D.2,,,0.01%,hidden_share_bounds.nrs.strict_upper,
+427,figure,Appendix D.2,,,18,failure_cases_full_record.alternatives_per_case,
+428,figure,Appendix D.2,,,three,hidden_share_bounds.alternatives.default_ends,
+429,figure,Appendix D.2,,,six,hidden_share_bounds.alternatives.treatments_of_copies,
+430,figure,Appendix D.2,,,five,hidden_share_bounds.alternatives.treatments_of_the_method_section,
+431,figure,Appendix D.2,,,one,hidden_share_bounds.alternatives.treatments_census_copies,
+432,figure,Appendix D.2,,,16,failure_cases_full_record.isg.alternatives_with_value,
+433,figure,Appendix D.2,,,9,hidden_share_bounds.carillion.alternatives_computed,
+434,figure,Appendix D.2,,,0,hidden_share_bounds.carillion.strict_upper_max_over_alternatives,
+435,figure,Appendix D.2,,,Two,failure_cases_full_record.nrs.possible_copy_pairs,
+436,figure,Appendix D.2,,,two,failure_cases_full_record.isg.possible_copy_pair_contracts,
+437,figure,Appendix D.2,,,£387.3m,failure_cases_full_record.nrs.remaining_value_each_possible_copy_once,
+438,figure,Appendix D.2,,,29,failure_cases_full_record.nrs.contracts_with_value_each_possible_copy_once,
+439,figure,Appendix D.2,,,£179.0m,failure_cases_full_record.isg.remaining_value_each_possible_copy_once,
+440,figure,Appendix D.2,,,12,failure_cases_full_record.isg.contracts_with_value_each_possible_copy_once,
+441,figure,Appendix D.2,,,6,failure_cases_full_record.nrs.contracts_with_assumed_end,
+442,figure,Appendix D.2,,,1,failure_cases_full_record.isg.contracts_with_assumed_end,
+443,figure,Appendix D.2,,,0.01%,hidden_share_bounds.nrs.upper_bound_strict_rule,
+444,figure,Appendix D.2,,,0,hidden_share_bounds.nrs.upper_bound_inclusive_rule,
+445,figure,Appendix D.2,,,11,carillion_companies.carillion.record_with_value,
+446,figure,Appendix D.2,,,21,failure_cases.carillion.main_line.contracts_without_value,
+447,figure,Appendix D.2,,,69,failure_cases_full_record.nrs.contracts_without_value,
+448,figure,Appendix D.2,,,36,failure_cases_full_record.isg.contracts_without_value,
+449,figure,Appendix D.2,,,One,failure_cases_full_record.isg.contracts_without_value_dated_on_failure_day,
+450,figure,Appendix D.2,,,0,hidden_share_bounds.isg.strict_ell,
+451,figure,Appendix D.3,,,43,paper.nrs_councils_listed,
+452,figure,Appendix D.3,,,38,nrs_councils.confirmed,
+453,figure,Appendix D.3,,,4,nrs_councils.uncertain,
+454,figure,Appendix D.3,,,1,nrs_councils.probable,
+455,figure,Appendix D.3,,,16,nrsref.spot_checked,
+456,figure,Appendix D.3,,,£7.2m,failure_cases_full_record.nrs.outside_case_record_remaining_value,
+457,figure,Appendix D.3,,,0,nrs_case.late_value_with_records_outside_case_gbp,
+458,figure,Table D.3,,,43,paper.nrs_councils_listed,
+459,figure,Appendix D.4,,,78,independent.claim6.carillion.census_rows,
+460,figure,Appendix D.4,,,Thirty-four,failure_cases.carillion.own_rows,
+461,figure,Appendix D.4,,,11,table_d2.carillion.rows_with_value,
+462,figure,Appendix D.4,,,£422.5m,carillion.T_census_row_97_ecb_monthly,
+463,figure,Appendix D.4,,,23,carillion.places,
+464,figure,Appendix D.4,,,21,failure_cases.carillion.main_line.contracts_without_value,
+465,figure,Appendix D.4,,,2,failure_cases.carillion.high_speed_two_lots_outside_main_line,
+466,figure,Appendix D.4,,,44,independent.claim6.carillion.not_own_rows,
+467,figure,Appendix D.4,,,14,carillion_census.outside_main_group.pfi_rows,
+468,figure,Appendix D.4,,,23,carillion_census.outside_main_group.cat.not_company_name_only_no_evidence.rows,
+469,figure,Appendix D.4,,,4,carillion_census.outside_main_group.cat.not_own_group_dated.rows,
+470,figure,Appendix D.4,,,3,carillion_census.outside_main_group.cat.not_own_jv_no_majority.rows,
+471,figure,Appendix D.4,,,6,d5.company_buyers,
+472,figure,Appendix D.4,,,Two,carillion_t.pounds_n,
+473,figure,Appendix D.4,,,"€1,390,624.86",carillion.census_row_97_award_val_total_eur,
+474,figure,Appendix D.4,,,"£1,390,624.86",carillion.census_row_97_notice_val_total_gbp,
+475,figure,Appendix D.4,,,£422.6m,carillion.ours_T,
+476,figure,Appendix D.4,,,£422.7m,carillion.T_census_row_97_as_pounds,
+477,figure,Table D.5,,,two,failure_cases.carillion.high_speed_two_lots_outside_main_line,
+478,figure,Appendix E.1,,,92,paper.footprint_groups.best,
+479,figure,Appendix E.1,,,25,one_group_moved.on_list_minus_1,
+480,figure,Appendix E.1,,,67,one_group_moved.on_neither_plus_1,
+481,figure,Appendix E.1,,,23,nrs.main.bodies,
+482,figure,Appendix E.1,,,£201.2m,nrs.main.value_per_year,
+483,figure,Appendix E.2,,,28,strict.passing,
+484,figure,Appendix E.2,,,27,strict.of_92_keep_footprint,
+485,figure,Appendix E.2,,,92,paper.footprint_groups.best,
+486,figure,Appendix E.2,,,12,strict.passing.on_neither,
+487,figure,Appendix E.2,,,11,strict.of_92_keep_footprint.on_neither,
+488,figure,Appendix E.3,,,44,rating_sheet.figures,
+489,figure,Appendix E.3,,,"364,266",rating_sheet.rows,
+490,figure,Appendix E.3,,,£214.69bn,rating_sheet.value_gbp,
+491,figure,Appendix E.3,,,59,rating_sheet.groups,
+492,figure,Appendix E.3,,,0.814,rating_sheet.kappa,
+493,figure,Appendix E.3,,,"41,383",rating_sheet.kappa_N,
+494,figure,Appendix E.3,,,£17.85bn,correction_effect.stock_move_gbp,
+495,figure,Appendix E.3,,,£212.17bn,paper.end_alt_low_total.best,
+496,figure,Appendix E.3,,,£243.98bn,paper.end_alt_high_total.best,
+497,figure,Appendix E.3,,,33,correction_effect.groups_move,
+498,figure,Appendix E.3,,,0.825,kappa_100.mean,
+499,figure,Appendix E.3,,,19,rating_sheet.claim2.groups_on_neither_list,
+500,figure,Appendix E.3,,,20,rating_sheet.claim2.groups_not_judged,
+501,figure,Appendix E.3,,,96.0%,rating_sheet.claim4.assumption_share,
+502,figure,Appendix E.3,,,8,rating_sheet.claim5.councils_matched,
+503,figure,Appendix E.3,,,43,paper.nrs_councils_listed,
+504,figure,Appendix E.3,,,0,rating_sheet.claim6.upper_bound,
+505,figure,Appendix E.3,,,66,paper.footprint_offlist.best,
+506,figure,Appendix E.3,,,92,paper.footprint_groups.best,
+507,figure,Appendix E.3,,,89.8%,assumption_share.any_flag.value_share,
+508,figure,Appendix E.3,,,10,nrs_councils.strict_own_contract,
+509,figure,Appendix E.3,,,0.01%,hidden_share_bounds.nrs.strict_upper,
+510,figure,Appendix E.3,,,five,claim_ratings.n_models,
+511,figure,Appendix E.3,,,0.751,claim_ratings.ac2.quadratic,
+512,figure,Appendix E.3,,,0.679,claim_ratings.ac2.quadratic_lo,
+513,figure,Appendix E.3,,,0.896,claim_ratings.ac2.quadratic_hi,
+514,figure,Appendix E.3,,,90.0%,claim_ratings.ac2.quadratic_pa,
+515,figure,Appendix E.3,,,59.8%,claim_ratings.ac2.quadratic_pe,
+516,figure,Appendix E.3,,,0.601,claim_ratings.ac2.linear,
+517,figure,Appendix E.3,,,0.490,claim_ratings.ac2.linear_lo,
+518,figure,Appendix E.3,,,0.810,claim_ratings.ac2.linear_hi,
+519,figure,Appendix E.3,,,"10,000",claim_ratings.ac2.resamples,
+520,figure,Appendix E.4,,,14,validation.n_rows,
+521,figure,Appendix E.4,,,26,validation.rows,
+522,figure,Appendix E.4,,,3,validation.stock_date_among_14,
+523,figure,Appendix E.4,,,"10,000",validation.bootstrap.resamples,
+524,figure,Appendix E.4,,,One,validation.main.rows_differing,
+525,figure,Appendix E.4,,,7.1%,validation.main.share,
+526,figure,Appendix E.4,,,95%,validation.binomial_interval_level,
+527,figure,Appendix E.4,,,0.2%,b.validation_share.1_of_14.exact_95_lower,
+528,figure,Appendix E.4,,,33.9%,b.validation_share.1_of_14.exact_95_upper,
+529,figure,Appendix E.4,,,0%,validation.main.share_lo,
+530,figure,Appendix E.4,,,21.4%,validation.main.share_hi,
+531,figure,Appendix E.4,,,7.3%,validation.main.ht_share,
+532,figure,Appendix E.4,,,one,validation.dps_reading.changed_among_14,
+533,figure,Appendix E.4,,,14.3%,validation.dps_reading.share,
+534,figure,Appendix E.4,,,1.8%,b.validation_share.2_of_14.exact_95_lower,
+535,figure,Appendix E.4,,,42.8%,b.validation_share.2_of_14.exact_95_upper,
+536,figure,Appendix E.4,,,1.8,limitation_checks.sample.row_10.ratio,
+537,figure,Appendix E.5,,,"1,672",framework_flag_a.population.rows,
+538,figure,Appendix E.5,,,£5.94bn,framework_flag_a.population.value,
+539,figure,Appendix E.5,,,60,framework_flag.sample_n,
+540,figure,Appendix E.5,,,"5,521",framework_flag_check.frame_rows,
+541,figure,Appendix E.5,,,£11.98bn,framework_flag_check.frame_value,
+542,figure,Appendix E.5,,,27,framework_flag.draws.still_in,
+543,figure,Appendix E.5,,,7,framework_flag.draws.partly,
+544,figure,Appendix E.5,,,26,framework_flag.draws.left,
+545,figure,Appendix E.5,,,55,framework_flag_check.agreement_rows,
+546,figure,Appendix E.5,,,36,framework_flag_check.combined.ceiling,
+547,figure,Appendix E.5,,,18,framework_flag_check.combined.own,
+548,figure,Appendix E.5,,,6,framework_flag_check.combined.cannot_tell,
+549,figure,Appendix E.5,,,0.70,framework_flags.not_clear_counted_as_ceilings.share,
+550,figure,Appendix E.5,,,£4.16bn,framework_flags.not_clear_counted_as_ceilings.gbp,
+551,figure,Appendix E.5,,,0.60,framework_flag_check.ceiling_share,
+552,figure,Appendix E.5,,,0.47,framework_flag_check.ceiling_share_lo,
+553,figure,Appendix E.5,,,0.72,framework_flag_check.ceiling_share_hi,
+554,figure,Appendix E.5,,,£3.56bn,framework_flag_ceiling_adjustment.value,
+555,figure,Appendix E.5,,,£2.77bn,framework_flag_ceiling_adjustment.value_lo,
+556,figure,Appendix E.5,,,£4.26bn,framework_flag_ceiling_adjustment.value_hi,
+557,figure,Appendix E.5,,,£228.98bn,adjusted_headline.value,
+558,figure,Appendix E.5,,,£228.29bn,adjusted_headline.value_lo,
+559,figure,Appendix E.5,,,£229.77bn,adjusted_headline.value_hi,
+560,figure,Appendix E.6,,,"31,899",single_company_groups.single_entity_score_1,
+561,figure,Appendix E.6,,,"35,748",single_company_groups.single_entity_groups,
+562,figure,Appendix E.6,,,691,stated_ends.counted_missing_end.contracts,
+563,figure,Appendix E.6,,,£8.45bn,stated_ends.counted_missing_end.value_gbp,
+564,figure,Appendix E.6,,,3,decision_test.without_identifier.r3_vs_r2_selection_10_stated,
+565,figure,Appendix E.6,,,10,decision_test.selection_size_small,
+566,figure,Appendix E.6,,,7,decision_test.without_identifier.r3_vs_r2_selection_20_stated,
+567,figure,Appendix E.6,,,20,decision_test.selection_size_large,
+568,figure,Appendix E.6,,,6,decision_test.without_identifier.r3_vs_r2_selection_20_registered,
+569,figure,Appendix E.6,,,4,rule_texts.decision_test.unclassified_groups,
+570,figure,Appendix E.6,,,10%,decision_test.main_strong_cutoff.three_components,
+571,figure,Appendix E.6,,,5%,decision_test.main_strong_cutoff.link_value,
+572,figure,Appendix E.6,,,5%,decision_test.grid.strong_level_1,
+573,figure,Appendix E.6,,,10%,decision_test.grid.strong_level_2,
+574,figure,Appendix E.6,,,20%,decision_test.grid.strong_level_3,
+575,figure,Appendix E.6,,,"6,561",decision_test.grid.cells,
+576,figure,Appendix E.6,,,"39,769",decision_test.eligible_groups,
+577,figure,Appendix E.6,,,£1.06bn,decision_test.top_group.value_high_gbp,
+578,figure,Appendix E.6,,,4th,decision_test.top_group.rank_highest_plausible_value_rule,
+579,figure,Appendix E.6,,,"36,833",decision_test.main.class.weak,
+580,figure,Appendix E.6,,,495,decision_test.main.class.medium,
+581,figure,Appendix E.6,,,"2,437",decision_test.main.class.strong,
+582,figure,Appendix E.6,,,19,decision_test.material.n_10.m_2n.class.weak,
+583,figure,Appendix E.6,,,20,decision_test.material.n_10.m_2n.groups,
+584,figure,Appendix E.6,,,39,decision_test.material.n_20.m_2n.class.weak,
+585,figure,Appendix E.6,,,40,decision_test.material.n_20.m_2n.groups,
+586,figure,Appendix E.6,,,"£1,522",decision_test.main.n_10.m_all.value_added_vs_r1,
+587,figure,Appendix E.6,,,£0.63bn,decision_test.main.n_10.m_all.value_removed_vs_r1,
+588,figure,Appendix E.6,,,£11.05bn,a.added_group.p75_award.value,
+589,figure,Appendix E.6,,,£23.0m,a.added_group.p75_award.remaining,
+590,figure,Appendix E.6,,,£2.81bn,a.added_group.value_per_year_high,
+591,figure,Appendix E.6,,,£1.29bn,decision_test.main.n_20.m_all.value_added_vs_r1,
+592,figure,Appendix E.6,,,£2.16bn,decision_test.main.n_20.m_all.value_removed_vs_r1,
+593,figure,Appendix E.6,,,£531.7m,decision_test.main.n_20.m_all.value_added_vs_r2,
+594,figure,Appendix E.6,,,£603.4m,decision_test.main.n_20.m_all.value_removed_vs_r2,
+595,figure,Appendix E.6,,,"2,187",decision_test.grid.cells_differing,
+596,figure,Appendix E.6,,,729,a.selection_differences.main_grid.n_10.groups_1,
+597,figure,Appendix E.6,,,"1,458",a.selection_differences.main_grid.n_10.groups_2,
+598,figure,Appendix E.6,,,"4,374",a.selection_differences.main_grid.n_20.groups_1,
+599,figure,Appendix E.6,,,729,a.selection_differences.main_grid.n_20.groups_2,
+600,figure,Appendix E.6,,,"1,458",a.selection_differences.main_grid.n_20.groups_3,
+601,figure,Appendix E.6,,,"15,608",decision_test.no_iv.main.class.weak,
+602,figure,Appendix E.6,,,"3,542",decision_test.no_iv.main.class.medium,
+603,figure,Appendix E.6,,,"20,615",decision_test.no_iv.main.class.strong,
+604,figure,Appendix E.6,,,4,decision_test.no_iv.n_10.m_2n.mat_class.weak,
+605,figure,Appendix E.6,,,10,decision_test.no_iv.n_10.m_2n.mat_class.medium,
+606,figure,Appendix E.6,,,6,decision_test.no_iv.n_10.m_2n.mat_class.strong,
+607,figure,Appendix E.6,,,9,decision_test.no_iv.n_20.m_2n.mat_class.weak,
+608,figure,Appendix E.6,,,17,decision_test.no_iv.n_20.m_2n.mat_class.medium,
+609,figure,Appendix E.6,,,14,decision_test.no_iv.n_20.m_2n.mat_class.strong,
+610,figure,Appendix E.6,,,3,decision_test.no_iv.n_10.m_2n.vs_R2.n_added,
+611,figure,Appendix E.6,,,6,decision_test.no_iv.n_20.m_2n.vs_R2.n_added,
+612,figure,Appendix E.6,,,729,decision_test.no_iv.grid.cells,
+613,figure,Appendix E.6,,,1,a.selection_range.no_iv_grid.n_10.min_groups,
+614,figure,Appendix E.6,,,6,a.selection_range.no_iv_grid.n_10.max_groups,
+615,figure,Appendix E.6,,,5,a.selection_range.no_iv_grid.n_20.min_groups,
+616,figure,Appendix E.6,,,9,a.selection_range.no_iv_grid.n_20.max_groups,
+617,figure,Appendix E.6,,,65th,decision_test.nrs_rank.value_per_year_rule,
+618,figure,Appendix E.6,,,76th,decision_test.nrs_rank.highest_plausible_value_rule,
+619,figure,Appendix E.6,,,70th,decision_test.nrs_rank.cautionary_rule_all_groups,
+620,figure,Appendix E.6,,,"37,534",decision_test.nrs_rank.groups_known_by_day_before_strict_rule,
+621,figure,Appendix E.6,,,"37,831",decision_test.nrs_rank.groups_known_by_day_before_inclusive_rule,
+622,figure,Appendix E.6,,,67th,decision_test.nrs_rank_all_groups.value_per_year_rule,
+623,figure,Appendix E.6,,,80th,decision_test.nrs_rank_all_groups.highest_plausible_value_rule,
+624,figure,Appendix E.6,,,74th,decision_test.nrs_rank_all_groups.cautionary_rule_all_groups,
+625,figure,Appendix F,,,"2,845",independent.input_check.inputs_n,
+626,figure,Appendix F,,,"20,110",independent.input_check.checksum_files,
+627,figure,Appendix F,,,£254.52bn,independent.compared_stock.mech.value.ours,
+628,figure,Appendix F,,,58,independent.claim2.theirs,
+629,figure,Appendix F,,,57,f.claim2.merged.theirs_groups_merged,
+630,figure,Appendix F,,,92,paper.footprint_groups.best,
+631,figure,Appendix F,,,53,f.claim2.merged.common,
+632,figure,Appendix F,,,37,f.claim2.merged.common_same_status,
+633,figure,Appendix F,,,16,f.claim2.merged.common_other,
+634,figure,Appendix F,,,four,f.claim2.merged.only_theirs,
+635,figure,Appendix F,,,39,f.claim2.merged.only_ours,
+636,figure,Appendix F,,,60,independent.kappa.series_n,
+637,figure,Appendix F,,,0.783,independent.kappa.theirs_headline,
+638,figure,Appendix F,,,"41,562",independent.kappa.theirs_N,
+639,figure,Appendix F,,,100,kappa_100.seeds,
+640,figure,Appendix F,,,0.825,independent.kappa.ours_mean,
+641,figure,Appendix F,,,9.6%,f.claim6.carillion.rel,
+642,figure,Appendix F,,,£422.5m,independent.claim6.carillion.ours_T,
+643,figure,Appendix F,,,£385.6m,independent.claim6.carillion.theirs_T,
+644,figure,Appendix F,,,75.6%,separate_implementation.nrs.our_total_above_theirs,
+645,figure,Appendix F,,,£443.4m,failure_cases_full_record.nrs.remaining_value,
+646,figure,Appendix F,,,£252.5m,independent.claim6.nrs.theirs_T,
+647,figure,Appendix F,,,Three,separate_implementation.nrs.contracts_without_value_on_its_side,
+648,figure,Appendix F,,,two,separate_implementation.nrs.contracts_with_stock_dates,
+649,figure,Appendix F,,,£194.6m,failure_cases_full_record.isg.remaining_value,
+650,figure,Appendix F,,,13,failure_cases_full_record.isg.contracts_with_value,
+651,figure,Appendix F,,,"£45,863",independent.claim6.isg.theirs_T,
+652,figure,Appendix F,,,£10.32bn,abs.independent.cause.best.row_match_total,
+653,figure,Appendix F,,,4.4%,abs.independent.totals.best.diff_share,
+654,figure,Appendix F,,,£222.22bn,independent.totals.best.value.theirs,
+655,figure,Appendix F,,,£447.31bn,independent.totals.mech.value.theirs,
+656,figure,Appendix F,,,886,independent.cause.best.rule12_identical_earlier_notice.rows,
+657,figure,Appendix F,,,£273.9m,independent.cause.best.rule12_identical_earlier_notice.gbp,
+658,figure,Appendix F,,,−£85.7m,independent.cause.best.copy_keeper.gbp_about,
+659,figure,Appendix F,,,"£140,556",independent.cause.best.id_wording_gap.gbp,
+660,figure,Appendix F,,,+£14.68bn,independent.cause.mech.fts2122_default_end_cells.gbp,
+661,figure,Appendix F,,,£4.71bn,comparison.appf.one_side_abs,
+662,figure,Appendix F,,,£1.54bn,comparison.appf.fts2023_ends_abs,
+663,table cell,Table 1,4,2,"The published records, the rules that turn them into figures, and the judgments of Section 3.2",,
+664,table cell,Table 2,3,3,Whether experts of different schools would judge the claims the same way (Section 4.5),,
+665,table cell,Table 3,1,1,86.6%,,
+666,table cell,Table 3,1,2,98.1%,,
+667,table cell,Table 3,1,3,64.7%,,
+668,table cell,Table 3,2,1,16.0%,,
+669,table cell,Table 3,2,2,38.0%,,
+670,table cell,Table 3,2,3,1.7%,,
+671,table cell,Table 3,3,1,1.7%,,
+672,table cell,Table 3,3,2,4.4%,,
+673,table cell,Table 3,3,3,0.02%,,
+674,table cell,Table 3,4,1,7.3%,,
+675,table cell,Table 3,4,2,10.6%,,
+676,table cell,Table 3,4,3,1.0%,,
+677,table cell,Table 3,5,1,1.4%,,
+678,table cell,Table 3,5,2,0.6%,,
+679,table cell,Table 3,5,3,0.2%,,
+680,table cell,Table 3,6,1,0.4%,,
+681,table cell,Table 3,6,2,1.0%,,
+682,table cell,Table 3,6,3,0.02%,,
+683,table cell,Table 3,7,1,89.8%,,
+684,table cell,Table 3,7,2,98.7%,,
+685,table cell,Table A.1,1,1,Feb 2015 to Feb 2025,,Table A.1
+686,table cell,Table A.1,1,2,"93,310",,Table A.1
+687,table cell,Table A.1,1,3,£112.29bn,,Table A.1
+688,table cell,Table A.1,1,4,100.0%,,
+689,table cell,Table A.1,2,1,Jan 2021 to Oct 2026,,Table A.1
+690,table cell,Table A.1,2,2,"177,922",,Table A.1
+691,table cell,Table A.1,2,3,£111.82bn,,Table A.1
+692,table cell,Table A.1,2,4,97.8%,,
+693,table cell,Table A.1,3,1,Nov 2021 to Mar 2025,,Table A.1
+694,table cell,Table A.1,3,2,"4,609",,Table A.1
+695,table cell,Table A.1,3,3,£0.48bn,,Table A.1
+696,table cell,Table A.1,3,4,100.0%,,
+697,table cell,Table A.1,4,1,Jan 2018 to Sep 2025,,Table A.1
+698,table cell,Table A.1,4,2,"54,433",,Table A.1
+699,table cell,Table A.1,4,3,£6.45bn,,Table A.1
+700,table cell,Table A.1,4,4,100.0%,,
+701,table cell,Table A.1,5,0,Sell2Wales,,Table A.1
+702,table cell,Table A.1,5,1,Apr 2022 to Feb 2026,,Table A.1
+703,table cell,Table A.1,5,2,"10,981",,Table A.1
+704,table cell,Table A.1,5,3,£1.50bn,,Table A.1
+705,table cell,Table A.1,5,4,0.0%,,
+706,table cell,Table A.1,6,2,"341,255",,Table A.1
+707,table cell,Table A.1,6,3,£232.54bn,,Table A.1
+708,table cell,Table A.1,6,4,98.3%,,
+709,table cell,Table A.2,0,5,Sell2Wales,,
+710,table cell,Table A.2,1,0,2015,,Table A.2
+711,table cell,Table A.2,1,1,0.0 (8),,Table A.2
+712,table cell,Table A.2,2,0,2016,,Table A.2
+713,table cell,Table A.2,2,1,"1,118 (9)",,Table A.2
+714,table cell,Table A.2,3,0,2017,,Table A.2
+715,table cell,Table A.2,3,1,"1,029 (195)",,Table A.2
+716,table cell,Table A.2,4,0,2018,,Table A.2
+717,table cell,Table A.2,4,1,"10,555 (720)",,Table A.2
+718,table cell,Table A.2,4,4,19 (889),,Table A.2
+719,table cell,Table A.2,5,0,2019,,Table A.2
+720,table cell,Table A.2,5,1,"8,574 (1,650)",,Table A.2
+721,table cell,Table A.2,5,4,"167 (2,931)",,Table A.2
+722,table cell,Table A.2,6,0,2020,,Table A.2
+723,table cell,Table A.2,6,1,"6,745 (2,478)",,Table A.2
+724,table cell,Table A.2,6,4,"469 (4,975)",,Table A.2
+725,table cell,Table A.2,7,0,2021,,Table A.2
+726,table cell,Table A.2,7,1,"11,172 (7,239)",,Table A.2
+727,table cell,Table A.2,7,2,"1,421 (8,039)",,Table A.2
+728,table cell,Table A.2,7,3,32 (2),,Table A.2
+729,table cell,Table A.2,7,4,"112 (3,521)",,Table A.2
+730,table cell,Table A.2,8,0,2022,,Table A.2
+731,table cell,Table A.2,8,1,"9,600 (14,332)",,Table A.2
+732,table cell,Table A.2,8,2,"11,476 (29,133)",,Table A.2
+733,table cell,Table A.2,8,3,"271 (1,291)",,Table A.2
+734,table cell,Table A.2,8,4,"713 (8,770)",,Table A.2
+735,table cell,Table A.2,8,5,"248 (2,147)",,Table A.2
+736,table cell,Table A.2,9,0,2023,,Table A.2
+737,table cell,Table A.2,9,1,"17,188 (21,280)",,Table A.2
+738,table cell,Table A.2,9,2,"24,890 (34,183)",,Table A.2
+739,table cell,Table A.2,9,3,"173 (3,272)",,Table A.2
+740,table cell,Table A.2,9,4,"947 (10,549)",,Table A.2
+741,table cell,Table A.2,9,5,"691 (2,615)",,Table A.2
+742,table cell,Table A.2,10,0,2024,,Table A.2
+743,table cell,Table A.2,10,1,"36,590 (38,786)",,Table A.2
+744,table cell,Table A.2,10,2,"35,488 (58,190)",,Table A.2
+745,table cell,Table A.2,10,3,0.1 (43),,Table A.2
+746,table cell,Table A.2,10,4,"1,395 (12,865)",,Table A.2
+747,table cell,Table A.2,10,5,"203 (3,085)",,Table A.2
+748,table cell,Table A.2,11,0,2025,,Table A.2
+749,table cell,Table A.2,11,1,"9,719 (6,613)",,Table A.2
+750,table cell,Table A.2,11,2,"36,468 (45,571)",,Table A.2
+751,table cell,Table A.2,11,3,0.0 (1),,Table A.2
+752,table cell,Table A.2,11,4,"2,630 (9,933)",,Table A.2
+753,table cell,Table A.2,11,5,"354 (3,050)",,Table A.2
+754,table cell,Table A.2,12,0,2026,,Table A.2
+755,table cell,Table A.2,12,2,"2,077 (2,806)",,Table A.2
+756,table cell,Table A.2,12,5,8 (84),,Table A.2
+757,table cell,Table A.3,1,1,23.7%,company_number.by_portal.cf.row_share,Table A.3
+758,table cell,Table A.3,1,2,27.4%,company_number.by_portal.cf.value_share,Table A.3
+759,table cell,Table A.3,2,1,11.3%,company_number.by_portal.fts.row_share,Table A.3
+760,table cell,Table A.3,2,2,13.5%,company_number.by_portal.fts.value_share,Table A.3
+761,table cell,Table A.3,3,1,1.4%,company_number.by_portal.ted.row_share,Table A.3
+762,table cell,Table A.3,3,2,14.7%,company_number.by_portal.ted.value_share,Table A.3
+763,table cell,Table A.3,4,1,0.0%,company_number.by_portal.pcs.row_share,Table A.3
+764,table cell,Table A.3,4,2,0.0%,company_number.by_portal.pcs.value_share,Table A.3
+765,table cell,Table A.3,5,0,Sell2Wales,,Table A.3
+766,table cell,Table A.3,5,1,0.0%,company_number.by_portal.sell2wales.row_share,Table A.3
+767,table cell,Table A.3,5,2,0.0%,company_number.by_portal.sell2wales.value_share,Table A.3
+768,table cell,Table A.3,6,1,12.4%,paper.company_number.all_rows.row_share,Table A.3
+769,table cell,Table A.3,6,2,19.8%,paper.company_number.all_rows.value_share,Table A.3
+770,table cell,Table B.1,1,1,"377,788",headline_stock.in_force.mech.rows,Table B.1
+771,table cell,Table B.1,1,2,£438.15bn,headline_stock.in_force.mech.live,Table B.1
+772,table cell,Table B.1,2,2,−£63.73bn,,Table B.1
+773,table cell,Table B.1,3,2,£374.42bn,bridge.start,Table B.1
+774,table cell,Table B.1,4,1,"3,754",bridge.rule15_public_body_suppliers.rows,Table B.1
+775,table cell,Table B.1,4,2,−£93.57bn,bridge.rule15_public_body_suppliers.change,Table B.1
+776,table cell,Table B.1,5,1,29,bridge.rule18_largest_framework_ceiling.rows,Table B.1
+777,table cell,Table B.1,5,2,−£25.44bn,bridge.rule18_largest_framework_ceiling.change,Table B.1
+778,table cell,Table B.1,6,1,6,bridge.rule18_largest_wrong_value.rows,Table B.1
+779,table cell,Table B.1,6,2,−£2.04bn,bridge.rule18_largest_wrong_value.change,Table B.1
+780,table cell,Table B.1,7,1,16,bridge.rule18_largest_not_buyer_payment.rows,Table B.1
+781,table cell,Table B.1,7,2,−£6.51bn,bridge.rule18_largest_not_buyer_payment.change,Table B.1
+782,table cell,Table B.1,8,1,26,bridge.rule18_largest_copy_removed.rows,Table B.1
+783,table cell,Table B.1,8,2,−£5.59bn,bridge.rule18_largest_copy_removed.change,Table B.1
+784,table cell,Table B.1,9,1,4,bridge.rule18_largest_value_lowered.rows,Table B.1
+785,table cell,Table B.1,9,2,−£1.92bn,bridge.rule18_largest_value_lowered.change,Table B.1
+786,table cell,Table B.1,10,1,1,bridge.rule18_largest_value_raised.rows,Table B.1
+787,table cell,Table B.1,10,2,+£1.18bn,bridge.rule18_largest_value_raised.change,Table B.1
+788,table cell,Table B.1,11,1,1,bridge.rule18_largest_inferred_confirmed.rows,Table B.1
+789,table cell,Table B.1,11,2,−£320.9m,bridge.rule18_largest_inferred_confirmed.change,Table B.1
+790,table cell,Table B.1,12,1,4,bridge.rule18_largest_inferred_disagreed.rows,Table B.1
+791,table cell,Table B.1,12,2,−£11.19bn,bridge.rule18_largest_inferred_disagreed.change,Table B.1
+792,table cell,Table B.1,13,1,2,bridge.rule18_largest_total_not_buyer_payment.rows,Table B.1
+793,table cell,Table B.1,13,2,−£532.3m,bridge.rule18_largest_total_not_buyer_payment.change,Table B.1
+794,table cell,Table B.1,14,1,3,bridge.rule18_largest_revenue_concession.rows,Table B.1
+795,table cell,Table B.1,14,2,−£8.82bn,bridge.rule18_largest_revenue_concession.change,Table B.1
+796,table cell,Table B.1,15,1,5,bridge.rule18_largest_total_not_split.rows,Table B.1
+797,table cell,Table B.1,15,2,−£4.75bn,bridge.rule18_largest_total_not_split.change,Table B.1
+798,table cell,Table B.1,16,1,1,bridge.rule18_largest_split_half_kept.rows,Table B.1
+799,table cell,Table B.1,16,2,£0,bridge.rule18_largest_split_half_kept.change,Table B.1
+800,table cell,Table B.1,17,0,"Contract award notice (UK6) with no contract details notice (UK7), left out",,Table B.1
+801,table cell,Table B.1,17,1,793,bridge.rule2_award_notice_without_contract_details.rows,Table B.1
+802,table cell,Table B.1,17,2,−£342.3m,bridge.rule2_award_notice_without_contract_details.change,Table B.1
+803,table cell,Table B.1,18,0,"Transparency notice (UK5) with no award, left out",,Table B.1
+804,table cell,Table B.1,18,1,405,bridge.rule2_transparency_notice_without_award.rows,Table B.1
+805,table cell,Table B.1,18,2,−£94.8m,bridge.rule2_transparency_notice_without_award.change,Table B.1
+806,table cell,Table B.1,19,0,Values given with VAT only divided by 1.2,,Table B.1
+807,table cell,Table B.1,19,1,63,bridge.rule4_vat_only_values.rows,Table B.1
+808,table cell,Table B.1,19,2,+£51.9m,bridge.rule4_vat_only_values.change,Table B.1
+809,table cell,Table B.1,20,1,105,bridge.rule4_euro_monthly_rate.rows,Table B.1
+810,table cell,Table B.1,20,2,+£154.3m,bridge.rule4_euro_monthly_rate.change,Table B.1
+811,table cell,Table B.1,21,1,954,bridge.rule9_earlier_notice_end.rows,Table B.1
+812,table cell,Table B.1,21,2,+£27.8m,bridge.rule9_earlier_notice_end.change,Table B.1
+813,table cell,Table B.1,22,1,46,bridge.rule10_modifications_and_terminations.rows,Table B.1
+814,table cell,Table B.1,22,2,−£12.4m,bridge.rule10_modifications_and_terminations.change,Table B.1
+815,table cell,Table B.1,23,1,11,,Table B.1
+816,table cell,Table B.1,23,2,£0,,Table B.1
+817,table cell,Table B.1,24,1,1,bridge.rule10_update_untied.rows,Table B.1
+818,table cell,Table B.1,24,2,"+£89,850",bridge.rule10_update_untied.change,Table B.1
+819,table cell,Table B.1,25,1,72,bridge.rule12_broken_character_copies.rows,Table B.1
+820,table cell,Table B.1,25,2,−£34.1m,bridge.rule12_broken_character_copies.change,Table B.1
+821,table cell,Table B.1,26,0,"End taken from the award's own start (Find a Tender, 2021 and 2022)",,Table B.1
+822,table cell,Table B.1,26,1,"2,475",bridge.rule9_end_from_own_start.rows,Table B.1
+823,table cell,Table B.1,26,2,−£98.0m,bridge.rule9_end_from_own_start.change,Table B.1
+824,table cell,Table B.1,27,1,"34,806",bridge.rule9_default_end_lengths.rows,Table B.1
+825,table cell,Table B.1,27,2,−£914.8m,bridge.rule9_default_end_lengths.change,Table B.1
+826,table cell,Table B.1,28,0,Identical earlier notice of the same procedure counted once (rule 12),,Table B.1
+827,table cell,Table B.1,28,1,"1,010",,Table B.1
+828,table cell,Table B.1,28,2,−£320.4m,,Table B.1
+829,table cell,Table B.1,29,1,"2,466",,Table B.1
+830,table cell,Table B.1,29,2,−£4.92bn,,Table B.1
+831,table cell,Table B.1,30,1,32,,Table B.1
+832,table cell,Table B.1,30,2,+£3.2m,,Table B.1
+833,table cell,Table B.1,31,1,"4,024",bridge.rule4_ted_export_year_rate.rows,Table B.1
+834,table cell,Table B.1,31,2,−£3.0m,bridge.rule4_ted_export_year_rate.change,Table B.1
+835,table cell,Table B.1,32,0,Suppliers owned by public bodies reported separately (rule 15),,Table B.1
+836,table cell,Table B.1,32,1,106,,Table B.1
+837,table cell,Table B.1,32,2,−£402.8m,,Table B.1
+838,table cell,Table B.1,33,0,Buyers that are private companies reported separately (rule 2),,Table B.1
+839,table cell,Table B.1,33,1,"1,110",,Table B.1
+840,table cell,Table B.1,33,2,−£4.47bn,,Table B.1
+841,table cell,Table B.1,34,0,"Defence notices whose data file multiplies the value by the years or months on the form: the page total kept, the product in the range top (rule 4)",,Table B.1
+842,table cell,Table B.1,34,1,105,,Table B.1
+843,table cell,Table B.1,34,2,−£8.56bn,,Table B.1
+844,table cell,Table B.1,35,0,"Copies that arise once the page totals and the real buyers are applied, counted once (rule 12, run again after rules 4 and 14)",,Table B.1
+845,table cell,Table B.1,35,1,38,,Table B.1
+846,table cell,Table B.1,35,2,−£351.5m,,Table B.1
+847,table cell,Table B.1,36,0,Awards to a group of firms acting together held at the award's full value (rule 1),,Table B.1
+848,table cell,Table B.1,36,1,3,,Table B.1
+849,table cell,Table B.1,36,2,+£110.8m,,Table B.1
+850,table cell,Table B.1,37,0,"Services that start after 31 July 2025, as two blind readers judged the notice: not in force (rule 3)",,Table B.1
+851,table cell,Table B.1,37,1,138,,Table B.1
+852,table cell,Table B.1,37,2,−£597.5m,,Table B.1
+853,table cell,Table B.1,38,0,"Tenders Electronic Daily euro values at the monthly rate when round, else the export-year rate (rule 4)",,Table B.1
+854,table cell,Table B.1,38,1,30,,Table B.1
+855,table cell,Table B.1,38,2,"+£715,359",,Table B.1
+856,table cell,Table B.1,39,0,Further records naming one supplier twice at their full value: Scottish and Welsh portals (rule 5),,Table B.1
+857,table cell,Table B.1,39,1,8,,Table B.1
+858,table cell,Table B.1,39,2,+£1.8m,,Table B.1
+859,table cell,Table B.1,40,0,"Identical records of one notice that remain after the rules, counted once (rule 7, run again after the rules)",,Table B.1
+860,table cell,Table B.1,40,1,1,,Table B.1
+861,table cell,Table B.1,40,2,"−£189,657",,Table B.1
+862,table cell,Table B.1,41,0,Default ends after 2100: the start plus the median of all stated lengths (rule 9),,Table B.1
+863,table cell,Table B.1,41,1,3,,Table B.1
+864,table cell,Table B.1,41,2,"−£96,425",,Table B.1
+865,table cell,Table B.1,42,0,Copies that carry the other notice's reference or number counted once (rule 12),,Table B.1
+866,table cell,Table B.1,42,1,"4,077",,Table B.1
+867,table cell,Table B.1,42,2,−£5.10bn,,Table B.1
+868,table cell,Table B.1,43,0,Records of one award naming one company in two spellings counted once (rule 5),,Table B.1
+869,table cell,Table B.1,43,1,11,,Table B.1
+870,table cell,Table B.1,43,2,−£59.2m,,Table B.1
+871,table cell,Table B.1,44,0,The EE and British Telecommunications award at its two readers' value (rule 18),,Table B.1
+872,table cell,Table B.1,44,1,1,,Table B.1
+873,table cell,Table B.1,44,2,+£1.74bn,,Table B.1
+874,table cell,Table B.1,45,0,Transparency notices found by notice type or by a later notice of the procedure: not counted on their own (rule 2),,Table B.1
+875,table cell,Table B.1,45,1,6,,Table B.1
+876,table cell,Table B.1,45,2,−£1.73bn,,Table B.1
+877,table cell,Table B.1,46,0,Copies and identical records tested again after the later two-reader verdicts (rules 7 and 12),,Table B.1
+878,table cell,Table B.1,46,1,3,,Table B.1
+879,table cell,Table B.1,46,2,+£15.7m,,Table B.1
+880,table cell,Table B.1,47,0,"Records of one contract judged by two blind readers: kept record, halves and copies (rules 18, 5 and 12)",,Table B.1
+881,table cell,Table B.1,47,1,2,,Table B.1
+882,table cell,Table B.1,47,2,−£277.1m,,Table B.1
+883,table cell,Table B.1,48,0,"Awards above £1bn left with one reader's verdict, judged by two blind readers: own values (rule 18)",,Table B.1
+884,table cell,Table B.1,48,1,3,,Table B.1
+885,table cell,Table B.1,48,2,+£5.78bn,,Table B.1
+886,table cell,Table B.1,49,0,Copies under another buyer name or title kept: blind check below the pass mark (rule 12),,Table B.1
+887,table cell,Table B.1,49,1,392,,Table B.1
+888,table cell,Table B.1,49,2,+£189.8m,,Table B.1
+889,table cell,Table B.1,50,0,Transparency notices found by their own text or by their procedure's text: not counted on their own (rule 2),,Table B.1
+890,table cell,Table B.1,50,1,98,,Table B.1
+891,table cell,Table B.1,50,2,−£88.5m,,Table B.1
+892,table cell,Table B.1,51,0,Copies and identical records tested again after the transparency notices left out (rules 7 and 12),,Table B.1
+893,table cell,Table B.1,51,1,46,,Table B.1
+894,table cell,Table B.1,51,2,+£15.0m,,Table B.1
+895,table cell,Table B.1,52,0,"An award whose published figure lost its decimal point, taken at its own figure once (rule 4)",,Table B.1
+896,table cell,Table B.1,52,1,2,,Table B.1
+897,table cell,Table B.1,52,2,−£495.7m,,Table B.1
+898,table cell,Table B.1,53,0,Awards of £250m or more once copies are merged: two blind readers (rule 18),,Table B.1
+899,table cell,Table B.1,53,1,22,,Table B.1
+900,table cell,Table B.1,53,2,−£2.21bn,,Table B.1
+901,table cell,Table B.1,54,0,Framework award notices with several suppliers per lot: no value (rule 6),,Table B.1
+902,table cell,Table B.1,54,1,11,,Table B.1
+903,table cell,Table B.1,54,2,−£481.9m,,Table B.1
+904,table cell,Table B.1,55,0,Call-offs restored at the award notice's own value (rule 4),,Table B.1
+905,table cell,Table B.1,55,1,1,,Table B.1
+906,table cell,Table B.1,55,2,"+£256,176",,Table B.1
+907,table cell,Table B.1,56,0,Call-offs whose own value differs from the compiled value: two blind readers (rule 18),,Table B.1
+908,table cell,Table B.1,56,1,18,,Table B.1
+909,table cell,Table B.1,56,2,+£8.4m,,Table B.1
+910,table cell,Table B.1,57,0,"Call-offs at 9.9 or more times their tender value, as an audit listed them: two blind readers (rule 18)",,Table B.1
+911,table cell,Table B.1,57,1,15,,Table B.1
+912,table cell,Table B.1,57,2,−£289.1m,,Table B.1
+913,table cell,Table B.1,58,0,Copies under another buyer name or title counted once (rule 12),,Table B.1
+914,table cell,Table B.1,58,1,491,,Table B.1
+915,table cell,Table B.1,58,2,−£1.61bn,,Table B.1
+916,table cell,Table B.1,59,0,Identical records of one notice counted once (rule 7),,Table B.1
+917,table cell,Table B.1,59,1,"1,331",,Table B.1
+918,table cell,Table B.1,59,2,−£2.19bn,,Table B.1
+919,table cell,Table B.1,60,0,Two notices of one facilities contract counted once: two blind readers (rule 12),,Table B.1
+920,table cell,Table B.1,60,1,1,,Table B.1
+921,table cell,Table B.1,60,2,−£565.6m,,Table B.1
+922,table cell,Table B.1,61,0,Copies found after the restores counted once (rule 12),,Table B.1
+923,table cell,Table B.1,61,1,30,,Table B.1
+924,table cell,Table B.1,61,2,−£240.4m,,Table B.1
+925,table cell,Table B.1,62,0,An earlier award replaced by the later award of the same requirement: two blind readers (rule 10),,Table B.1
+926,table cell,Table B.1,62,1,1,,Table B.1
+927,table cell,Table B.1,62,2,−£280.7m,,Table B.1
+928,table cell,Table B.1,63,0,"A sum the buyer does not pay: no value, two blind readers (rule 18)",,Table B.1
+929,table cell,Table B.1,63,1,2,,Table B.1
+930,table cell,Table B.1,63,2,−£69.2m,,Table B.1
+931,table cell,Table B.1,64,0,One contract on two portals counted once: two blind readers (rule 12),,Table B.1
+932,table cell,Table B.1,64,1,1,,Table B.1
+933,table cell,Table B.1,64,2,−£78.5m,,Table B.1
+934,table cell,Table B.1,65,0,"Suppliers that are public bodies: NHS bodies by name, reported separately (rule 15)",,Table B.1
+935,table cell,Table B.1,65,1,28,,Table B.1
+936,table cell,Table B.1,65,2,−£106.3m,,Table B.1
+937,table cell,Table B.1,66,0,"Placeholder supplier text that refers to another document, such as 'as per attachment': no value (rule 1)",,Table B.1
+938,table cell,Table B.1,66,1,5,,Table B.1
+939,table cell,Table B.1,66,2,−£8.2m,,Table B.1
+940,table cell,Table B.1,67,0,Descriptions that set up a framework: no value (rule 6),,Table B.1
+941,table cell,Table B.1,67,1,65,,Table B.1
+942,table cell,Table B.1,67,2,−£188.0m,,Table B.1
+943,table cell,Table B.1,68,0,A Tenders Electronic Daily record given the pound figure of the same award (rule 4),,Table B.1
+944,table cell,Table B.1,68,1,1,,Table B.1
+945,table cell,Table B.1,68,2,"+£85,673",,Table B.1
+946,table cell,Table B.1,69,0,Copies found after those full values counted once (rules 7 and 12),,Table B.1
+947,table cell,Table B.1,69,1,5,,Table B.1
+948,table cell,Table B.1,69,2,−£4.1m,,Table B.1
+949,table cell,Table B.1,70,0,A record naming one supplier twice counted once at its full value (rule 5),,Table B.1
+950,table cell,Table B.1,70,1,134,,Table B.1
+951,table cell,Table B.1,70,2,+£509.6m,,Table B.1
+952,table cell,Table B.1,71,0,Kept copy chosen by rule 12's order in every copy group (rule 12),,Table B.1
+953,table cell,Table B.1,71,1,94,,Table B.1
+954,table cell,Table B.1,71,2,+£4.2m,,Table B.1
+955,table cell,Table B.1,72,0,Award notices under one contract identifier: the latest figure kept (rule 10),,Table B.1
+956,table cell,Table B.1,72,1,1,,Table B.1
+957,table cell,Table B.1,72,2,−£194.4m,,Table B.1
+958,table cell,Table B.1,73,0,Copies under the department's alias for Building Digital UK counted once (rule 12),,Table B.1
+959,table cell,Table B.1,73,1,4,,Table B.1
+960,table cell,Table B.1,73,2,−£160.1m,,Table B.1
+961,table cell,Table B.1,74,0,The copy the blind readers named kept (rule 12),,Table B.1
+962,table cell,Table B.1,74,1,30,,Table B.1
+963,table cell,Table B.1,74,2,−£18.9m,,Table B.1
+964,table cell,Table B.1,75,0,Awards reaching £250m once the copy ends apply: two blind readers (rule 18),,Table B.1
+965,table cell,Table B.1,75,1,5,,Table B.1
+966,table cell,Table B.1,75,2,+£1.9m,,Table B.1
+967,table cell,Table B.1,76,0,"Framework flag and several suppliers per lot: framework awards given no value, except those two blind readers judged own values (rule 6)",,Table B.1
+968,table cell,Table B.1,76,1,"3,194",,Table B.1
+969,table cell,Table B.1,76,2,−£3.40bn,,Table B.1
+970,table cell,Table B.1,77,0,Further descriptions that set up a framework: no value (rule 6),,Table B.1
+971,table cell,Table B.1,77,1,148,,Table B.1
+972,table cell,Table B.1,77,2,−£265.2m,,Table B.1
+973,table cell,Table B.1,78,0,Framework title wording without call-off wording: no value (rule 6),,Table B.1
+974,table cell,Table B.1,78,1,124,,Table B.1
+975,table cell,Table B.1,78,2,−£46.0m,,Table B.1
+976,table cell,Table B.1,79,0,Further records naming one supplier twice at their full value (rule 5),,Table B.1
+977,table cell,Table B.1,79,1,18,,Table B.1
+978,table cell,Table B.1,79,2,+£36.4m,,Table B.1
+979,table cell,Table B.1,80,0,Further values shared by two suppliers split in half (rule 5),,Table B.1
+980,table cell,Table B.1,80,1,3,,Table B.1
+981,table cell,Table B.1,80,2,−£17.1m,,Table B.1
+982,table cell,Table B.1,81,0,Procurement Act notices that are not award notices left out (rule 2),,Table B.1
+983,table cell,Table B.1,81,1,4,,Table B.1
+984,table cell,Table B.1,81,2,−£5.0m,,Table B.1
+985,table cell,Table B.1,82,0,A second judgment of the largest one-reader awards: a copy removed (rule 18),,Table B.1
+986,table cell,Table B.1,82,1,1,,Table B.1
+987,table cell,Table B.1,82,2,−£131.2m,,Table B.1
+988,table cell,Table B.1,83,0,A kept copy with no stated end takes the stated end of its removed copy (rules 9 and 12),,Table B.1
+989,table cell,Table B.1,83,1,"1,972",,Table B.1
+990,table cell,Table B.1,83,2,+£1.76bn,,Table B.1
+991,table cell,Table B.1,84,0,A record naming one supplier three times counted once at its full value (rule 5),,Table B.1
+992,table cell,Table B.1,84,1,5,,Table B.1
+993,table cell,Table B.1,84,2,+£4.0m,,Table B.1
+994,table cell,Table B.1,85,0,A call-off held as a framework place given its own value (rule 6),,Table B.1
+995,table cell,Table B.1,85,1,1,,Table B.1
+996,table cell,Table B.1,85,2,+£5.7m,,Table B.1
+997,table cell,Table B.1,86,0,Empty supplier text given no value (rule 1),,Table B.1
+998,table cell,Table B.1,86,1,1,,Table B.1
+999,table cell,Table B.1,86,2,−£993,,Table B.1
+1000,table cell,Table B.1,87,0,Further small values shared by three or more suppliers: no value (rule 5),,Table B.1
+1001,table cell,Table B.1,87,1,59,,Table B.1
+1002,table cell,Table B.1,87,2,−£4,,Table B.1
+1003,table cell,Table B.1,88,0,Transparency notices found by their titles not counted (rule 2),,Table B.1
+1004,table cell,Table B.1,88,1,2,,Table B.1
+1005,table cell,Table B.1,88,2,−£5.1m,,Table B.1
+1006,table cell,Table B.1,89,0,Copies left by the fixes counted once (rule 12),,Table B.1
+1007,table cell,Table B.1,89,1,3,,Table B.1
+1008,table cell,Table B.1,89,2,−£2.1m,,Table B.1
+1009,table cell,Table B.1,90,0,Single-award records given the award's own amount (rule 4),,Table B.1
+1010,table cell,Table B.1,90,1,3,,Table B.1
+1011,table cell,Table B.1,90,2,"−£126,403",,Table B.1
+1012,table cell,Table B.1,91,0,Identical records left by the fixes counted once (rule 7),,Table B.1
+1013,table cell,Table B.1,91,1,3,,Table B.1
+1014,table cell,Table B.1,91,2,−£6.4m,,Table B.1
+1015,table cell,Table B.1,92,0,"Published values above £1bn, and values that reach that size under rules 5 and 6: two blind readers, agreed values kept (rule 18)",,Table B.1
+1016,table cell,Table B.1,92,1,27,,Table B.1
+1017,table cell,Table B.1,92,2,+£33.37bn,,Table B.1
+1018,table cell,Table B.1,93,0,Modifications: the latest notice's value kept (rule 10),,Table B.1
+1019,table cell,Table B.1,93,1,67,,Table B.1
+1020,table cell,Table B.1,93,2,−£131.6m,,Table B.1
+1021,table cell,Table B.1,94,0,Copies of one award on two portals counted once (rule 12),,Table B.1
+1022,table cell,Table B.1,94,1,810,,Table B.1
+1023,table cell,Table B.1,94,2,−£9.03bn,,Table B.1
+1024,table cell,Table B.1,95,0,Two records of one award counted once (rule 12),,Table B.1
+1025,table cell,Table B.1,95,1,1,,Table B.1
+1026,table cell,Table B.1,95,2,−£68.2m,,Table B.1
+1027,table cell,Table B.1,96,0,Tenders Electronic Daily copies of an award with a pound figure elsewhere counted once (rule 12),,Table B.1
+1028,table cell,Table B.1,96,1,88,,Table B.1
+1029,table cell,Table B.1,96,2,−£39.4m,,Table B.1
+1030,table cell,Table B.1,97,0,Suppliers that are public bodies reported separately (rule 15),,Table B.1
+1031,table cell,Table B.1,97,1,7,,Table B.1
+1032,table cell,Table B.1,97,2,−£106.8m,,Table B.1
+1033,table cell,Table B.1,98,0,"Single-supplier awards given no value as framework places, restored at the readers' agreed own value (rule 18)",,Table B.1
+1034,table cell,Table B.1,98,1,73,,Table B.1
+1035,table cell,Table B.1,98,2,+£273.8m,,Table B.1
+1036,table cell,Table B.1,99,0,"Call-offs by procurement method, the 20 largest: two readers' verdicts (rule 18)",,Table B.1
+1037,table cell,Table B.1,99,1,9,,Table B.1
+1038,table cell,Table B.1,99,2,+£4.30bn,,Table B.1
+1039,table cell,Table B.1,100,0,"Largest contracts judged again by two blind readers, no agreed value, given no value (rule 18)",,Table B.1
+1040,table cell,Table B.1,100,1,5,,Table B.1
+1041,table cell,Table B.1,100,2,−£3.61bn,,Table B.1
+1042,table cell,Table B.1,101,0,Call-offs of £250m or more remaining: two blind readers (rule 18),,Table B.1
+1043,table cell,Table B.1,101,1,4,,Table B.1
+1044,table cell,Table B.1,101,2,+£1.18bn,,Table B.1
+1045,table cell,Table B.1,102,0,Large contracts with no earlier verdict: two blind readers (rule 18),,Table B.1
+1046,table cell,Table B.1,102,1,2,bridge.rule18_no_earlier_verdict.rows,Table B.1
+1047,table cell,Table B.1,102,2,+£44.0m,bridge.rule18_no_earlier_verdict.change,Table B.1
+1048,table cell,Table B.1,103,0,"Placeholder supplier names, further patterns, given no value (rule 1)",,Table B.1
+1049,table cell,Table B.1,103,1,59,,Table B.1
+1050,table cell,Table B.1,103,2,−£108.8m,,Table B.1
+1051,table cell,Table B.1,104,0,Placeholder supplier names given no value (rule 1),,Table B.1
+1052,table cell,Table B.1,104,1,9,bridge.rule1_placeholder_no_value.rows,Table B.1
+1053,table cell,Table B.1,104,2,−£2.2m,bridge.rule1_placeholder_no_value.change,Table B.1
+1054,table cell,Table B.1,105,0,Transparency (VEAT) notices not counted as awards (rule 2),,Table B.1
+1055,table cell,Table B.1,105,1,886,,Table B.1
+1056,table cell,Table B.1,105,2,−£3.47bn,,Table B.1
+1057,table cell,Table B.1,106,0,Contracts starting after 31 July 2025 left out (rule 3),,Table B.1
+1058,table cell,Table B.1,106,1,6,,Table B.1
+1059,table cell,Table B.1,106,2,−£319.7m,,Table B.1
+1060,table cell,Table B.1,107,0,Euro values from 2024 converted at the European Central Bank's monthly rate,,Table B.1
+1061,table cell,Table B.1,107,1,21,bridge.rule4_ecb_rates_from_2024.rows,Table B.1
+1062,table cell,Table B.1,107,2,+£4.9m,bridge.rule4_ecb_rates_from_2024.change,Table B.1
+1063,table cell,Table B.1,108,0,Value shared by two suppliers split in half (rule 5),,Table B.1
+1064,table cell,Table B.1,108,1,8,,Table B.1
+1065,table cell,Table B.1,108,2,−£1.3m,,Table B.1
+1066,table cell,Table B.1,109,0,Small value shared by three or more suppliers: no value (rule 5),,Table B.1
+1067,table cell,Table B.1,109,1,363,bridge.rule5_small_shared_values.rows,Table B.1
+1068,table cell,Table B.1,109,2,−£5.4m,bridge.rule5_small_shared_values.change,Table B.1
+1069,table cell,Table B.1,110,0,Shared framework ceilings: no value (rule 5),,Table B.1
+1070,table cell,Table B.1,110,1,"1,237",,Table B.1
+1071,table cell,Table B.1,110,2,−£618.0m,,Table B.1
+1072,table cell,Table B.1,111,0,Call-off wording in the title keeps its value (rule 6),,Table B.1
+1073,table cell,Table B.1,111,1,134,,Table B.1
+1074,table cell,Table B.1,111,2,+£670.0m,,Table B.1
+1075,table cell,Table B.1,112,0,Call-off by procurement method keeps its value (rule 6),,Table B.1
+1076,table cell,Table B.1,112,1,"15,145",,Table B.1
+1077,table cell,Table B.1,112,2,+£25.40bn,,Table B.1
+1078,table cell,Table B.1,113,0,Structured framework flag alone does not remove a value (rule 6),,Table B.1
+1079,table cell,Table B.1,113,1,217,,Table B.1
+1080,table cell,Table B.1,113,2,+£428.5m,,Table B.1
+1081,table cell,Table B.1,114,0,No framework sign: value kept (rule 6),,Table B.1
+1082,table cell,Table B.1,114,1,486,,Table B.1
+1083,table cell,Table B.1,114,2,+£559.4m,,Table B.1
+1084,table cell,Table B.1,115,0,Framework title sign without call-off wording: no value (rule 6),,Table B.1
+1085,table cell,Table B.1,115,1,58,,Table B.1
+1086,table cell,Table B.1,115,2,−£30.4m,,Table B.1
+1087,table cell,Table B.1,116,0,Start taken from the award notice's contract period (rule 9),,Table B.1
+1088,table cell,Table B.1,116,1,4,bridge.rule9_contract_period_start.rows,Table B.1
+1089,table cell,Table B.1,116,2,"+£18,631",bridge.rule9_contract_period_start.change,Table B.1
+1090,table cell,Table B.1,117,0,Ends after 2100 taken as missing (rule 9),,Table B.1
+1091,table cell,Table B.1,117,1,3,,Table B.1
+1092,table cell,Table B.1,117,2,"−£487,486",,Table B.1
+1093,table cell,Table B.1,118,1,"341,255",,Table B.1
+1094,table cell,Table B.1,118,2,£232.54bn,,Table B.1
+1095,table cell,Table B.2,1,1,60,,
+1096,table cell,Table B.2,1,2,60 copies,,
+1097,table cell,Table B.2,2,1,60,,
+1098,table cell,Table B.2,2,2,60 copies,,
+1099,table cell,Table B.2,3,1,60,,
+1100,table cell,Table B.2,3,2,58 the same contract,,
+1101,table cell,Table B.2,4,1,60,dedupe_check.within.pairs,
+1102,table cell,Table B.2,4,2,54 the same contract,,
+1103,table cell,Table B.2,4,3,"Kept, except 796 records identical in supplier, value, start, end, lot id and lot title, counted once (rule 7); removal of the rest is an alternative",,
+1104,table cell,Table B.2,5,0,Repeats of one ceiling on the records of a procedure (rule 7),,
+1105,table cell,Table B.2,5,1,60,,
+1106,table cell,Table B.2,5,2,38 one shared ceiling,,
+1107,table cell,Table B.2,6,1,60,,
+1108,table cell,Table B.2,6,2,54 the same contract,,
+1109,table cell,Table B.2,7,1,60,,
+1110,table cell,Table B.2,7,2,53 copies,,
+1111,table cell,Table B.2,8,1,60,,
+1112,table cell,Table B.2,8,2,17 copies,,
+1113,table cell,Table B.2,9,1,35,frame_checks.derived.case_by_case_copies.n,
+1114,table cell,Table B.2,9,2,34 copies,,
+1115,table cell,Table B.2,10,1,58,census.notice_vs_record.unblind.start.differing_pairs,
+1116,table cell,Table B.2,10,2,Award notice right in 58,,
+1117,table cell,Table B.2,11,1,7,census.notice_vs_record.unblind.buyer.differing_pairs,
+1118,table cell,Table B.2,11,2,Award notice right in 7,,
+1119,table cell,Table B.2,12,1,10,census.ceiling.n_awards,
+1120,table cell,Table B.2,12,2,5 framework ceilings,,
+1121,table cell,Table B.2,13,0,Structured framework flag with no framework wording (Appendix E.5) †,,
+1122,table cell,Table B.2,13,1,60,framework_flag.sample_n,
+1123,table cell,Table B.2,13,2,"36 ceilings, 18 own values, 6 not clear",,
+1124,table cell,Table B.2,14,1,60,best.census_corr.check_60.all.n,
+1125,table cell,Table B.2,14,2,54 corrections right; the uncorrected record right in none,,
+1126,table cell,Table B.2,14,3,Framework-place corrections applied to the whole class below the pass mark (rule 6),,
+1127,table cell,Table B.2,15,1,60,,
+1128,table cell,Table B.2,15,2,"53 framework places, 5 own contracts, 2 not clear",,
+1129,table cell,Table B.2,15,3,Rule kept for the whole class below the pass mark (rule 6),,
+1130,table cell,Table B.2,16,0,"Suppliers that are public bodies by name (rule 15), 60 drawn in proportion to value, two blind readers",,
+1131,table cell,Table B.2,16,1,60,,
+1132,table cell,Table B.2,16,2,60 confirmed,,
+1133,table cell,Table B.2,17,0,"Suppliers joined to their group by name alone (rule 13), 60 drawn in proportion to value, two blind readers",,
+1134,table cell,Table B.2,17,1,60,,
+1135,table cell,Table B.2,17,2,"58 agreed: 53 the same group, 5 cannot tell",,
+1136,table cell,Table B.2,18,0,"Buyer names merged on spelling (rule 14), 60 pairs drawn in proportion to value, two blind readers",,
+1137,table cell,Table B.2,18,1,60,,
+1138,table cell,Table B.2,18,2,60 agreed: the same body,,
+1139,table cell,Table B.2,19,0,"Buyer types (rule 14), 60 bodies drawn in proportion to value, two blind readers",,
+1140,table cell,Table B.2,19,1,60,,
+1141,table cell,Table B.2,19,2,"56 agreed, 54 of them equal to the stock's type",,
+1142,table cell,Table B.2,20,0,"Supplier groups' list status, two blind readers (Section 4.4)",,
+1143,table cell,Table B.2,20,1,71,,
+1144,table cell,Table B.2,20,2,71 agreed,,
+1145,table cell,Table B.2,20,3,"66 on neither list (2 of them ‘cannot tell’ from both readers, kept on neither list; Clarity Travel judged by both in a separate run), 5 on a list",,
+1146,table cell,Table B.2,21,0,"Supplier groups' list status, other listed groups (Section 4.4) †",,
+1147,table cell,Table B.2,21,1,21,,
+1148,table cell,Table B.2,21,2,"4 by two other language-model readers, 14 by one such reader each, in two separate runs, 1 by another language-model reader where those readers could not judge, 2 by matching the list name and company number in code",,
+1149,table cell,Table B.2,22,0,"Values above £1bn, two blind readers (rule 18) †",,
+1150,table cell,Table B.2,22,1,45,,
+1151,table cell,Table B.2,22,2,43 agreed,,
+1152,table cell,Table B.2,22,3,"2 given no value; of those agreed, 33 restored and 10 given no value",,
+1153,table cell,Table B.2,23,0,"Single-supplier awards given no value as framework places, two blind readers (rule 18) †",,
+1154,table cell,Table B.2,23,1,245,,
+1155,table cell,Table B.2,23,2,214 agreed,,
+1156,table cell,Table B.2,23,3,"31 given no value; of those agreed, 74 own values (73 restored; 1 given no value after a later judgment) and 140 kept at no value",,
+1157,table cell,Table B.2,24,0,"Call-offs by procurement method, the 20 largest, two blind readers (rule 18) †",,
+1158,table cell,Table B.2,24,1,20,,
+1159,table cell,Table B.2,24,2,20 agreed,,
+1160,table cell,Table B.2,24,3,"9 restored, 11 given no value",,
+1161,table cell,Table B.2,25,0,"Call-offs by procurement method, 60 drawn in proportion to value, two blind readers (rule 18) †",,
+1162,table cell,Table B.2,25,1,60,,
+1163,table cell,Table B.2,25,2,60 agreed,,
+1164,table cell,Table B.2,25,3,52 own values; 8 kept at no value,,
+1165,table cell,Table B.2,26,0,Large awards judged again by two blind readers (rule 18) †,,
+1166,table cell,Table B.2,26,1,19,,
+1167,table cell,Table B.2,26,2,16 agreed,,
+1168,table cell,Table B.2,26,3,"3 given no value; of those agreed, 11 given an agreed or corrected value, 4 given no value and 1 counted once as a copy",,
+1169,table cell,Table B.2,27,0,"Call-offs of £250m or more remaining, two blind readers (rule 18) †",,
+1170,table cell,Table B.2,27,1,4,,
+1171,table cell,Table B.2,27,2,4 agreed,,
+1172,table cell,Table B.2,27,3,4 own values restored,,
+1173,table cell,Table B.2,28,0,"Large contracts with no earlier verdict, two blind readers (rule 18) †",,
+1174,table cell,Table B.2,28,1,58,,
+1175,table cell,Table B.2,28,2,56 agreed,,
+1176,table cell,Table B.2,28,3,"2 given no value; of those agreed, 2 restored",,
+1177,table cell,Table B.2,29,0,"Awards of £250m or more once copies are merged, two blind readers (rule 18) †",,
+1178,table cell,Table B.2,29,1,10,,
+1179,table cell,Table B.2,29,2,9 agreed,,
+1180,table cell,Table B.2,29,3,"1 given no value; of those agreed, 5 own values kept and 4 framework ceilings given no value",,
+1181,table cell,Table B.2,30,0,"Call-offs whose own value differs from the compiled value, two blind readers (rule 18) †",,
+1182,table cell,Table B.2,30,1,25,,
+1183,table cell,Table B.2,30,2,24 agreed,,
+1184,table cell,Table B.2,30,3,"1 with the same verdict but different figures given no value; of those agreed, 18 own values, 1 corrected, 4 framework ceilings given no value and 1 copy removed",,
+1185,table cell,Table B.2,31,0,"Call-offs at 9.9 or more times their tender value, as an audit listed them, two blind readers (rule 18) †",,
+1186,table cell,Table B.2,31,1,32,,
+1187,table cell,Table B.2,31,2,30 agreed,,
+1188,table cell,Table B.2,31,3,"2 given no value; of those agreed, 17 own values, 10 corrected and 3 unclear, given no value",,
+1189,table cell,Table B.2,32,0,"Copies under another buyer name or title, the 50 largest pairs, two blind readers (rule 12) †",,
+1190,table cell,Table B.2,32,1,50,,
+1191,table cell,Table B.2,32,2,50 agreed,,
+1192,table cell,Table B.2,32,3,"47 copies, 1 two contracts, 2 unclear; the 2 unclear pairs share one record, which is kept with its value, and their other records are removed",,
+1193,table cell,Table B.2,33,1,5,,
+1194,table cell,Table B.2,33,2,5 agreed,,
+1195,table cell,Table B.2,33,3,1 figure corrected; 2 copies counted once; 1 earlier award replaced; 1 given no value,,
+1196,table cell,Table B.2,34,0,"Supplier contracts on framework award notices with several suppliers per lot, 30 drawn in proportion to value, two blind readers (rule 6)",,
+1197,table cell,Table B.2,34,1,30,,
+1198,table cell,Table B.2,34,2,29 agreed,,
+1199,table cell,Table B.2,34,3,"21 framework ceilings (91.2% of the sampled value), 3 own values kept, 5 unclear; the rule applied to every other such notice, below the pass mark (rule 6)",,
+1200,table cell,Table B.2,35,0,"Awards above £1bn with one reader's verdict, judged again by two blind readers (rule 18) †",,
+1201,table cell,Table B.2,35,1,19,,
+1202,table cell,Table B.2,35,2,19 agreed,,
+1203,table cell,Table B.2,35,3,"12 own values kept; 3 totals kept as the stock splits them; 4 given no value as ceilings or sums the buyer does not pay; beside these, 1 record removed as a copy of a kept record",,
+1204,table cell,Table B.2,36,0,"A possible copy under another buyer name, two blind readers (rule 12; the pair judged two contracts above)",,
+1205,table cell,Table B.2,36,1,1,,
+1206,table cell,Table B.2,36,2,1 agreed,,
+1207,table cell,Table B.2,37,0,"Awards reaching £250m once the copy ends apply, two blind readers (rule 18)",,
+1208,table cell,Table B.2,37,1,3,,
+1209,table cell,Table B.2,37,2,3 agreed,,
+1210,table cell,Table B.2,37,3,3 own values kept; 2 records removed as copies,,
+1211,table cell,Table B.2,38,0,"Largest contracts and the 60 drawn below, one blind reader each (rule 18) †",,
+1212,table cell,Table B.2,38,1,289,,
+1213,table cell,Table B.2,38,2,283 verdicts,,
+1214,table cell,Table B.2,38,3,"6 unclear, judged again by two readers",,
+1215,table cell,Table B.2,39,0,"Contracts with £100m to £250m remaining, drawn at random, one blind reader (rule 18) †",,
+1216,table cell,Table B.2,39,1,60,,
+1217,table cell,Table B.2,39,3,11 values changed,,
+1218,table cell,Table B.2,40,0,"Inferred figures, second blind reader (rule 18) †",,
+1219,table cell,Table B.2,40,1,5,,
+1220,table cell,Table B.2,40,2,1 agreed,,
+1221,table cell,Table B.2,40,3,4 given no value,,
+1222,table cell,Table B.2,41,0,"Possible copies among the largest contracts, one blind reader (rule 12) †",,
+1223,table cell,Table B.2,41,1,146,,
+1224,table cell,Table B.2,41,2,145 verdicts,,
+1225,table cell,Table B.2,41,3,1 unclear; 104 copies removed,,
+1226,table cell,Table B.3,1,1,£232.54bn,,
+1227,table cell,Table B.3,1,2,"341,255",,
+1228,table cell,Table B.3,2,1,£228.56bn to £232.54bn,,
+1229,table cell,Table B.3,3,0,"All 30 tables, from the 25th to the 75th percentile end",,
+1230,table cell,Table B.3,3,1,£212.17bn to £243.98bn,,
+1231,table cell,Table B.3,4,1,£229.59bn,,
+1232,table cell,Table B.3,4,2,"334,102",,
+1233,table cell,Table B.3,5,1,£232.74bn,,
+1234,table cell,Table B.3,5,2,"345,734",,
+1235,table cell,Table B.3,6,0,"Scottish and Welsh title matches removed at the share measured before copies with a shared reference were removed under rule 12 (of 20 pairs left in the class, none was judged the same contract; Table B.5)",,
+1236,table cell,Table B.3,6,1,£231.67bn (£231.51bn to £231.84bn),,
+1237,table cell,Table B.3,7,1,£230.89bn,,
+1238,table cell,Table B.3,8,0,Probable framework ceilings removed (Appendix E.5),,
+1239,table cell,Table B.3,8,1,£228.98bn (£228.29bn to £229.77bn),,
+1240,table cell,Table B.3,9,0,Possible copies with nearest dates 32 to 120 days apart removed (546 pairs),,
+1241,table cell,Table B.3,9,1,£231.51bn,,
+1242,table cell,Table B.3,10,0,Contracts given no value carried at their value under rule 4,,
+1243,table cell,Table B.3,10,1,£405.56bn,,
+1244,table cell,Table B.3,11,1,£438.15bn,,
+1245,table cell,Table B.3,11,2,"377,788",,
+1246,table cell,Table B.4,0,2,Effect (Table B.1 line),,
+1247,table cell,Table B.4,1,0,Placeholder supplier names are given no value (rule 1),,
+1248,table cell,Table B.4,1,2,‘Placeholder supplier names given no value (rule 1)’,,
+1249,table cell,Table B.4,2,0,More placeholder patterns and more public-body suppliers are recognised (rules 1 and 15),,
+1250,table cell,Table B.4,2,2,"‘Placeholder supplier names, further patterns, given no value (rule 1)’; ‘Suppliers that are public bodies reported separately (rule 15)’",,
+1251,table cell,Table B.4,3,0,"Supplier text that points elsewhere, such as ‘as per attachment’, is a placeholder (rule 1)",,
+1252,table cell,Table B.4,3,2,"‘Placeholder supplier text that refers to another document, such as 'as per attachment': no value (rule 1)’",,
+1253,table cell,Table B.4,4,0,"Empty supplier text is a placeholder, a call-off held as a framework place takes its own value, and further small shared values give none (rules 1, 5 and 6)",,
+1254,table cell,Table B.4,4,2,‘Empty supplier text given no value (rule 1)’; ‘A call-off held as a framework place given its own value (rule 6)’; ‘Further small values shared by three or more suppliers: no value (rule 5)’,,
+1255,table cell,Table B.4,5,0,An award to a group of firms acting together keeps the award's full value on its kept record (rule 1),,
+1256,table cell,Table B.4,5,2,‘Awards to a group of firms acting together held at the award's full value (rule 1)’,,
+1257,table cell,Table B.4,6,0,"Transparency notices add no value as awards (rule 2), and contracts starting after the stock date are left out (rule 3)",,
+1258,table cell,Table B.4,6,2,‘Transparency (VEAT) notices not counted as awards (rule 2)’; ‘Contracts starting after 31 July 2025 left out (rule 3)’,,
+1259,table cell,Table B.4,7,0,"Procurement Act notices that are not award notices are not counted, and transparency notices found by their titles add no value (rule 2)",,
+1260,table cell,Table B.4,7,2,‘Procurement Act notices that are not award notices left out (rule 2)’; ‘Transparency notices found by their titles not counted (rule 2)’,,
+1261,table cell,Table B.4,8,0,"A buyer that Companies House shows on 31 July 2025 with registered owners and no public majority or control is not a public body, and its supplier contracts are reported separately (rule 2)",,
+1262,table cell,Table B.4,8,2,‘Buyers that are private companies reported separately (rule 2)’,,
+1263,table cell,Table B.4,9,0,"Notices published as contract awards but titled ""Transparency Notice"" are judged by two blind readers and count when both find a concluded contract (rule 2)",,
+1264,table cell,Table B.4,10,0,"The award to EE and British Telecommunications, which one reader had judged a total for several suppliers, is judged by two blind readers and counted once at their value; its two transparency notices are not counted (rules 2 and 18)",,
+1265,table cell,Table B.4,10,2,‘The EE and British Telecommunications award at its two readers' value (rule 18)’; ‘Transparency notices found by notice type or by a later notice of the procedure: not counted on their own (rule 2)’,,
+1266,table cell,Table B.4,11,0,"A notice whose own text names it a transparency notice, or whose procedure's text names its notice number as one, adds no value on its own (rule 2)",,
+1267,table cell,Table B.4,11,2,‘Transparency notices found by their own text or by their procedure's text: not counted on their own (rule 2)’; ‘Copies and identical records tested again after the transparency notices left out (rules 7 and 12)’,,
+1268,table cell,Table B.4,12,0,"A service start after t named in a notice's text is judged by two blind readers, and the contract is not in force when both give a start after t, within 31 days of each other (rule 3)",,
+1269,table cell,Table B.4,12,2,"‘Services that start after 31 July 2025, as two blind readers judged the notice: not in force (rule 3)’",,
+1270,table cell,Table B.4,13,0,A service start stated only in the notice text no longer sets the in-force date; it enters through the readers (rule 3),,
+1271,table cell,Table B.4,14,0,Tenders Electronic Daily values are converted back at the rate of the year of export (rule 4),,
+1272,table cell,Table B.4,15,0,"A negative value gives no value, and euro values after 2023 take the European Central Bank's monthly rate (rule 4)",,
+1273,table cell,Table B.4,15,1,The rate file ended in 2023,,
+1274,table cell,Table B.4,15,2,‘Euro values from 2024 converted at the European Central Bank's monthly rate’,,
+1275,table cell,Table B.4,16,0,A Tenders Electronic Daily record takes the pound figure of the same award where another notice gives one (rule 4),,
+1276,table cell,Table B.4,16,2,‘A Tenders Electronic Daily record given the pound figure of the same award (rule 4)’,,
+1277,table cell,Table B.4,17,0,"A restored value is the award notice's own published value, taken once (rule 4)",,
+1278,table cell,Table B.4,17,2,"‘Call-offs restored at the award notice's own value (rule 4)’; ‘An award whose published figure lost its decimal point, taken at its own figure once (rule 4)’",,
+1279,table cell,Table B.4,18,0,"The tests of copies, identical records and own values are run again after these fixes (rules 4, 7 and 12)",,
+1280,table cell,Table B.4,18,2,‘Copies left by the fixes counted once (rule 12)’; ‘Identical records left by the fixes counted once (rule 7)’; ‘Single-award records given the award's own amount (rule 4)’,,
+1281,table cell,Table B.4,19,0,"For an award under the defence directive whose data file multiplies the page's total by the years or months on the form, the value is the page's total and the product enters the top of the range (rule 4)",,
+1282,table cell,Table B.4,19,2,"‘Defence notices whose data file multiplies the value by the years or months on the form: the page total kept, the product in the range top (rule 4)’",,
+1283,table cell,Table B.4,20,0,"A Tenders Electronic Daily euro value takes the monthly rate when it is a whole number of thousands of euros and the export year's rate otherwise, value by value (rule 4)",,
+1284,table cell,Table B.4,20,2,"‘Tenders Electronic Daily euro values at the monthly rate when round, else the export-year rate (rule 4)’",,
+1285,table cell,Table B.4,21,0,An award whose published figure lost its decimal point is taken with the point restored (rule 4),,
+1286,table cell,Table B.4,22,0,"Shared values: two suppliers split a value in half, a small value over three or more suppliers and a shared ceiling give no value, and the narrow framework restore is removed (rule 5)",,
+1287,table cell,Table B.4,22,2,‘Value shared by two suppliers split in half (rule 5)’; ‘Small value shared by three or more suppliers: no value (rule 5)’; ‘Shared framework ceilings: no value (rule 5)’,,
+1288,table cell,Table B.4,23,0,A value is split only between different suppliers; a record that names one supplier twice keeps the full value (rule 5),,
+1289,table cell,Table B.4,23,2,‘A record naming one supplier twice counted once at its full value (rule 5)’; ‘Copies found after those full values counted once (rules 7 and 12)’,,
+1290,table cell,Table B.4,24,0,"A record that names one supplier twice or more keeps the full value, and a value covering two different suppliers is split in half, for every record (rule 5)",,
+1291,table cell,Table B.4,24,2,‘A record naming one supplier three times counted once at its full value (rule 5)’; ‘Further records naming one supplier twice at their full value (rule 5)’; ‘Further values shared by two suppliers split in half (rule 5)’,,
+1292,table cell,Table B.4,25,0,A record that names one supplier twice keeps the full value in every step that applies rule 5 (rule 5),,
+1293,table cell,Table B.4,25,2,‘Further records naming one supplier twice at their full value: Scottish and Welsh portals (rule 5)’,,
+1294,table cell,Table B.4,26,0,Two records of one award that name one company in two spellings count once (rule 5),,
+1295,table cell,Table B.4,26,2,‘Records of one award naming one company in two spellings counted once (rule 5)’,,
+1296,table cell,Table B.4,27,0,A value is split in half only when it differs from the award's own amount by at most 0.5% (rule 5),,
+1297,table cell,Table B.4,28,0,"The code's restore step treats values shared across the procedure, and approved-list wording, as framework signs, as already written in the rules (rule 6)",,
+1298,table cell,Table B.4,29,0,Negated framework words in a title are not a framework sign (rule 6),,
+1299,table cell,Table B.4,30,0,"A framework flag in the structured data is no longer, on its own, a framework sign in the written rule (rule 6)",,
+1300,table cell,Table B.4,31,0,"Call-off wording keeps a value, also for a call-off under a dynamic purchasing system (rule 6)",,
+1301,table cell,Table B.4,32,0,"The Procurement Act term ""dynamic market"" is not a framework sign (rule 6)",,
+1302,table cell,Table B.4,33,0,"Rule 6 is applied as written: call-off wording outweighs every framework sign except a shared value, a framework's own title and a framework flag with several suppliers per lot. A structured flag alone removes no value, and a value with no sign is kept",,
+1303,table cell,Table B.4,33,2,‘Call-off wording in the title keeps its value (rule 6)’; ‘Structured framework flag alone does not remove a value (rule 6)’; ‘No framework sign: value kept (rule 6)’; ‘Framework title sign without call-off wording: no value (rule 6)’,,
+1304,table cell,Table B.4,34,0,Call-off wording in the procurement method keeps a value (rule 6),,
+1305,table cell,Table B.4,34,2,"‘Call-off by procurement method keeps its value (rule 6)’; ‘Call-offs by procurement method, the 20 largest: two readers' verdicts (rule 18)’",,
+1306,table cell,Table B.4,35,0,"A notice with a framework flag and several suppliers per lot is a framework award, and descriptions that set up a framework are used (rule 6)",,
+1307,table cell,Table B.4,35,2,‘Framework award notices with several suppliers per lot: no value (rule 6)’; ‘Descriptions that set up a framework: no value (rule 6)’,,
+1308,table cell,Table B.4,36,0,A notice with a framework flag and several suppliers per lot is a framework award unless two blind readers judged its value the contract's own (rule 6),,
+1309,table cell,Table B.4,36,1,The sentence had been applied to a few notices only; two blind readers judged 91.2% of a sample drawn by value to be framework ceilings,,
+1310,table cell,Table B.4,36,2,"‘Framework flag and several suppliers per lot: framework awards given no value, except those two blind readers judged own values (rule 6)’",,
+1311,table cell,Table B.4,37,0,"Descriptions that set up a framework, and framework title wording without call-off wording, give no value to every record they name (rule 6)",,
+1312,table cell,Table B.4,37,2,‘Further descriptions that set up a framework: no value (rule 6)’; ‘Framework title wording without call-off wording: no value (rule 6)’,,
+1313,table cell,Table B.4,38,0,The repeated-value rule covers Find a Tender in the first part of the collection and every portal but Contracts Finder in the second (rule 7),,
+1314,table cell,Table B.4,39,0,"Records of one notice that are identical in supplier name, value, start and end count once unless they have different lot ids, or different lot or award titles (rule 7)",,
+1315,table cell,Table B.4,39,2,‘Identical records of one notice counted once (rule 7)’,,
+1316,table cell,Table B.4,40,0,Lots named only in a notice's free text are not used to separate its records (rule 7),,
+1317,table cell,Table B.4,41,0,Records under one buyer that repeat within one portal are kept as repeats across the notices of a procedure (rule 7),,
+1318,table cell,Table B.4,42,0,"The removal rules (rules 7 and 12) run after every rule that changes a value or a buyer, and repeat until a pass removes nothing",,
+1319,table cell,Table B.4,42,2,"‘Copies that arise once the page totals and the real buyers are applied, counted once (rule 12, run again after rules 4 and 14)’; ‘Identical records of one notice that remain after the rules, counted once (rule 7, run again after the rules)’",,
+1320,table cell,Table B.4,43,0,A ceiling repeated on a procedure's records is spread although its blind check fell below the pass mark (rule 7),,
+1321,table cell,Table B.4,43,2,No value changes; rule 7 gives the figure if each repeat were kept,,
+1322,table cell,Table B.4,44,0,"Rule 7 states when repeats are spread, whatever lots they name, and when they stay (rule 7)",,
+1323,table cell,Table B.4,45,0,The start is taken from the award notice's contract period (rule 9),,
+1324,table cell,Table B.4,45,2,‘Start taken from the award notice's contract period (rule 9)’,,
+1325,table cell,Table B.4,46,0,A kept copy with no stated end takes the stated end of its removed copy (rules 9 and 12),,
+1326,table cell,Table B.4,46,2,‘A kept copy with no stated end takes the stated end of its removed copy (rules 9 and 12)’,,
+1327,table cell,Table B.4,47,0,A default end after 2100 is the start plus the median of all stated lengths (rule 9),,
+1328,table cell,Table B.4,47,2,‘Default ends after 2100: the start plus the median of all stated lengths (rule 9)’,,
+1329,table cell,Table B.4,48,0,A contract marked terminated with no date has no remaining value (rule 10),,
+1330,table cell,Table B.4,49,0,"Of a modified contract's notices the latest value is kept (rule 10), and ends after 2100 are taken as missing (rule 9)",,
+1331,table cell,Table B.4,49,2,‘Modifications: the latest notice's value kept (rule 10)’; ‘Ends after 2100 taken as missing (rule 9)’,,
+1332,table cell,Table B.4,50,0,"Find a Tender award notices under one contract identifier are one contract where one of them is a modification, and the latest figure is kept. One further pair with no modification is also one contract (rule 10)",,
+1333,table cell,Table B.4,50,2,‘Award notices under one contract identifier: the latest figure kept (rule 10)’,,
+1334,table cell,Table B.4,51,0,The inclusive date rule accepts dates that neighbouring notice numbers fix to one day (rule 11),,
+1335,table cell,Table B.4,51,1,Section 4.3 and rule 11 disagreed on such dates,,
+1336,table cell,Table B.4,51,2,No value changes; rule 11 gives their count,,
+1337,table cell,Table B.4,52,0,"The code counts an identical earlier notice of the same procedure once, as already written in the rules (rule 12)",,
+1338,table cell,Table B.4,52,2,‘Identical earlier notice of the same procedure counted once (rule 12)’,,
+1339,table cell,Table B.4,53,0,"Copies of one award on two portals, two records of one award and Tenders Electronic Daily copies with a pound figure elsewhere count once (rule 12)",,
+1340,table cell,Table B.4,53,2,‘Copies of one award on two portals counted once (rule 12)’; ‘Two records of one award counted once (rule 12)’; ‘Tenders Electronic Daily copies of an award with a pound figure elsewhere counted once (rule 12)’,,
+1341,table cell,Table B.4,54,0,"Copies are also matched by the buyer's alias list or by agreeing titles, and the copy test runs after every restore (rule 12)",,
+1342,table cell,Table B.4,54,2,‘Copies under another buyer name or title counted once (rule 12)’; ‘Copies found after the restores counted once (rule 12)’,,
+1343,table cell,Table B.4,55,0,Two notices of one facilities contract are judged by two blind readers as one contract or two (rule 12),,
+1344,table cell,Table B.4,55,2,‘Two notices of one facilities contract counted once: two blind readers (rule 12)’,,
+1345,table cell,Table B.4,56,0,"The copy the blind readers named is kept, and the kept-copy order runs over every copy group (rule 12)",,
+1346,table cell,Table B.4,56,2,‘Kept copy chosen by rule 12's order in every copy group (rule 12)’; ‘The copy the blind readers named kept (rule 12)’,,
+1347,table cell,Table B.4,57,0,The buyer's alias list is matched on the whole buyer name (rule 12),,
+1348,table cell,Table B.4,57,2,‘Copies under the department's alias for Building Digital UK counted once (rule 12)’,,
+1349,table cell,Table B.4,58,0,Pairs whose nearest dates lie 32 to 120 days apart are removed only in a figure beside the total (rule 12),,
+1350,table cell,Table B.4,58,2,No value changes; the figure is in Table B.3,,
+1351,table cell,Table B.4,59,0,A Public Contracts Scotland or Sell2Wales record and another portal's record that meet rule 12's test are copies when one notice carries the other's own reference (rule 12),,
+1352,table cell,Table B.4,59,2,‘Copies that carry the other notice's reference or number counted once (rule 12)’,,
+1353,table cell,Table B.4,60,0,A pair whose nearest dates lie 32 to 120 days apart is a copy when one notice carries the other's notice number (rule 12),,
+1354,table cell,Table B.4,60,2,‘Copies that carry the other notice's reference or number counted once (rule 12)’,,
+1355,table cell,Table B.4,61,0,A notice number written in the Official Journal's form counts as that notice's number (rule 12),,
+1356,table cell,Table B.4,61,2,‘Copies that carry the other notice's reference or number counted once (rule 12)’,,
+1357,table cell,Table B.4,62,0,"Copies are matched on dates within 31 days, taking the nearest of the two records' start and in-force dates (rule 12)",,
+1358,table cell,Table B.4,63,0,"Copies under another buyer name or title outside the 50 largest pairs stay in the best estimate, because their blind check fell below the pass mark (rule 12)",,
+1359,table cell,Table B.4,63,2,‘Copies under another buyer name or title kept: blind check below the pass mark (rule 12)’,,
+1360,table cell,Table B.4,64,0,The removal of an identical earlier notice does not apply to pairs that no identifier settles (rule 12),,
+1361,table cell,Table B.4,64,2,No value changes; rule 12 counts the pairs kept,,
+1362,table cell,Table B.4,65,0,The copy tests run only on records with remaining value or a reader's verdict (rule 12),,
+1363,table cell,Table B.4,66,0,"Titles that each name a reference code and share none are not copies, and the earlier of two repeated awards leaves (rule 12)",,
+1364,table cell,Table B.4,67,0,Groups that pass the footprint test under any alternative or lie just below its thresholds are merged when Companies House shows one ultimate owner on 31 July 2025 (rule 13),,
+1365,table cell,Table B.4,68,0,"Companies House control records join a supplier to one of 11 groups, matched by company number or registered name (rule 13)",,
+1366,table cell,Table B.4,69,0,Rule 13's ownership merges use a stated band of body counts and values per year (rule 13),,
+1367,table cell,Table B.4,69,1,The band differed from Table E.1's and was not written,,
+1368,table cell,Table B.4,70,0,"A supplier field joined again after a split at ""and"" takes the lot's value divided as rule 13 states (rule 13)",,
+1369,table cell,Table B.4,70,2,Rule 13 gives its size,,
+1370,table cell,Table B.4,71,0,A joint venture or joint bid named on a fixed list is held as one supplier (rule 13),,
+1371,table cell,Table B.4,72,0,A supplier field that is only a company number is assigned to the group of that number where Companies House confirms it (rule 13),,
+1372,table cell,Table B.4,73,0,"Buyers take five types, taken from the portals' own fields (rule 14)",,
+1373,table cell,Table B.4,74,0,"Police, fire and rescue and national-park bodies are typed local by name before the portals' fields are used (rule 14)",,
+1374,table cell,Table B.4,75,0,The buyer type is set for each notice; Transport for London is local and National Highways central; bodies that buy for others are flagged (rule 14),,
+1375,table cell,Table B.4,76,0,The name rules match the common abbreviations of department and council names (rule 14),,
+1376,table cell,Table B.4,77,0,"A buyer named as a tendering portal, an agent buying for a public body or a contract title is replaced by the body that the notice's contact address, identifier or title names (rule 14)",,
+1377,table cell,Table B.4,78,0,"Network Rail, the Student Loans Company and UK Export Finance are typed central by name (rule 14)",,
+1378,table cell,Table B.4,79,0,A replaced buyer takes the buyer type most common among the stock's records under that body's name (rule 14),,
+1379,table cell,Table B.4,79,2,No value changes; rule 14 gives the type changes,,
+1380,table cell,Table B.4,80,0,A predecessor body and its successor also count as one when a fixed list pairs their areas (rule 14),,
+1381,table cell,Table B.4,81,0,"Universities, community interest companies owned by NHS bodies and housing associations are not public bodies and stay in the stock (rule 15)",,
+1382,table cell,Table B.4,82,0,NHS bodies are matched by name as well as code (rule 15),,
+1383,table cell,Table B.4,82,2,"‘Suppliers that are public bodies: NHS bodies by name, reported separately (rule 15)’",,
+1384,table cell,Table B.4,83,0,"A council is a public body by the word council, unless it is followed by ""for"" or ""on"" or the name also contains ""voluntary"" (rule 15)",,
+1385,table cell,Table B.4,84,0,A company that a public body wholly owns or controls on 31 July 2025 is a public body (rule 15),,
+1386,table cell,Table B.4,84,2,‘Suppliers owned by public bodies reported separately (rule 15)’,,
+1387,table cell,Table B.4,85,0,"A company that a UK public body wholly owns or controls takes out every contract of its supplier group, checked also by a name search for the groups of Tables E.1 and E.2 whose records carry no company number on most of their value; a company owned by a university stays in (rule 15)",,
+1388,table cell,Table B.4,85,2,‘Suppliers owned by public bodies reported separately (rule 15)’,,
+1389,table cell,Table B.4,86,0,"Under the written rule, the supplier contracts that carry a publicly owned company's number are reported separately, where the rule had named the whole supplier group (rule 15)",,
+1390,table cell,Table B.4,87,0,"A company in which a UK public body held a majority or control is a public body, where the rule had said wholly owns or controls (rule 15)",,
+1391,table cell,Table B.4,88,0,"The sentence that universities, community interest companies owned by NHS bodies and housing associations are not public bodies is removed (rule 15)",,
+1392,table cell,Table B.4,88,1,"The code applies the name rules and the ownership test to them; for companies that universities control, see rule 15",,
+1393,table cell,Table B.4,89,0,Every supplier contract of a group whose company is found publicly owned by either check is reported separately. The name search covers the groups of Tables E.1 and E.2 whose records carry no company number on most of their value (rule 15),,
+1394,table cell,Table B.4,90,0,For a creditors' voluntary liquidation the resolution to wind up takes the place of the court order (rule 17),,
+1395,table cell,Table B.4,91,0,The rule that gave no value to every published value above £1bn is replaced by two blind readers (rule 18),,
+1396,table cell,Table B.4,91,2,"‘Published values above £1bn, and values that reach that size under rules 5 and 6: two blind readers, agreed values kept (rule 18)’",,
+1397,table cell,Table B.4,92,0,"Two readers' dates are used when their ends lie within 31 days, and the earlier end is taken (rule 18)",,
+1398,table cell,Table B.4,92,2,Within the rule 18 lines,,
+1399,table cell,Table B.4,93,0,The range top leaves out awards to placeholder suppliers (rule 18),,
+1400,table cell,Table B.4,94,0,"Single-supplier awards given no value as framework places are judged by two blind readers, and agreed own values are restored (rule 18)",,
+1401,table cell,Table B.4,94,2,"‘Single-supplier awards given no value as framework places, restored at the readers' agreed own value (rule 18)’",,
+1402,table cell,Table B.4,95,0,"Rule 18's £250m threshold applies to an award's records for one supplier together, once copies are merged",,
+1403,table cell,Table B.4,95,2,‘Awards of £250m or more once copies are merged: two blind readers (rule 18)’,,
+1404,table cell,Table B.4,96,0,"A contract judged by two blind readers is given their verdict as rule 18 sets out, and the range top carries contracts that a judgment gives no value at their value under rule 4 (rule 18)",,
+1405,table cell,Table B.4,97,0,Awards above £1bn that one reader had judged are judged by two blind readers (rule 18),,
+1406,table cell,Table B.4,97,1,Rule 18 requires two readers at that size,,
+1407,table cell,Table B.4,97,2,‘A second judgment of the largest one-reader awards: a copy removed (rule 18)’,,
+1408,table cell,Table B.4,98,0,Awards that reach £250m once the copy ends apply are judged by two blind readers (rule 18),,
+1409,table cell,Table B.4,98,1,Rule 18 requires a verdict at that size,,
+1410,table cell,Table B.4,98,2,‘Awards reaching £250m once the copy ends apply: two blind readers (rule 18)’,,
+1411,table cell,Table B.4,99,0,"Where both readers state dates, their ends lie within 31 days of each other, and the earlier start and the earlier end are used. Where both give the start and neither gives an end, the end the stock holds is kept (rule 18)",,
+1412,table cell,Table B.4,100,0,"Two blind readers judge a published value above £1bn, where the rule had said £1bn or more (rule 18)",,
+1413,table cell,Table B.4,100,1,The list the two readers judged was made with values above £1bn,,
+1414,table cell,Table B.4,101,0,The awards above £1bn that still had one reader's verdict are judged by two blind readers (rule 18),,
+1415,table cell,Table B.4,101,2,"‘Awards above £1bn left with one reader's verdict, judged by two blind readers: own values (rule 18)’; ‘Records of one contract judged by two blind readers: kept record, halves and copies (rules 18, 5 and 12)’; ‘Copies and identical records tested again after the later two-reader verdicts (rules 7 and 12)’",,
+1416,table cell,Table B.4,102,0,A total whose suppliers all belong to one supplier group is that group's own value (rule 18),,
+1417,table cell,Table B.4,103,0,Awards published at exactly £1bn need no two readers and hold no value (rule 18),,
+1418,table cell,Table B.4,103,1,The code's test is a value above £1bn,,
+1419,table cell,Table B.4,103,2,No value changes; rule 18 gives their count,,
+1420,table cell,Table B.4,104,0,"A single reader's verdict of unclear goes to two readers, and two unclear verdicts give no value (rule 18)",,
+1421,table cell,Table B.4,104,1,Rule 18 gave no outcome for an unclear verdict,,
+1422,table cell,Table B.4,104,2,Within the rule 18 lines,,
+1423,table cell,Table B.4,105,0,"List status is judged by two other language-model readers on Companies House ownership chains, and in the final rules by two blind readers for 71 of 92 groups (rule 19)",,
+1424,table cell,Table B.4,106,0,"Each list is used in its version in force on 31 July 2025, and a merged group takes the status of its parent (rule 19)",,
+1425,table cell,Table B.4,107,0,A company number recorded against a list name is dropped where its ownership record ends before 31 July 2025 (rule 19),,
+1426,table cell,Table B.4,108,0,"The texts of rules 2, 3, 4, 6, 9, 10, 12, 13, 14, 15, 17, 18 and 19 were compared sentence by sentence with the code and the stock, and changed where they differed from the stock (Appendix B.1)",,
+1427,table cell,Table B.5,1,0,Records of one notice that rule 7 keeps apart because lot ids or titles differ,,
+1428,table cell,Table B.5,1,1,"1,140",,
+1429,table cell,Table B.5,1,2,£568.1m,,
+1430,table cell,Table B.5,1,3,0 of 725,,
+1431,table cell,Table B.5,1,4,0 / 15 / 5,,
+1432,table cell,Table B.5,2,1,"3,395",,
+1433,table cell,Table B.5,2,2,£800.5m,,
+1434,table cell,Table B.5,2,3,"14 of 1,896",,
+1435,table cell,Table B.5,2,4,2 / 7 / 11,,
+1436,table cell,Table B.5,3,0,Pairs with nearest dates 32 to 120 days apart (rule 12; Table B.3),,
+1437,table cell,Table B.5,3,1,839,,
+1438,table cell,Table B.5,3,2,£1.03bn,,
+1439,table cell,Table B.5,3,3,0 of 546,,
+1440,table cell,Table B.5,3,4,11 / 3 / 6,,
+1441,table cell,Table B.5,4,0,Scottish and Welsh records that meet rule 12's test without a shared reference,,
+1442,table cell,Table B.5,4,1,35,,
+1443,table cell,Table B.5,4,2,£18.8m,,
+1444,table cell,Table B.5,4,3,0 of 35,,
+1445,table cell,Table B.5,4,4,11 / 4 / 3,,
+1446,table cell,Table B.5,5,0,Scottish and Welsh title matches (rule 12; Table B.3),,
+1447,table cell,Table B.5,5,1,"1,573",,
+1448,table cell,Table B.5,5,2,£693.1m,,
+1449,table cell,Table B.5,5,3,551 of 744,,
+1450,table cell,Table B.5,5,4,0 / 20 / 0,,
+1451,table cell,Table B.5,6,1,8,,
+1452,table cell,Table B.5,6,2,£334.8m,,
+1453,table cell,Table B.5,6,3,1 of 4,,
+1454,table cell,Table B.5,6,4,3 / 0 / 1,,
+1455,table cell,Table B.5,7,0,"Contracts Finder records with identical buyer, supplier, value and dates (rule 12)",,
+1456,table cell,Table B.5,7,1,"1,044",,
+1457,table cell,Table B.5,7,2,£425.6m,,
+1458,table cell,Table B.5,7,3,2 of 580,,
+1459,table cell,Table B.5,7,4,7 / 13 / 0,,
+1460,table cell,Table B.5,8,0,Earlier notices that may repeat an award (rule 12),,
+1461,table cell,Table B.5,8,1,42,,
+1462,table cell,Table B.5,8,2,£25.8m,,
+1463,table cell,Table B.5,8,3,0 of 21,,
+1464,table cell,Table B.5,8,4,19 / 0 / 0,,
+1465,table cell,Table B.5,9,0,"Copies under another buyer name or title, kept because their blind check fell below the pass mark (rule 12; Table B.2)",,
+1466,table cell,Table B.5,9,1,738,,
+1467,table cell,Table B.5,9,2,£178.5m,,
+1468,table cell,Table B.5,9,3,15 of 391,,
+1469,table cell,Table B.5,9,4,Not drawn; blind check in Table B.2,,
+1470,table cell,Table C.1,0,1,"κ(1,30), mean of 8 runs",,
+1471,table cell,Table C.1,1,0,"Pareto, tail exponent 2",,
+1472,table cell,Table C.1,1,1,0.49,consistency_checks.reference_distributions.pareto_2.own_kappa_mean_8,
+1473,table cell,Table C.1,2,0,"Pareto, tail exponent 3",,
+1474,table cell,Table C.1,2,1,0.32,consistency_checks.reference_distributions.pareto_3.own_kappa_mean_8,
+1475,table cell,Table C.1,3,0,"Pareto, tail exponent 3.5",,
+1476,table cell,Table C.1,3,1,0.28,consistency_checks.reference_distributions.pareto_3.5.own_kappa_mean_8,
+1477,table cell,Table C.1,4,0,"Pareto, tail exponent 4",,
+1478,table cell,Table C.1,4,1,0.25,consistency_checks.reference_distributions.pareto_4.own_kappa_mean_8,
+1479,table cell,Table C.1,5,0,"Pareto, tail exponent 5",,
+1480,table cell,Table C.1,5,1,0.21,consistency_checks.reference_distributions.pareto_5.own_kappa_mean_8,
+1481,table cell,Table C.1,6,0,"Pareto, tail exponent 1.5, truncated at 10⁴",,
+1482,table cell,Table C.1,6,1,0.65,consistency_checks.reference_distributions.tpareto_1.5_1e4.own_kappa_mean_8,
+1483,table cell,Table C.1,7,0,"Lognormal, log standard deviation 1.5",,
+1484,table cell,Table C.1,7,1,0.49,consistency_checks.reference_distributions.lognormal_1.5.own_kappa_mean_8,
+1485,table cell,Table C.1,8,0,"Lognormal, log standard deviation 2.0",,
+1486,table cell,Table C.1,8,1,0.66,consistency_checks.reference_distributions.lognormal_2.0.own_kappa_mean_8,
+1487,table cell,Table C.1,9,0,"Lognormal, log standard deviation 2.5",,
+1488,table cell,Table C.1,9,1,0.78,consistency_checks.reference_distributions.lognormal_2.5.own_kappa_mean_8,
+1489,table cell,Table C.1,10,0,"Lognormal, log standard deviation 3.0",,
+1490,table cell,Table C.1,10,1,0.86,consistency_checks.reference_distributions.lognormal_3.0.own_kappa_mean_8,
+1491,table cell,Table C.1,11,0,"Stock on 31 July 2025: remaining value of 39,769 supplier groups, mean of 100 resampling runs",,
+1492,table cell,Table C.1,11,1,0.82,,
+1493,table cell,Table D.1,1,1,05174799,,
+1494,table cell,Table D.1,1,3,Mar 2017,,
+1495,table cell,Table D.1,1,4,0,,
+1496,table cell,Table D.1,2,0,4Children,,
+1497,table cell,Table D.1,2,1,01789253,,
+1498,table cell,Table D.1,2,3,Aug 2016,,
+1499,table cell,Table D.1,2,4,0,,
+1500,table cell,Table D.1,3,0,4Children (Direct),,
+1501,table cell,Table D.1,3,1,05133622,,
+1502,table cell,Table D.1,3,3,Aug 2016,,
+1503,table cell,Table D.1,3,4,0,,
+1504,table cell,Table D.1,4,0,4Children (Gloucestershire),,
+1505,table cell,Table D.1,4,1,08443101,,
+1506,table cell,Table D.1,4,3,Aug 2016,,
+1507,table cell,Table D.1,4,4,0,,
+1508,table cell,Table D.1,5,1,04214061,,
+1509,table cell,Table D.1,5,3,Jul 2016,,
+1510,table cell,Table D.1,5,4,0,,
+1511,table cell,Table D.1,6,1,04230579,,
+1512,table cell,Table D.1,6,3,Mar 2019,,
+1513,table cell,Table D.1,6,4,0,,
+1514,table cell,Table D.1,7,1,01240442,,
+1515,table cell,Table D.1,7,3,Feb 2022,,
+1516,table cell,Table D.1,7,4,0,,
+1517,table cell,Table D.1,8,1,02181671,,
+1518,table cell,Table D.1,8,3,Sep 2023,,
+1519,table cell,Table D.1,8,4,0,,
+1520,table cell,Table D.1,9,1,00450103,,
+1521,table cell,Table D.1,9,3,Sep 2024,,
+1522,table cell,Table D.1,9,4,19,,
+1523,table cell,Table D.1,10,1,01948041,,
+1524,table cell,Table D.1,10,3,Aug 2025,,
+1525,table cell,Table D.1,10,4,7,,
+1526,table cell,Table D.1,11,1,11480843,,
+1527,table cell,Table D.1,11,3,Aug 2025,,
+1528,table cell,Table D.1,11,4,1,,
+1529,table cell,Table D.1,12,1,03782379,,
+1530,table cell,Table D.1,12,3,Jan 2018,,
+1531,table cell,Table D.1,12,4,0,,
+1532,table cell,Table D.1,13,1,00594581,,
+1533,table cell,Table D.1,13,3,Jan 2018,,
+1534,table cell,Table D.1,13,4,3,,
+1535,table cell,Table D.1,14,1,03858865,,
+1536,table cell,Table D.1,14,3,Jan 2018,,
+1537,table cell,Table D.1,14,4,0,,
+1538,table cell,Table D.1,15,1,03011791,,
+1539,table cell,Table D.1,15,3,Jan 2018,,
+1540,table cell,Table D.1,15,4,0,,
+1541,table cell,Table D.1,16,1,01963820,,
+1542,table cell,Table D.1,16,3,Nov 2018,,
+1543,table cell,Table D.1,16,4,0,,
+1544,table cell,Table D.1,17,1,00088456,,
+1545,table cell,Table D.1,17,3,Mar 2019,,
+1546,table cell,Table D.1,17,4,0,,
+1547,table cell,Table D.1,18,1,01994122,,
+1548,table cell,Table D.1,18,3,Feb 2020,,
+1549,table cell,Table D.1,18,4,0,,
+1550,table cell,Table D.1,19,1,07619797,,
+1551,table cell,Table D.1,19,3,Oct 2022,,
+1552,table cell,Table D.1,19,4,0,,
+1553,table cell,Table D.1,20,1,SC173861,,
+1554,table cell,Table D.1,20,3,Apr 2019,,
+1555,table cell,Table D.1,20,4,0,,
+1556,table cell,Table D.1,21,1,08493276,,
+1557,table cell,Table D.1,21,3,Aug 2023,,
+1558,table cell,Table D.1,21,4,0,,
+1559,table cell,Table D.2,1,1,31 July 2025,,
+1560,table cell,Table D.2,1,2,£443.4m,,
+1561,table cell,Table D.2,1,3,31,,
+1562,table cell,Table D.2,1,4,0,,
+1563,table cell,Table D.2,1,5,0.01% / 0,,
+1564,table cell,Table D.2,1,6,44 local authorities,,
+1565,table cell,Table D.2,2,1,19 September 2024,,
+1566,table cell,Table D.2,2,2,£194.6m,,
+1567,table cell,Table D.2,2,3,13,,
+1568,table cell,Table D.2,2,4,0,,
+1569,table cell,Table D.2,2,5,0,,
+1570,table cell,Table D.2,3,1,14 January 2018,,
+1571,table cell,Table D.2,3,2,£422.5m,independent.claim6.carillion.ours_T,
+1572,table cell,Table D.2,3,3,11,table_d2.carillion.rows_with_value,
+1573,table cell,Table D.2,3,4,0,,
+1574,table cell,Table D.2,3,5,0,,
+1575,table cell,Table D.2,3,6,around 420 contracts,,
+1576,table cell,Table D.4,0,4,"Remaining on 14 Jan 2018, £m",,
+1577,table cell,Table D.4,1,2,Apr 2017 to Jun 2019,,
+1578,table cell,Table D.4,1,3,69.2,,
+1579,table cell,Table D.4,1,4,45.1,,
+1580,table cell,Table D.4,1,5,29 Apr 2017,,
+1581,table cell,Table D.4,2,2,Jul 2016 to Jun 2021,,
+1582,table cell,Table D.4,2,3,42.3,,
+1583,table cell,Table D.4,2,4,29.3,,
+1584,table cell,Table D.4,2,5,9 Sep 2016,,
+1585,table cell,Table D.4,3,2,Oct 2017 to Oct 2018,,
+1586,table cell,Table D.4,3,3,4.1,,
+1587,table cell,Table D.4,3,4,3.2,,
+1588,table cell,Table D.4,3,5,3 Oct 2017,,
+1589,table cell,Table D.4,4,2,Nov 2017 to Oct 2021,,
+1590,table cell,Table D.4,4,3,84.0,,
+1591,table cell,Table D.4,4,4,79.7,,
+1592,table cell,Table D.4,4,5,4 Nov 2017,,
+1593,table cell,Table D.4,5,2,Jan 2016 to Jan 2020,,
+1594,table cell,Table D.4,5,3,1.0,,
+1595,table cell,Table D.4,5,4,0.5,,
+1596,table cell,Table D.4,5,5,7 Apr 2016,,
+1597,table cell,Table D.4,6,2,Nov 2017 to Oct 2021,,
+1598,table cell,Table D.4,6,3,49.0,,
+1599,table cell,Table D.4,6,4,46.5,,
+1600,table cell,Table D.4,6,5,4 Nov 2017,,
+1601,table cell,Table D.4,7,2,Jun 2016 to May 2020,,
+1602,table cell,Table D.4,7,3,164.5,,
+1603,table cell,Table D.4,7,4,97.0,,
+1604,table cell,Table D.4,7,5,3 Sep 2016,,
+1605,table cell,Table D.4,8,2,Jan 2016 to Dec 2019,,
+1606,table cell,Table D.4,8,3,0.5,,
+1607,table cell,Table D.4,8,4,0.2,,
+1608,table cell,Table D.4,8,5,20 Jan 2016,,
+1609,table cell,Table D.4,9,2,Dec 2015 to Dec 2019,,
+1610,table cell,Table D.4,9,3,0.7,,
+1611,table cell,Table D.4,9,4,0.3,,
+1612,table cell,Table D.4,9,5,26 Aug 2016,,
+1613,table cell,Table D.4,10,2,Jan 2016 to Jan 2020,,
+1614,table cell,Table D.4,10,3,3.3,,
+1615,table cell,Table D.4,10,4,1.7,,
+1616,table cell,Table D.4,10,5,19 Aug 2016,,
+1617,table cell,Table D.4,11,2,Jun 2016 to May 2020,,
+1618,table cell,Table D.4,11,3,201.7,,
+1619,table cell,Table D.4,11,4,118.9,,
+1620,table cell,Table D.4,11,5,3 Sep 2016,,
+1621,table cell,Table D.4,12,4,422.5,,
+1622,table cell,Table D.5,1,2,Aug 2017 to Jul 2023,,
+1623,table cell,Table D.5,1,3,9 Sep 2017,,
+1624,table cell,Table D.5,2,2,Feb 2016 to Jan 2020,,
+1625,table cell,Table D.5,2,3,25 Feb 2016,,
+1626,table cell,Table D.5,3,2,Jan 2016 to Jan 2020,,
+1627,table cell,Table D.5,3,3,18 Feb 2016,,
+1628,table cell,Table D.5,4,2,Feb 2014 to Feb 2022,,
+1629,table cell,Table D.5,4,3,6 Jun 2014,,
+1630,table cell,Table D.5,5,2,May 2016 to May 2020,,
+1631,table cell,Table D.5,5,3,27 Jun 2016,,
+1632,table cell,Table D.5,6,2,Aug 2017 to Jul 2023,,
+1633,table cell,Table D.5,6,3,12 Sep 2017,,
+1634,table cell,Table D.5,7,2,Jun 2014 to Mar 2019,,
+1635,table cell,Table D.5,7,3,28 Nov 2015,,
+1636,table cell,Table D.5,8,2,Apr 2010 to Apr 2018,,
+1637,table cell,Table D.5,8,3,28 Jun 2011,,
+1638,table cell,Table D.5,9,2,Aug 2014 to Mar 2019,,
+1639,table cell,Table D.5,9,3,16 Sep 2014,,
+1640,table cell,Table D.5,10,2,Nov 2014 to Nov 2018,,
+1641,table cell,Table D.5,10,3,27 Nov 2014,,
+1642,table cell,Table D.5,11,2,Sep 2014 to Mar 2019,,
+1643,table cell,Table D.5,11,3,11 Oct 2014,,
+1644,table cell,Table D.5,12,2,Apr 2010 to Apr 2018,,
+1645,table cell,Table D.5,12,3,18 Jun 2010,,
+1646,table cell,Table D.5,13,2,May 2011 to Mar 2019,,
+1647,table cell,Table D.5,13,3,21 Jun 2011,,
+1648,table cell,Table D.5,14,2,Nov 2010 to Nov 2018,,
+1649,table cell,Table D.5,14,3,23 Mar 2011,,
+1650,table cell,Table D.5,15,2,Apr 2012 to Oct 2046,,
+1651,table cell,Table D.5,15,3,28 Apr 2012,,
+1652,table cell,Table D.5,16,2,Jul 2011 to Jul 2019,,
+1653,table cell,Table D.5,16,3,8 Oct 2011,,
+1654,table cell,Table D.5,17,2,Nov 2011 to Nov 2019,,
+1655,table cell,Table D.5,17,3,21 Apr 2012,,
+1656,table cell,Table D.5,18,2,May 2011 to Mar 2019,,
+1657,table cell,Table D.5,18,3,18 Jun 2011,,
+1658,table cell,Table D.5,19,2,Jun 2014 to Mar 2019,,
+1659,table cell,Table D.5,19,3,2 Dec 2015,,
+1660,table cell,Table D.5,20,2,Aug 2014 to Mar 2019,,
+1661,table cell,Table D.5,20,3,16 Sep 2014,,
+1662,table cell,Table D.5,21,2,Feb 2014 to Feb 2022,,
+1663,table cell,Table D.5,21,3,6 Jun 2014,,
+1664,table cell,Table D.5,22,0,High Speed Two (HS2) Ltd,,
+1665,table cell,Table D.5,22,2,Jul 2017 to Jun 2025,,
+1666,table cell,Table D.5,22,3,1 Sep 2017,,
+1667,table cell,Table D.5,23,0,High Speed Two (HS2) Ltd,,
+1668,table cell,Table D.5,23,2,Jul 2017 to Jun 2025,,
+1669,table cell,Table D.5,23,3,1 Sep 2017,,
+1670,table cell,Table E.1,1,2,30 (26–31),,Table E.1
+1671,table cell,Table E.1,1,3,4,,Table E.1
+1672,table cell,Table E.1,1,4,421.0 (419.5–421.0),,Table E.1
+1673,table cell,Table E.1,2,2,13 (11–13),,Table E.1
+1674,table cell,Table E.1,2,3,4,,Table E.1
+1675,table cell,Table E.1,2,4,179.6 (179.2–179.6),,Table E.1
+1676,table cell,Table E.1,3,2,16 (10–23),,Table E.1
+1677,table cell,Table E.1,3,3,3,,Table E.1
+1678,table cell,Table E.1,3,4,391.4 (391.4–561.4),,Table E.1
+1679,table cell,Table E.1,4,2,22 (19–23),,Table E.1
+1680,table cell,Table E.1,4,3,5,,Table E.1
+1681,table cell,Table E.1,4,4,259.7 (258.0–259.7),,Table E.1
+1682,table cell,Table E.1,5,2,28 (23–30),,Table E.1
+1683,table cell,Table E.1,5,3,4,,Table E.1
+1684,table cell,Table E.1,5,4,679.5 (558.0–735.1),,Table E.1
+1685,table cell,Table E.1,6,2,182 (168–193),,Table E.1
+1686,table cell,Table E.1,6,3,5,,Table E.1
+1687,table cell,Table E.1,6,4,617.9 (553.0–618.4),,Table E.1
+1688,table cell,Table E.1,7,2,39 (32–40),,Table E.1
+1689,table cell,Table E.1,7,3,5,,Table E.1
+1690,table cell,Table E.1,7,4,603.4 (574.8–603.4),,Table E.1
+1691,table cell,Table E.1,8,2,134 (124–158),,Table E.1
+1692,table cell,Table E.1,8,3,5,,Table E.1
+1693,table cell,Table E.1,8,4,554.0 (545.9–569.6),,Table E.1
+1694,table cell,Table E.1,9,2,50 (41–54),,Table E.1
+1695,table cell,Table E.1,9,3,5,,Table E.1
+1696,table cell,Table E.1,9,4,629.0 (555.5–629.0),,Table E.1
+1697,table cell,Table E.1,10,2,109 (98–115),,Table E.1
+1698,table cell,Table E.1,10,3,5,,Table E.1
+1699,table cell,Table E.1,10,4,444.6 (366.2–573.0),,Table E.1
+1700,table cell,Table E.1,11,2,67 (61–75),,Table E.1
+1701,table cell,Table E.1,11,3,5,,Table E.1
+1702,table cell,Table E.1,11,4,288.2 (270.8–295.6),,Table E.1
+1703,table cell,Table E.1,12,2,11 (11–11),,Table E.1
+1704,table cell,Table E.1,12,3,2,,Table E.1
+1705,table cell,Table E.1,12,4,369.8 (369.2–471.4),,Table E.1
+1706,table cell,Table E.1,13,2,40 (36–42),,Table E.1
+1707,table cell,Table E.1,13,3,4,,Table E.1
+1708,table cell,Table E.1,13,4,96.5 (92.2–97.1),,Table E.1
+1709,table cell,Table E.1,14,2,24 (22–26),,Table E.1
+1710,table cell,Table E.1,14,3,5,,Table E.1
+1711,table cell,Table E.1,14,4,530.5 (397.3–530.5),,Table E.1
+1712,table cell,Table E.1,15,0,G4S,,
+1713,table cell,Table E.1,15,2,33 (28–41),,Table E.1
+1714,table cell,Table E.1,15,3,5,,Table E.1
+1715,table cell,Table E.1,15,4,"1,048.9 (1,048.8–1,162.9)",,Table E.1
+1716,table cell,Table E.1,16,2,29 (26–30),,Table E.1
+1717,table cell,Table E.1,16,3,5,,Table E.1
+1718,table cell,Table E.1,16,4,507.2 (476.7–519.2),,Table E.1
+1719,table cell,Table E.1,17,2,87 (81–96),,Table E.1
+1720,table cell,Table E.1,17,3,5,,Table E.1
+1721,table cell,Table E.1,17,4,427.6 (422.3–440.5),,Table E.1
+1722,table cell,Table E.1,18,2,36 (33–41),,Table E.1
+1723,table cell,Table E.1,18,3,5,,Table E.1
+1724,table cell,Table E.1,18,4,942.9 (582.5–970.5),,Table E.1
+1725,table cell,Table E.1,19,2,93 (86–100),,Table E.1
+1726,table cell,Table E.1,19,3,5,,Table E.1
+1727,table cell,Table E.1,19,4,221.7 (206.1–228.3),,Table E.1
+1728,table cell,Table E.1,20,2,89 (83–110),,Table E.1
+1729,table cell,Table E.1,20,3,5,,Table E.1
+1730,table cell,Table E.1,20,4,"1,398.2 (1,149.4–1,460.5)",,Table E.1
+1731,table cell,Table E.1,21,2,58 (49–66),,Table E.1
+1732,table cell,Table E.1,21,3,5,,Table E.1
+1733,table cell,Table E.1,21,4,60.3 (60.3–64.1),,Table E.1
+1734,table cell,Table E.1,22,2,93 (80–97),,Table E.1
+1735,table cell,Table E.1,22,3,5,,Table E.1
+1736,table cell,Table E.1,22,4,212.1 (186.0–250.8),,Table E.1
+1737,table cell,Table E.1,23,2,58 (54–63),,Table E.1
+1738,table cell,Table E.1,23,3,5,,Table E.1
+1739,table cell,Table E.1,23,4,86.0 (78.1–86.0),,Table E.1
+1740,table cell,Table E.1,24,2,28 (26–35),,Table E.1
+1741,table cell,Table E.1,24,3,5,,Table E.1
+1742,table cell,Table E.1,24,4,717.1 (699.7–736.6),,Table E.1
+1743,table cell,Table E.1,25,2,20 (18–21),,Table E.1
+1744,table cell,Table E.1,25,3,4,,Table E.1
+1745,table cell,Table E.1,25,4,182.4 (165.4–182.4),,Table E.1
+1746,table cell,Table E.1,26,2,103 (92–105),,Table E.1
+1747,table cell,Table E.1,26,3,5,,Table E.1
+1748,table cell,Table E.1,26,4,103.6 (95.2–103.6),,Table E.1
+1749,table cell,Table E.1,27,2,14 (14–17),,Table E.1
+1750,table cell,Table E.1,27,3,2,,Table E.1
+1751,table cell,Table E.1,27,4,52.3 (51.7–64.1),,Table E.1
+1752,table cell,Table E.1,28,2,101 (83–107),,Table E.1
+1753,table cell,Table E.1,28,3,5,,Table E.1
+1754,table cell,Table E.1,28,4,60.8 (58.5–60.8),,Table E.1
+1755,table cell,Table E.1,29,2,80 (73–80),,Table E.1
+1756,table cell,Table E.1,29,3,5,,Table E.1
+1757,table cell,Table E.1,29,4,372.0 (368.6–384.3),,Table E.1
+1758,table cell,Table E.1,30,2,26 (26–27),,Table E.1
+1759,table cell,Table E.1,30,3,3,,Table E.1
+1760,table cell,Table E.1,30,4,51.6 (51.2–52.6),,Table E.1
+1761,table cell,Table E.1,31,2,81 (81–81),,Table E.1
+1762,table cell,Table E.1,31,3,3,,Table E.1
+1763,table cell,Table E.1,31,4,68.2 (63.5–70.4),,Table E.1
+1764,table cell,Table E.1,32,2,17 (17–17),,Table E.1
+1765,table cell,Table E.1,32,3,2,,Table E.1
+1766,table cell,Table E.1,32,4,242.0 (195.4–315.5),,Table E.1
+1767,table cell,Table E.1,33,2,12 (12–15),,Table E.1
+1768,table cell,Table E.1,33,3,3,,Table E.1
+1769,table cell,Table E.1,33,4,59.8 (59.8–60.5),,Table E.1
+1770,table cell,Table E.1,34,2,62 (57–66),,Table E.1
+1771,table cell,Table E.1,34,3,5,,Table E.1
+1772,table cell,Table E.1,34,4,191.4 (190.1–193.6),,Table E.1
+1773,table cell,Table E.1,35,2,101 (93–102),,Table E.1
+1774,table cell,Table E.1,35,3,5,,Table E.1
+1775,table cell,Table E.1,35,4,83.6 (60.2–83.6),,Table E.1
+1776,table cell,Table E.1,36,2,334 (318–338),,Table E.1
+1777,table cell,Table E.1,36,3,5,,Table E.1
+1778,table cell,Table E.1,36,4,795.7 (754.4–795.7),,Table E.1
+1779,table cell,Table E.1,37,2,28 (27–29),,Table E.1
+1780,table cell,Table E.1,37,3,5,,Table E.1
+1781,table cell,Table E.1,37,4,91.7 (88.2–97.4),,Table E.1
+1782,table cell,Table E.1,38,2,20 (15–25),,Table E.1
+1783,table cell,Table E.1,38,3,3,,Table E.1
+1784,table cell,Table E.1,38,4,120.3 (66.4–120.3),,Table E.1
+1785,table cell,Table E.1,39,2,114 (107–116),,Table E.1
+1786,table cell,Table E.1,39,3,5,,Table E.1
+1787,table cell,Table E.1,39,4,197.7 (193.4–197.7),,Table E.1
+1788,table cell,Table E.1,40,2,27 (27–28),,Table E.1
+1789,table cell,Table E.1,40,3,3,,Table E.1
+1790,table cell,Table E.1,40,4,144.9 (124.6–204.8),,Table E.1
+1791,table cell,Table E.1,41,2,21 (18–21),,Table E.1
+1792,table cell,Table E.1,41,3,5,,Table E.1
+1793,table cell,Table E.1,41,4,163.3 (144.8–163.3),,Table E.1
+1794,table cell,Table E.1,42,2,12 (12–12),,Table E.1
+1795,table cell,Table E.1,42,3,3,,Table E.1
+1796,table cell,Table E.1,42,4,56.7 (56.7–56.7),,Table E.1
+1797,table cell,Table E.1,43,2,13 (13–14),,Table E.1
+1798,table cell,Table E.1,43,3,2,,Table E.1
+1799,table cell,Table E.1,43,4,96.7 (96.7–104.7),,Table E.1
+1800,table cell,Table E.1,44,2,25 (25–26),,Table E.1
+1801,table cell,Table E.1,44,3,4,,Table E.1
+1802,table cell,Table E.1,44,4,51.6 (51.6–51.7),,Table E.1
+1803,table cell,Table E.1,45,2,18 (16–18),,Table E.1
+1804,table cell,Table E.1,45,3,5,,Table E.1
+1805,table cell,Table E.1,45,4,165.5 (123.5–165.5),,Table E.1
+1806,table cell,Table E.1,46,2,26 (24–27),,Table E.1
+1807,table cell,Table E.1,46,3,3,,Table E.1
+1808,table cell,Table E.1,46,4,58.7 (55.4–68.2),,Table E.1
+1809,table cell,Table E.1,47,2,16 (16–16),,Table E.1
+1810,table cell,Table E.1,47,3,4,,Table E.1
+1811,table cell,Table E.1,47,4,53.1 (52.6–53.2),,Table E.1
+1812,table cell,Table E.1,48,2,13 (13–13),,Table E.1
+1813,table cell,Table E.1,48,3,4,,Table E.1
+1814,table cell,Table E.1,48,4,172.4 (116.1–175.2),,Table E.1
+1815,table cell,Table E.1,49,2,68 (51–70),,Table E.1
+1816,table cell,Table E.1,49,3,5,,Table E.1
+1817,table cell,Table E.1,49,4,426.2 (343.0–426.2),,Table E.1
+1818,table cell,Table E.1,50,2,10 (10–11),,Table E.1
+1819,table cell,Table E.1,50,3,2,,Table E.1
+1820,table cell,Table E.1,50,4,58.9 (54.2–63.1),,Table E.1
+1821,table cell,Table E.1,51,2,25 (23–32),,Table E.1
+1822,table cell,Table E.1,51,3,5,,Table E.1
+1823,table cell,Table E.1,51,4,314.3 (314.3–348.2),,Table E.1
+1824,table cell,Table E.1,52,2,26 (24–29),,Table E.1
+1825,table cell,Table E.1,52,3,4,,Table E.1
+1826,table cell,Table E.1,52,4,355.6 (349.7–395.0),,Table E.1
+1827,table cell,Table E.1,53,2,33 (30–37),,Table E.1
+1828,table cell,Table E.1,53,3,3,,Table E.1
+1829,table cell,Table E.1,53,4,248.1 (165.2–248.1),,Table E.1
+1830,table cell,Table E.1,54,2,11 (11–11),,Table E.1
+1831,table cell,Table E.1,54,3,3,,Table E.1
+1832,table cell,Table E.1,54,4,201.1 (147.2–311.7),,Table E.1
+1833,table cell,Table E.1,55,2,13 (13–15),,Table E.1
+1834,table cell,Table E.1,55,3,2,,Table E.1
+1835,table cell,Table E.1,55,4,115.9 (115.9–133.7),,Table E.1
+1836,table cell,Table E.1,56,2,17 (17–17),,Table E.1
+1837,table cell,Table E.1,56,3,2,,Table E.1
+1838,table cell,Table E.1,56,4,101.8 (101.5–162.0),,Table E.1
+1839,table cell,Table E.1,57,2,185 (171–198),,Table E.1
+1840,table cell,Table E.1,57,3,5,,Table E.1
+1841,table cell,Table E.1,57,4,235.7 (217.8–239.9),,Table E.1
+1842,table cell,Table E.1,58,2,28 (25–29),,Table E.1
+1843,table cell,Table E.1,58,3,4,,Table E.1
+1844,table cell,Table E.1,58,4,374.5 (281.2–374.5),,Table E.1
+1845,table cell,Table E.1,59,2,30 (27–32),,Table E.1
+1846,table cell,Table E.1,59,3,4,,Table E.1
+1847,table cell,Table E.1,59,4,59.2 (59.2–59.4),,Table E.1
+1848,table cell,Table E.1,60,2,27 (23–29),,Table E.1
+1849,table cell,Table E.1,60,3,5,,Table E.1
+1850,table cell,Table E.1,60,4,218.6 (211.8–235.7),,Table E.1
+1851,table cell,Table E.1,61,2,15 (14–20),,Table E.1
+1852,table cell,Table E.1,61,3,2,,Table E.1
+1853,table cell,Table E.1,61,4,96.9 (95.7–96.9),,Table E.1
+1854,table cell,Table E.1,62,2,26 (25–27),,Table E.1
+1855,table cell,Table E.1,62,3,5,,Table E.1
+1856,table cell,Table E.1,62,4,351.5 (350.6–363.7),,Table E.1
+1857,table cell,Table E.1,63,2,11 (10–14),,Table E.1
+1858,table cell,Table E.1,63,3,3,,Table E.1
+1859,table cell,Table E.1,63,4,111.4 (111.2–149.7),,Table E.1
+1860,table cell,Table E.1,64,2,44 (41–46),,Table E.1
+1861,table cell,Table E.1,64,3,3,,Table E.1
+1862,table cell,Table E.1,64,4,152.7 (152.6–165.7),,Table E.1
+1863,table cell,Table E.1,65,2,11 (11–11),,Table E.1
+1864,table cell,Table E.1,65,3,4,,Table E.1
+1865,table cell,Table E.1,65,4,53.7 (50.6–53.7),,Table E.1
+1866,table cell,Table E.1,66,2,12 (12–13),,Table E.1
+1867,table cell,Table E.1,66,3,2,,Table E.1
+1868,table cell,Table E.1,66,4,96.6 (96.6–98.1),,Table E.1
+1869,table cell,Table E.1,67,2,21 (20–22),,Table E.1
+1870,table cell,Table E.1,67,3,4,,Table E.1
+1871,table cell,Table E.1,67,4,602.2 (577.5–626.4),,Table E.1
+1872,table cell,Table E.1,68,2,21 (21–21),,Table E.1
+1873,table cell,Table E.1,68,3,3,,Table E.1
+1874,table cell,Table E.1,68,4,181.3 (156.2–231.2),,Table E.1
+1875,table cell,Table E.1,69,2,30 (25–32),,Table E.1
+1876,table cell,Table E.1,69,3,4,,Table E.1
+1877,table cell,Table E.1,69,4,274.7 (271.2–307.1),,Table E.1
+1878,table cell,Table E.1,70,2,35 (34–35),,Table E.1
+1879,table cell,Table E.1,70,3,4,,Table E.1
+1880,table cell,Table E.1,70,4,449.2 (430.3–449.2),,Table E.1
+1881,table cell,Table E.1,71,2,16 (11–16),,Table E.1
+1882,table cell,Table E.1,71,3,3,,Table E.1
+1883,table cell,Table E.1,71,4,152.5 (107.8–276.6),,Table E.1
+1884,table cell,Table E.1,72,2,15 (15–16),,Table E.1
+1885,table cell,Table E.1,72,3,2,,Table E.1
+1886,table cell,Table E.1,72,4,84.2 (83.4–95.6),,Table E.1
+1887,table cell,Table E.1,73,2,37 (36–37),,Table E.1
+1888,table cell,Table E.1,73,3,4,,Table E.1
+1889,table cell,Table E.1,73,4,181.3 (169.3–209.5),,Table E.1
+1890,table cell,Table E.1,74,2,64 (54–68),,Table E.1
+1891,table cell,Table E.1,74,3,3,,Table E.1
+1892,table cell,Table E.1,74,4,55.0 (54.5–56.2),,Table E.1
+1893,table cell,Table E.1,75,2,49 (42–51),,Table E.1
+1894,table cell,Table E.1,75,3,5,,Table E.1
+1895,table cell,Table E.1,75,4,74.1 (71.7–74.1),,Table E.1
+1896,table cell,Table E.1,76,2,14 (13–14),,Table E.1
+1897,table cell,Table E.1,76,3,4,,Table E.1
+1898,table cell,Table E.1,76,4,263.4 (146.7–270.4),,Table E.1
+1899,table cell,Table E.1,77,2,14 (12–16),,Table E.1
+1900,table cell,Table E.1,77,3,2,,Table E.1
+1901,table cell,Table E.1,77,4,335.2 (334.6–335.3),,Table E.1
+1902,table cell,Table E.1,78,2,349 (326–362),,Table E.1
+1903,table cell,Table E.1,78,3,5,,Table E.1
+1904,table cell,Table E.1,78,4,784.5 (719.6–784.5),,Table E.1
+1905,table cell,Table E.1,79,2,103 (100–105),,Table E.1
+1906,table cell,Table E.1,79,3,5,,Table E.1
+1907,table cell,Table E.1,79,4,141.4 (139.2–141.4),,Table E.1
+1908,table cell,Table E.1,80,2,20 (20–20),,Table E.1
+1909,table cell,Table E.1,80,3,3,,Table E.1
+1910,table cell,Table E.1,80,4,168.2 (132.9–170.0),,Table E.1
+1911,table cell,Table E.1,81,2,31 (27–31),,Table E.1
+1912,table cell,Table E.1,81,3,3,,Table E.1
+1913,table cell,Table E.1,81,4,143.8 (137.8–143.8),,Table E.1
+1914,table cell,Table E.1,82,2,11 (11–13),,Table E.1
+1915,table cell,Table E.1,82,3,2,,Table E.1
+1916,table cell,Table E.1,82,4,134.8 (132.5–135.5),,Table E.1
+1917,table cell,Table E.1,83,2,19 (18–19),,Table E.1
+1918,table cell,Table E.1,83,3,4,,Table E.1
+1919,table cell,Table E.1,83,4,713.6 (298.5–751.0),,Table E.1
+1920,table cell,Table E.1,84,2,27 (24–28),,Table E.1
+1921,table cell,Table E.1,84,3,4,,Table E.1
+1922,table cell,Table E.1,84,4,186.8 (182.4–186.8),,Table E.1
+1923,table cell,Table E.1,85,2,17 (16–18),,Table E.1
+1924,table cell,Table E.1,85,3,2,,Table E.1
+1925,table cell,Table E.1,85,4,97.9 (78.9–128.4),,Table E.1
+1926,table cell,Table E.1,86,2,12 (12–12),,Table E.1
+1927,table cell,Table E.1,86,3,4,,Table E.1
+1928,table cell,Table E.1,86,4,165.2 (165.1–165.2),,Table E.1
+1929,table cell,Table E.1,87,2,60 (58–61),,Table E.1
+1930,table cell,Table E.1,87,3,5,,Table E.1
+1931,table cell,Table E.1,87,4,266.5 (265.2–268.2),,Table E.1
+1932,table cell,Table E.1,88,0,Version 1 Solutions,,
+1933,table cell,Table E.1,88,2,27 (25–28),,Table E.1
+1934,table cell,Table E.1,88,3,5,,Table E.1
+1935,table cell,Table E.1,88,4,110.9 (99.0–110.9),,Table E.1
+1936,table cell,Table E.1,89,2,10 (10–10),,Table E.1
+1937,table cell,Table E.1,89,3,4,,Table E.1
+1938,table cell,Table E.1,89,4,160.1 (152.7–160.3),,Table E.1
+1939,table cell,Table E.1,90,2,34 (31–36),,Table E.1
+1940,table cell,Table E.1,90,3,3,,Table E.1
+1941,table cell,Table E.1,90,4,585.2 (397.6–585.2),,Table E.1
+1942,table cell,Table E.1,91,2,90 (80–95),,Table E.1
+1943,table cell,Table E.1,91,3,5,,Table E.1
+1944,table cell,Table E.1,91,4,295.1 (265.4–304.1),,Table E.1
+1945,table cell,Table E.1,92,2,92 (72–98),,Table E.1
+1946,table cell,Table E.1,92,3,5,,Table E.1
+1947,table cell,Table E.1,92,4,77.3 (72.9–77.3),,Table E.1
+1948,table cell,Table E.2,1,0,"Main: 10 bodies, £50m a year",,
+1949,table cell,Table E.2,1,1,92,,
+1950,table cell,Table E.2,1,2,26,,
+1951,table cell,Table E.2,1,3,66,,
+1952,table cell,Table E.2,1,4,0,,
+1953,table cell,Table E.2,1,5,0,,
+1954,table cell,Table E.2,2,0,£100m a year,,
+1955,table cell,Table E.2,2,1,64,,
+1956,table cell,Table E.2,2,2,22,,
+1957,table cell,Table E.2,2,3,42,,
+1958,table cell,Table E.2,2,4,0,,
+1959,table cell,Table E.2,2,5,0,,
+1960,table cell,Table E.2,3,0,£25m a year,,
+1961,table cell,Table E.2,3,1,150,,
+1962,table cell,Table E.2,3,2,26,,
+1963,table cell,Table E.2,3,3,at least 72,,
+1964,table cell,Table E.2,3,4,3,,
+1965,table cell,Table E.2,3,5,49,,
+1966,table cell,Table E.2,4,0,20 bodies,,
+1967,table cell,Table E.2,4,1,60,,
+1968,table cell,Table E.2,4,2,21,,
+1969,table cell,Table E.2,4,3,39,,
+1970,table cell,Table E.2,4,4,0,,
+1971,table cell,Table E.2,4,5,0,,
+1972,table cell,Table E.2,5,0,5 bodies,,
+1973,table cell,Table E.2,5,1,122,,
+1974,table cell,Table E.2,5,2,28,,
+1975,table cell,Table E.2,5,3,at least 69,,
+1976,table cell,Table E.2,5,4,3,,
+1977,table cell,Table E.2,5,5,22,,
+1978,table cell,Table E.2,6,1,110,,
+1979,table cell,Table E.2,6,2,29,,
+1980,table cell,Table E.2,6,3,at least 69,,
+1981,table cell,Table E.2,6,4,4,,
+1982,table cell,Table E.2,6,5,8,,
+1983,table cell,Table E.2,7,1,90,,
+1984,table cell,Table E.2,7,2,27,,
+1985,table cell,Table E.2,7,3,63,,
+1986,table cell,Table E.2,7,4,0,,
+1987,table cell,Table E.2,7,5,0,,
+1988,table cell,Table E.2,8,1,93,,
+1989,table cell,Table E.2,8,2,26,,
+1990,table cell,Table E.2,8,3,67,,
+1991,table cell,Table E.2,8,4,0,,
+1992,table cell,Table E.2,8,5,0,,
+1993,table cell,Table E.2,9,1,93,,
+1994,table cell,Table E.2,10,1,28,,
+1995,table cell,Table E.2,10,2,16,,
+1996,table cell,Table E.2,10,3,12,,
+1997,table cell,Table E.2,10,4,0,,
+1998,table cell,Table E.2,10,5,0,,
+1999,table cell,Table E.2,11,0,"The same, with the ownership merges of rule 13",,
+2000,table cell,Table E.2,11,1,29,,
+2001,table cell,Table E.2,11,2,17,,
+2002,table cell,Table E.2,11,3,12,,
+2003,table cell,Table E.2,11,4,0,,
+2004,table cell,Table E.2,11,5,0,,
+2005,table cell,Table E.3,0,3,Gemini 3.1 Pro,,
+2006,table cell,Table E.3,0,4,GPT-5.4,,
+2007,table cell,Table E.3,0,5,GPT-6.1 Sol,,
+2008,table cell,Table E.3,0,6,Claude Fable 5.1,,
+2009,table cell,Table E.3,1,0,1. Size of the stock,,Table E.3
+2010,table cell,Table E.3,2,0,2. Cross-body footprint count,,Table E.3
+2011,table cell,Table E.3,3,0,3. Concentration of value,,Table E.3
+2012,table cell,Table E.3,4,0,4. Assumption share,,Table E.3
+2013,table cell,Table E.3,5,0,5. NRS council comparison,,Table E.3
+2014,table cell,Table E.3,6,0,6. Hidden share,,Table E.3
+2015,table cell,Table E.4,1,0,1. Size of the stock,,
+2016,table cell,Table E.4,1,1,4,,
+2017,table cell,Table E.4,1,2,1,,
+2018,table cell,Table E.4,1,3,0,,
+2019,table cell,Table E.4,1,4,0.45,claim_ratings.claim1.models_sd,Table E.4
+2020,table cell,Table E.4,2,0,2. Cross-body footprint count,,
+2021,table cell,Table E.4,2,1,0,,
+2022,table cell,Table E.4,2,2,4,,
+2023,table cell,Table E.4,2,3,1,,
+2024,table cell,Table E.4,2,4,0.45,claim_ratings.claim2.models_sd,Table E.4
+2025,table cell,Table E.4,3,0,3. Concentration of value,,
+2026,table cell,Table E.4,3,1,5,,
+2027,table cell,Table E.4,3,2,0,,
+2028,table cell,Table E.4,3,3,0,,
+2029,table cell,Table E.4,3,4,0.00,claim_ratings.claim3.models_sd,Table E.4
+2030,table cell,Table E.4,4,0,4. Assumption share,,
+2031,table cell,Table E.4,4,1,4,,
+2032,table cell,Table E.4,4,2,1,,
+2033,table cell,Table E.4,4,3,0,,
+2034,table cell,Table E.4,4,4,0.45,claim_ratings.claim4.models_sd,Table E.4
+2035,table cell,Table E.4,5,0,5. NRS council comparison,,
+2036,table cell,Table E.4,5,1,3,,
+2037,table cell,Table E.4,5,2,2,,
+2038,table cell,Table E.4,5,3,0,,
+2039,table cell,Table E.4,5,4,0.55,claim_ratings.claim5.models_sd,Table E.4
+2040,table cell,Table E.4,6,0,6. Hidden share,,
+2041,table cell,Table E.4,6,1,2,,
+2042,table cell,Table E.4,6,2,3,,
+2043,table cell,Table E.4,6,3,0,,
+2044,table cell,Table E.4,6,4,0.55,claim_ratings.claim6.models_sd,Table E.4
+2045,table cell,Table E.4,7,1,18,,
+2046,table cell,Table E.4,7,2,11,,
+2047,table cell,Table E.4,7,3,1,,
+2048,table cell,Table E.5,0,1,N = 10,,
+2049,table cell,Table E.5,0,2,N = 20,,
+2050,table cell,Table E.5,1,0,"Groups in R3 and not in R1, M = 2N",,
+2051,table cell,Table E.5,1,1,1,,
+2052,table cell,Table E.5,1,2,4,,
+2053,table cell,Table E.5,2,0,"Groups in R3 and not in R1, M = 3N",,
+2054,table cell,Table E.5,2,1,1,,
+2055,table cell,Table E.5,2,2,4,,
+2056,table cell,Table E.5,3,0,"Groups in R3 and not in R1, all groups as the material set",,
+2057,table cell,Table E.5,3,1,1,,
+2058,table cell,Table E.5,3,2,4,,
+2059,table cell,Table E.5,4,0,"Groups in R3 and not in R2, M = 2N",,
+2060,table cell,Table E.5,4,1,0,,
+2061,table cell,Table E.5,4,2,1,,
+2062,table cell,Table E.5,5,0,"Groups in R3 and not in R2, M = 3N",,
+2063,table cell,Table E.5,5,1,0,,
+2064,table cell,Table E.5,5,2,1,,
+2065,table cell,Table E.5,6,0,"Groups in R3 and not in R2, all groups as the material set",,
+2066,table cell,Table E.5,6,1,0,,
+2067,table cell,Table E.5,6,2,1,,
+2068,table cell,Table E.5,7,0,"Groups in R3 and not in R2 over the 6,561 settings of the grid",,
+2069,table cell,Table E.5,7,1,0–2,,
+2070,table cell,Table E.5,7,2,1–3,,
+2071,table cell,Table E.5,8,0,"Groups in R3 and not in R2 without the identifier component, M = 2N",,
+2072,table cell,Table E.5,8,1,3,,
+2073,table cell,Table E.5,8,2,6,,
+2074,table cell,Table E.5,9,0,"Groups in the material set, M = 2N",,
+2075,table cell,Table E.5,9,1,20,,
+2076,table cell,Table E.5,9,2,40,,
+2077,table cell,Table E.5,10,1,19,,
+2078,table cell,Table E.5,10,2,39,,
+2079,table cell,Table E.5,11,1,1,,
+2080,table cell,Table E.5,11,2,1,,
+2081,table cell,Table E.5,12,1,0,,
+2082,table cell,Table E.5,12,2,0,,
+2083,table cell,Table E.5,13,1,4,,
+2084,table cell,Table E.5,13,2,9,,
+2085,table cell,Table E.5,14,1,10,,
+2086,table cell,Table E.5,14,2,17,,
+2087,table cell,Table E.5,15,1,6,,
+2088,table cell,Table E.5,15,2,14,,
+2089,table cell,Table F.1,1,1,"16,464",f1.values_our_rules_keep_that_the_specification_removed_as_fram.contracts,
+2090,table cell,Table F.1,1,2,−£52.96bn,independent.cause.best.value_kept.gbp,
+2091,table cell,Table F.1,2,0,"Large values with a blind reader's verdict, valued differently by the two sides (rule 18)",,
+2092,table cell,Table F.1,2,1,20,f1.large_values_the_readers_judged_the_contract_s_own_but_our_r.contracts,
+2093,table cell,Table F.1,2,2,+£58.9m,,
+2094,table cell,Table F.1,3,1,"2,066",f1.shared_values_counted_across_the_whole_procedure_which_the_s.contracts,
+2095,table cell,Table F.1,3,2,+£4.71bn,comparison.cause.restore_step,
+2096,table cell,Table F.1,4,1,2,f1.a_later_modification_giving_back_a_value_that_the_judged_cor.contracts,
+2097,table cell,Table F.1,4,2,+£3.25bn,comparison.cause.regives,
+2098,table cell,Table F.1,5,1,23,f1.modifications_not_traced.contracts,
+2099,table cell,Table F.1,5,2,+£347.5m,comparison.cause.modifications,
+2100,table cell,Table F.1,6,1,"1,152",f1.values_with_vat.contracts,
+2101,table cell,Table F.1,6,2,+£165.8m,comparison.cause.vat,
+2102,table cell,Table F.1,7,1,91,f1.euro_conversion.contracts,
+2103,table cell,Table F.1,7,2,−£138.5m,comparison.cause.euro,
+2104,table cell,Table F.1,8,1,14,f1.one_framework_place_carrying_two_verdicts.contracts,
+2105,table cell,Table F.1,8,2,−£115.2m,comparison.cause.census_place_two_verdicts,
+2106,table cell,Table F.1,9,1,215,f1.ends_taken_from_earlier_notices.contracts,
+2107,table cell,Table F.1,9,2,−£23.3m,comparison.cause.earlier_notice_end,
+2108,table cell,Table F.1,10,1,"3,825",f1.other_matched_supplier_contracts.contracts,
+2109,table cell,Table F.1,10,2,+£2.52bn,,
+2110,table cell,Table F.1,11,0,Values listed against several suppliers that our rules give no value as shared ceilings and the specification kept (rule 5),,
+2111,table cell,Table F.1,11,1,"3,531",,
+2112,table cell,Table F.1,11,2,+£3.79bn,,
+2113,table cell,Table F.1,12,0,Values the specification kept as call-offs where our rules found a shared ceiling (rule 5),,
+2114,table cell,Table F.1,12,1,367,,
+2115,table cell,Table F.1,12,2,+£813.2m,,
+2116,table cell,Table F.1,13,0,Default end lengths drawn from different cells of contracts with a stated end (rule 9),,
+2117,table cell,Table F.1,13,1,423,,
+2118,table cell,Table F.1,13,2,−£2.14bn,,
+2119,table cell,Table F.1,14,2,+£15.3m,,
+2120,table cell,Table F.1,15,1,"11,701",f1.supplier_contracts_held_by_one_side_alone_net.contracts,
+2121,table cell,Table F.1,15,2,+£29.39bn,,
+2122,table cell,Table F.1,16,2,−£10.32bn,independent.cause.best.row_match_total,

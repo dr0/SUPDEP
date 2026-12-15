@@ -1,0 +1,31 @@
+item,key,lv,val,source,ocid,buyer_name,start_date,end_date,lot_key
+F01,fts2023:44661,94811643.83561644,175000000.0,fts,ocds-h6vhtk-03cffd,Chief Constable for Devon and Cornwall Police,2023-10-01,2027-09-30,1
+F02,first_part_cf_fts_ted:83240,92869520.54794522,130500000.0,fts,ocds-h6vhtk-040b8c,THE ASSOCIATION OF NORTH EAST COUNCILS LIMITED,2024-06-05,2028-06-04,default
+F03,first_part_cf_fts_ted:83239,92869520.54794522,130500000.0,fts,ocds-h6vhtk-040b8c,THE ASSOCIATION OF NORTH EAST COUNCILS LIMITED,2024-06-05,2028-06-04,default
+F04,first_part_cf_fts_ted:93157,78240000.0,96000000.0,fts,ocds-h6vhtk-03aea5,Southern Water Services Ltd.,2024-09-01,2029-08-06,2
+F05,first_part_cf_fts_ted:118984,74997222.22222222,76000000.0,fts,ocds-h6vhtk-046bc9,Southern Water Services Ltd.,2025-06-23,2033-05-12,7
+F06,first_part_cf_fts_ted:152683,64238683.12757202,70000000.0,fts,ocds-h6vhtk-04b234,ESPO,2025-06-01,2027-05-31,11
+F07,fts2023:44662,46051369.86301369,85000000.0,fts,ocds-h6vhtk-03cffd,Chief Constable for Devon and Cornwall Police,2023-10-01,2027-09-30,1
+F08,first_part_cf_fts_ted:120744,40390625.0,41250000.0,fts,ocds-h6vhtk-04967c,National Highways,2025-06-16,2031-05-16,1
+F09,first_part_cf_fts_ted:149165,21644166.666666664,22800000.0,fts,ocds-h6vhtk-045426,Scotland Excel,2025-05-19,2029-04-28,1
+F10,first_part_cf_fts_ted:105631,15468750.0,25000000.0,fts,ocds-h6vhtk-03ce41,Fusion21 Members Consortium,2024-01-29,2028-01-08,6
+F11,first_part_cf_fts_ted:189334,14369863.01369863,20000000.0,fts,ocds-h6vhtk-03d50d,Great Places Housing Group,2024-06-15,2028-06-14,default
+F12,first_part_cf_fts_ted:154285,12530555.555555556,13000000.0,fts,ocds-h6vhtk-04d733,University of Dundee,2025-06-09,2029-05-19,1
+F13,first_part_cf_fts_ted:190402,11379541.095890412,12198333.333333334,fts,ocds-h6vhtk-04a4fd,Caerphilly County Borough Council,2025-06-12,2027-06-12,1
+F14,first_part_cf_fts_ted:137592,11366666.666666666,12000000.0,fts,ocds-h6vhtk-04d437,Business Services Organisation Procurement and Logistics Service,2025-06-23,2027-06-13,3
+F15,first_part_cf_fts_ted:190172,8440073.19304666,12500000.0,fts,ocds-h6vhtk-046c4a,South East Coast Ambulance Service NHS Foundation Trust c/o Link Group,2024-08-10,2027-08-08,default
+F16,first_part_cf_fts_ted:104397,6312863.849765258,10560000.0,fts,ocds-h6vhtk-0386cb,Southern Water Services Ltd.,2024-03-04,2027-09-03,default
+F17,first_part_cf_fts_ted:104267,5659304.516305587,8217235.2,fts,ocds-h6vhtk-037db1,Department for Education,2024-02-01,2028-11-20,2
+F18,first_part_cf_fts_ted:90550,4072916.6666666665,5000000.0,fts,ocds-h6vhtk-048948,Haslingden High School,2024-11-06,2028-10-16,7
+F19,first_part_cf_fts_ted:76709,3871527.777777778,5000000.0,fts,ocds-h6vhtk-0470db,Haslingden High School,2024-09-09,2028-08-19,2
+F20,first_part_cf_fts_ted:178905,3514528.5917638894,3935397.49,fts,ocds-h6vhtk-03832f,Hull City Council,2025-02-27,2029-02-06,1
+F21,first_part_cf_fts_ted:104231,3481192.5336010954,6313984.14,fts,ocds-h6vhtk-037db1,Department for Education,2022-11-21,2028-11-20,1
+F22,first_part_cf_fts_ted:194590,3421917.808219178,4000000.0,fts,ocds-h6vhtk-04858d,NHS Wales Shared Services Partnership-Procurement Services (hosted by Velindre University NHS Trust),2025-01-01,2028-12-31,1
+F23,first_part_cf_fts_ted:190520,2408550.353755833,2747252.7472527474,fts,ocds-h6vhtk-04ad5e,YPO,2025-02-01,2029-01-31,13
+F24,first_part_cf_fts_ted:133275,2133292.757151552,2500000.0,fts,ocds-h6vhtk-0451db,LHC Procurement Group for the Scottish Procurement Alliance (SPA),2024-12-02,2029-06-02,2
+F25,first_part_cf_fts_ted:133998,1941526.9383196346,2182722.79,fts,ocds-h6vhtk-047074,Network Rail Infrastructure Ltd,2025-04-01,2028-03-31,1
+F26,first_part_cf_fts_ted:192018,441987.0,518080.0,fts,ocds-h6vhtk-031f31,Lincolnshire County Council,2024-06-03,2032-04-22,1
+F27,first_part_cf_fts_ted:191953,374939.0165763889,457165.27,fts,ocds-h6vhtk-031f31,Lincolnshire County Council,2024-02-29,2032-01-18,1
+F28,first_part_cf_fts_ted:192206,329824.4049247606,454480.0,fts,ocds-h6vhtk-031f31,Lincolnshire County Council,2024-06-25,2028-06-26,2
+F29,first_part_cf_fts_ted:192211,293833.4166666666,344280.0,fts,ocds-h6vhtk-031f31,Lincolnshire County Council,2024-06-04,2032-04-23,1
+F30,fts2122:44432,35714.45833333333,56145.0,fts,ocds-h6vhtk-02a1b9,Wokingham Borough Council,2021-12-29,2031-11-07,1

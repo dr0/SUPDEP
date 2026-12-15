@@ -1,0 +1,93 @@
+group,list_status,list,list_entry,bodies_main,bodies_min,bodies_max,buyer_types_main,buyer_types_min,value_per_year_main_gbp,value_per_year_min_gbp,value_per_year_max_gbp,alternatives_crossing,knife_edge,knife_by_bodies,knife_by_value
+STEM:amey,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Amey,16,10,23,3,2,391429544.65,391429544.65,561381292.96,30,1,1,0.00
+STEM:balfour,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Balfour Beatty,28,23,30,4,3,679485075.85,558004914.27,735072020.68,30,0,0,0.00
+STEM:capita,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Capita,134,124,158,5,5,553983681.94,545853561.55,569598707.18,30,0,0,0.00
+STEM:g4s,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),G4S - Allied Universal (AU),33,28,41,5,5,1048945568.58,1048799002.77,1162943047.23,30,0,0,0.00
+STEM:galliford,on neither,,,25,23,32,5,5,314256550.06,314256550.06,348189460.02,30,0,0,0.00
+STEM:kier,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Kier,36,33,41,5,5,942908575.51,582496762.07,970523969.02,30,0,0,0.00
+STEM:mitie,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Mitie,89,83,110,5,5,1398217335.2,1149353976.71,1460467538.14,30,0,0,0.00
+STEM:serco,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Serco,28,26,35,5,5,717086686.16,699672895.35,736582913.9,30,0,0,0.00
+norm:aaron services,on neither,,,14,14,17,2,2,52289107.31,51688696.35,64064023.76,30,1,0,1.00
+norm:accenture,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Accenture,30,26,31,4,4,420968103.91,419451727.57,420968103.91,30,0,0,0.00
+norm:aecom,on neither,,,101,83,107,5,5,60831071.31,58529598.3,60831071.31,30,0,0,0.00
+norm:allstar business solutions,on neither,,,80,73,80,5,5,371961662.56,368640249.23,384305783.02,30,0,0,0.00
+norm:amazon web services emea sarl branch,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),AWS,13,11,13,4,2,179634926.67,179188068.08,179634926.67,30,1,1,0.00
+norm:anglian water business national,on neither,,,26,26,27,3,3,51595013.12,51232191.94,52604754.61,30,1,0,1.00
+norm:aspens services,on neither,,,81,81,81,3,3,68162819.85,63496540.64,70387395.33,30,0,0,0.00
+norm:atos it services,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Atos,22,19,23,5,5,259668608.36,257954795.74,259668608.36,30,0,0,0.00
+norm:axis europe,on neither,,,17,17,17,2,2,242047666.2,195438723.69,315488647.01,30,0,0,0.00
+norm:bfs,on neither,,,12,12,15,3,3,59821024.09,59821024.09,60465237.65,30,0,0,0.00
+norm:biffa waste services,on neither,,,62,57,66,5,5,191448800.03,190053800.03,193639077.07,30,0,0,0.00
+norm:boxxe,on neither,,,101,93,102,5,5,83588970.32,60152722.05,83588970.32,30,0,0,0.00
+norm:bt,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),BT,182,168,193,5,5,617938281.67,553001156.92,618413433.06,30,0,0,0.00
+norm:bytes technology,on neither,,,334,318,338,5,5,795721833.43,754448593.29,795721833.43,30,0,0,0.00
+norm:capgemini,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Capgemini,39,32,40,5,5,603382301.17,574804728.96,603382301.17,30,0,0,0.00
+norm:cbre managed services,on neither,,,28,27,29,5,5,91749639.0,88194962.63,97404056.43,30,0,0,0.00
+norm:ccg scotland,on neither,,,20,15,25,3,2,120316902.73,66429318.82,120316902.73,30,0,0,0.00
+norm:cdw,on neither,,,114,107,116,5,5,197728408.45,193388580.09,197728408.45,30,0,0,0.00
+norm:cgi europe,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),CGI,50,41,54,5,5,629032526.57,555486727.0,629032526.57,30,0,0,0.00
+norm:change grow live services,on neither,,,27,27,28,3,3,144937752.0,124593129.18,204788728.14,30,0,0,0.00
+norm:clarity travel,on neither,,,21,18,21,5,5,163327302.49,144834780.13,163327302.49,30,0,0,0.00
+norm:cognizant worldwide,on neither,,,12,12,12,3,3,56746953.84,56746953.84,56746953.84,30,0,0,0.00
+norm:comensura,on neither,,,13,13,14,2,2,96671814.34,96671814.34,104723459.02,30,0,0,0.00
+norm:compass contract services,on neither,,,25,25,26,4,4,51627186.4,51627186.4,51661723.77,30,1,0,1.00
+norm:computacenter,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Computacenter,109,98,115,5,5,444552477.56,366244831.02,572982779.04,30,0,0,0.00
+norm:corporate travel management north,on neither,,,18,16,18,5,5,165526027.03,123490639.26,165526027.03,30,0,0,0.00
+norm:creative support,on neither,,,26,24,27,3,3,58739738.89,55429656.42,68204035.27,30,0,0,0.00
+norm:crown hosting data centres,on neither,,,16,16,16,4,4,53099386.09,52554835.96,53156611.9,30,1,0,1.00
+norm:deloitte,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Deloitte,67,61,75,5,5,288241217.43,270796047.6,295564265.61,30,0,0,0.00
+norm:dodd midlands,on neither,,,13,13,13,4,4,172437807.0,116139351.08,175224310.95,30,0,0,0.00
+norm:edf energy,on neither,,,68,51,70,5,5,426248722.54,343013371.67,426248722.54,30,0,0,0.00
+norm:equans regeneration,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Bouygues Group UK,11,11,11,2,2,369789692.25,369219219.76,471438240.61,30,1,1,0.00
+norm:ernst & young,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),EY,40,36,42,4,4,96544189.16,92218619.99,97059693.95,30,0,0,0.00
+norm:fcc environment,on neither,,,10,10,11,2,2,58891520.66,54175851.65,63074168.28,30,1,1,1.00
+norm:fujitsu services,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Fujitsu,24,22,26,5,5,530452886.34,397260107.91,530452886.34,30,0,0,0.00
+norm:hardwicke investments,on neither,,,26,24,29,4,4,355612642.26,349740410.37,394959167.13,30,0,0,0.00
+norm:hays specialist recruitment,on neither,,,33,30,37,3,3,248121880.97,165241567.7,248121880.97,30,0,0,0.00
+norm:hcrg care services,on neither,,,11,11,11,3,3,201104762.4,147184100.29,311699709.88,30,1,1,0.00
+norm:humankind charity,on neither,,,13,13,15,2,2,115897837.2,115897837.2,133668636.16,30,0,0,0.00
+norm:ian williams,on neither,,,17,17,17,2,2,101839745.8,101456697.44,162044699.42,30,0,0,0.00
+norm:ibm north region,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),IBM,29,26,30,5,5,507164307.46,476692976.21,519231975.07,30,0,0,0.00
+norm:insight direct,on neither,,,185,171,198,5,5,235669642.24,217821981.12,239946078.17,30,0,0,0.00
+norm:jacobs europe holdco,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Jacobs,87,81,96,5,5,427623650.95,422321639.07,440527834.48,30,0,0,0.00
+norm:john graham,on neither,,,28,25,29,4,4,374498303.13,281235724.39,374498303.13,30,0,0,0.00
+norm:jones lang lasalle,on neither,,,30,27,32,4,4,59151831.54,59151831.54,59370391.03,30,0,0,0.00
+norm:kainos software,on neither,,,27,23,29,5,5,218555891.29,211765915.32,235698540.32,30,0,0,0.00
+norm:kiely bros,on neither,,,15,14,20,2,2,96864678.61,95727730.73,96864678.61,30,0,0,0.00
+norm:kpmg,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),KPMG,93,86,100,5,5,221731559.06,206053154.54,228324443.17,30,0,0,0.00
+norm:mace finance,on neither,,,26,25,27,5,5,351547097.42,350604376.51,363670855.26,30,0,0,0.00
+norm:manning gottlieb omd,on neither,,,11,10,14,3,3,111397633.32,111203594.26,149694141.73,30,1,1,0.00
+norm:marston,on neither,,,44,41,46,3,3,152688167.17,152639088.79,165698840.95,30,0,0,0.00
+norm:mastek,on neither,,,11,11,11,4,4,53689988.01,50623781.66,53722035.53,30,1,1,1.00
+norm:matrix scm,on neither,,,12,12,13,2,2,96599590.59,96599590.59,98111652.4,30,0,0,0.00
+norm:mears,on neither,,,21,20,22,4,4,602180047.98,577543410.08,626437614.82,30,0,0,0.00
+norm:medequip assistive technology,on neither,,,21,21,21,3,3,181284074.35,156232727.91,231249827.78,30,0,0,0.00
+norm:morgan sindall,on neither,,,30,25,32,4,4,274744755.22,271242357.96,307123024.67,30,0,0,0.00
+norm:motorola solutions holding one,on neither,,,35,34,35,4,4,449218558.61,430288133.13,449218558.61,30,0,0,0.00
+norm:mott macdonald,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Mott MacDonald,58,49,66,5,4,60343346.43,60343346.43,64070609.71,30,0,0,0.00
+norm:novus property solutions,on neither,,,16,11,16,3,3,152462050.06,107757066.67,276566701.95,30,1,1,0.00
+norm:npower commercial gas,on neither,,,15,15,16,2,2,84153760.0,83403503.24,95567822.5,30,0,0,0.00
+norm:oracle corporation,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Oracle,93,80,97,5,5,212065841.53,186034207.85,250780184.63,30,0,0,0.00
+norm:pricewaterhousecoopers,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),PwC,58,54,63,5,5,86023313.01,78089068.57,86023313.01,30,0,0,0.00
+norm:reed in partnership,on neither,,,37,36,37,4,4,181275689.13,169267469.95,209462408.25,30,0,0,0.00
+norm:risk management partners,on neither,,,64,54,68,3,3,54951879.21,54480257.1,56210592.18,30,1,0,1.00
+norm:royal mail,on neither,,,49,42,51,5,5,74096406.9,71675538.42,74096406.9,30,0,0,0.00
+norm:sefe energy,on neither,,,14,13,14,4,4,263419289.82,146748446.78,270377473.51,30,0,0,0.00
+norm:siemens mobility,on neither,,,14,12,16,2,2,335184489.91,334560901.0,335327565.28,30,0,0,0.00
+norm:softcat,on neither,,,349,326,362,5,5,784454015.19,719590028.01,784454015.19,30,0,0,0.00
+norm:sopra steria,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Sopra Steria,20,18,21,4,4,182412630.07,165365461.83,182412630.07,30,0,0,0.00
+norm:specialist computer centres,on neither,,,103,100,105,5,5,141387793.1,139243984.1,141387793.1,30,0,0,0.00
+norm:sports and leisure management,on neither,,,20,20,20,3,3,168173478.37,132897273.55,169974014.79,30,0,0,0.00
+norm:suez recycling and recovery,on neither,,,31,27,31,3,3,143823245.36,137766909.6,143823245.36,30,0,0,0.00
+norm:tarmac trading,on neither,,,11,11,13,2,2,134757379.31,132511539.65,135480309.46,30,1,1,0.00
+norm:telent technology services,on neither,,,19,18,19,4,4,713593260.2,298528900.85,750964715.0,30,0,0,0.00
+norm:totalenergies gas & power,on neither,,,27,24,28,4,4,186797713.5,182376167.34,186797713.5,30,0,0,0.00
+norm:turning point services,on neither,,,17,16,18,2,2,97902071.35,78944741.32,128387952.32,30,0,0,0.00
+norm:tuskerdirect,on neither,,,12,12,12,4,4,165236639.62,165147609.2,165236639.67,30,0,0,0.00
+norm:veolia,on neither,,,60,58,61,5,5,266502657.62,265249310.85,268234495.49,30,0,0,0.00
+norm:version 1 solutions,on neither,,,27,25,28,5,5,110873416.8,98957298.8,110873416.8,30,0,0,0.00
+norm:vinci construction,on neither,,,10,10,10,4,4,160099249.78,152668164.74,160325485.29,30,1,1,0.00
+norm:vodafone,on a list,Cabinet Office strategic suppliers list (Updated 1 July 2025),Vodafone,103,92,105,5,5,103601889.33,95205700.61,103601889.33,30,0,0,0.00
+norm:wates,on neither,,,34,31,36,3,3,585192159.42,397557172.16,585192159.42,30,0,0,0.00
+norm:wsp,on neither,,,90,80,95,5,4,295054902.92,265419654.6,304086591.63,30,0,0,0.00
+norm:xma,on neither,,,92,72,98,5,5,77349607.37,72911129.37,77349607.37,30,0,0,0.00

@@ -1,0 +1,59 @@
+award,rows,ocid,portal,v1,v2,gbp1,gbp2,value,start,end,dates_from,outcome
+N01,1,ocds-b5fd17-1bfd0385-f67f-406a-9528-65a08608b06d,Contracts Finder,d,d,,,,2019-10-21,2059-10-20,build dates of the award,agreed no value
+N02,1,ocds-b5fd17-36472ee4-860f-41d9-bb2a-0f16f1e6bd97,Contracts Finder,b,b,,,,2023-02-07,2027-02-06,build dates of the award,agreed no value
+N03,1,ocds-b5fd17-3e24b8d0-da0e-43d7-9e3c-cd53acd7e3d3,Contracts Finder,b,b,,,,2023-10-03,2027-10-02,build dates of the award,agreed no value
+N04,1,ocds-b5fd17-5760529a-1917-484b-b74b-530c21a8133e,Contracts Finder,d,d,,,,2023-01-04,2042-01-03,build dates of the award,agreed no value
+N05,1,ocds-b5fd17-67975862-493d-437b-9397-64b7062aefb5,Contracts Finder,b,b,,,,2023-02-27,2027-02-26,build dates of the award,agreed no value
+N06,1,ocds-b5fd17-701ea8f5-c995-47c9-9614-a4a25144cb9b,Contracts Finder,c,c,,,,2021-06-22,2041-06-20,build dates of the award,agreed no value
+N07,1,ocds-b5fd17-72547383-5284-482b-9ff6-7586c850a8f3,Contracts Finder,c,c,,,,2023-01-02,2047-12-31,build dates of the award,agreed no value
+N08,1,ocds-b5fd17-7306c227-84b3-460f-bb5f-cb08bccaae2a,Contracts Finder,b,b,,,,2023-11-28,2026-11-27,build dates of the award,agreed no value
+N09,1,ocds-b5fd17-7d10d13f-d5c4-445f-9f98-86a29dbe9ee2,Contracts Finder,b,b,,,,2022-11-01,2026-04-30,build dates of the award,agreed no value
+N10,1,ocds-b5fd17-8828ecdc-a125-441b-baaf-af9f34f3bbbb,Contracts Finder,d,d,,,,2022-02-03,2037-02-02,build dates of the award,agreed no value
+N11,1,ocds-b5fd17-9bb9c867-2978-441a-856e-c5e1abf46b3d,Contracts Finder,d,d,,,,2021-08-09,2046-08-08,build dates of the award,agreed no value
+N12,1,ocds-b5fd17-bf4b0f91-795f-40a9-8a71-9359ebd4be04,Contracts Finder,d,d,,,,2020-07-01,2035-06-30,build dates of the award,agreed no value
+N13,1,ocds-b5fd17-c0a4f806-a03b-4c5d-8395-fc34fe384b34,Contracts Finder,b,b,,,,2023-03-21,2027-03-20,build dates of the award,agreed no value
+N14,1,ocds-b5fd17-c0efa464-ce58-44b9-a698-47d4cf95c242,Contracts Finder,d,d,,,,2018-03-15,2043-03-14,build dates of the award,agreed no value
+N15,1,ocds-b5fd17-c319d4f7-08fa-42b6-a9fd-72223ad9b0f2,Contracts Finder,b,b,,,,2022-07-28,2026-07-27,build dates of the award,agreed no value
+N16,2,ocds-b5fd17-cf33d8f6-08d0-43dc-9784-c434655dc7bc,Contracts Finder,d,d,,,,2023-03-08,2053-03-07,build dates of the award,agreed no value
+N17,1,ocds-b5fd17-d1072282-356a-4e26-a189-a8aa915f02d6,Contracts Finder,b,b,,,,2023-04-25,2027-04-24,build dates of the award,agreed no value
+N18,1,ocds-b5fd17-d8d05e4f-ee45-408c-abac-faec4cd15cc6,Contracts Finder,f,f,,,,2021-02-03,2031-02-02,build dates of the award,both unclear: given no value
+N19,1,ocds-b5fd17-e0180643-f085-4010-bac2-ab6f3ef7e0df,Contracts Finder,b,b,,,,2023-10-01,2027-09-30,build dates of the award,agreed no value
+N20,1,ocds-b5fd17-e5afa804-d8a4-403d-8ad7-bac58d39c427,Contracts Finder,b,b,,,,2023-03-24,2027-03-23,build dates of the award,agreed no value
+N21,1,ocds-b5fd17-eb1cd982-9b72-4d0c-9516-99ee4084666b,Contracts Finder,b,b,,,,2022-02-15,2026-02-14,build dates of the award,agreed no value
+N22,1,ocds-h6vhtk-02e870,Find a Tender,b,b,,,,2025-04-15,2029-03-25,build dates of the award,agreed no value
+N23,1,ocds-h6vhtk-032b0b,Find a Tender,d,d,,,,2024-03-28,2043-12-14,build dates of the award,agreed no value
+N24,1,ocds-h6vhtk-035b5a,Find a Tender,b,b,,,,2024-03-05,2028-02-13,build dates of the award,agreed no value
+N25,1,ocds-h6vhtk-036511,Find a Tender,b,b,,,,2024-02-20,2029-01-27,build dates of the award,agreed no value
+N26,1,ocds-h6vhtk-037589,Find a Tender,a,a,21191000.0,21191000.0,21191000.0,2025-04-29,2026-02-02,both readers (ends 0 days apart; earlier end),agreed contract: restored
+N27,1,ocds-h6vhtk-0391d9,Find a Tender,a,a,32400000.0,32400000.0,32400000.0,2024-10-24,2034-09-02,both readers (ends 0 days apart; earlier end),agreed contract: restored
+N28,1,ocds-h6vhtk-03a531,Find a Tender,b,b,,,,2024-05-15,2027-04-30,build dates of the award,agreed no value
+N29,1,ocds-h6vhtk-03a531,Find a Tender,b,b,,,,2024-05-15,2027-05-14,build dates of the award,agreed no value
+N30,1,ocds-h6vhtk-03a531,Find a Tender,b,b,,,,2024-05-15,2027-04-30,build dates of the award,agreed no value
+N31,1,ocds-h6vhtk-03a531,Find a Tender,b,b,,,,2024-05-15,2027-04-30,build dates of the award,agreed no value
+N32,1,ocds-h6vhtk-03a531,Find a Tender,b,b,,,,2024-05-15,2027-04-30,build dates of the award,agreed no value
+N33,1,ocds-h6vhtk-03a531,Find a Tender,b,b,,,,2024-05-15,2027-04-30,build dates of the award,agreed no value
+N34,1,ocds-h6vhtk-03ad62,Find a Tender,b,b,,,,2024-07-09,2028-06-18,build dates of the award,agreed no value
+N35,1,ocds-h6vhtk-03bd06,Find a Tender,b,b,,,,2024-10-01,2028-09-10,build dates of the award,agreed no value
+N36,1,ocds-h6vhtk-03c6c8,Find a Tender,b,a,,45000000.0,,2024-06-27,2030-07-23,build dates of the award,verdict disagreement: given no value
+N37,1,ocds-h6vhtk-03d0b7,Find a Tender,b,b,,,,2024-10-29,2028-10-08,build dates of the award,agreed no value
+N38,1,ocds-h6vhtk-03ea97,Find a Tender,d,d,,,,2025-06-27,2045-03-14,build dates of the award,agreed no value
+N39,1,ocds-h6vhtk-03eae0,Find a Tender,b,b,,,,2024-07-01,2037-09-30,build dates of the award,agreed no value
+N40,1,ocds-h6vhtk-03ec93,Find a Tender,b,b,,,,2024-10-01,2028-03-02,build dates of the award,agreed no value
+N41,1,ocds-h6vhtk-03f86e,Find a Tender,b,b,,,,2025-07-22,2029-07-01,build dates of the award,agreed no value
+N42,1,ocds-h6vhtk-040d35,Find a Tender,c,c,,,,2024-09-10,2032-07-30,build dates of the award,agreed no value
+N43,1,ocds-h6vhtk-040d35,Find a Tender,c,c,,,,2024-09-10,2032-07-30,build dates of the award,agreed no value
+N44,1,ocds-h6vhtk-041cec,Find a Tender,c,c,,,,2024-11-15,2074-02-26,build dates of the award,agreed no value
+N45,1,ocds-h6vhtk-042889,Find a Tender,b,b,,,,2025-02-07,2029-01-17,build dates of the award,agreed no value
+N46,1,ocds-h6vhtk-0436cd,Find a Tender,b,b,,,,2024-12-10,2028-11-19,build dates of the award,agreed no value
+N47,1,ocds-h6vhtk-043b03,Find a Tender,b,b,,,,2024-10-28,2026-10-28,build dates of the award,agreed no value
+N48,1,ocds-h6vhtk-043b07,Find a Tender,b,b,,,,2024-10-29,2026-04-22,build dates of the award,agreed no value
+N49,1,ocds-h6vhtk-0458ba,Find a Tender,b,b,,,,2025-04-01,2033-03-31,build dates of the award,agreed no value
+N50,1,ocds-h6vhtk-0478cf,Find a Tender,b,b,,,,2024-10-29,2028-10-08,build dates of the award,agreed no value
+N51,1,ocds-h6vhtk-0478cf,Find a Tender,b,b,,,,2024-10-29,2028-10-08,build dates of the award,agreed no value
+N52,1,ocds-h6vhtk-0478cf,Find a Tender,b,b,,,,2024-10-29,2028-10-08,build dates of the award,agreed no value
+N53,1,ocds-h6vhtk-04876e,Find a Tender,d,d,,,,2025-05-07,2035-03-16,build dates of the award,agreed no value
+N54,1,ocds-h6vhtk-049b16,Find a Tender,b,b,,,,2025-01-21,2028-12-31,build dates of the award,agreed no value
+N55,1,ocds-h6vhtk-04abf4,Find a Tender,b,b,,,,2024-11-15,2032-09-30,build dates of the award,agreed no value
+N56,1,ocds-h6vhtk-04b562,Find a Tender,a,f,,,,2024-11-06,2029-03-31,both readers (ends 0 days apart; earlier end),verdict disagreement: given no value
+N57,1,ocds-h6vhtk-04d509,Find a Tender,b,b,,,,2025-06-27,2029-06-06,build dates of the award,agreed no value
+N58,1,ocds-h6vhtk-04d509,Find a Tender,b,b,,,,2025-07-08,2029-06-17,build dates of the award,agreed no value

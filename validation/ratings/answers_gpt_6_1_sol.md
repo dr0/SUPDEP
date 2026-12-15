@@ -1,0 +1,11 @@
+# Perplexity (GPT-6.1 Sol)
+Prompt: prompt.txt (sha256 633b9c10...). The reply is as returned.
+
+| claim | rating | main reason | comment |
+|---|---|---|---|
+| 1 | Weak | Assumptions | The precise remaining-value total relies on median-based end dates for 28.1% of its value, a substantial simplifying assumption. The largest contracts were checked thoroughly, but the lower-band check found material value errors and predates the final corrections, so it does not establish the reliability of the final total. |
+| 2 | Medium | Data | Passing every stated alternative and checking list membership provide meaningful support for the 59 groups and the 19 “on neither” verdicts. However, predominantly name-based grouping, limited ownership records and nine groups near the thresholds leave material uncertainty that the alternatives do not fully resolve. |
+| 3 | Strong | Checks | The concentration claim is supported by a clearly specified measure across 41,383 groups, with a resampling interval well above the stated comparison. The explicit acknowledgement that the result does not establish infinite variance keeps the interpretation within what the evidence supports. |
+| 4 | Strong | Data | The recorded field flags directly support the narrowly stated lower bound, and name-based grouping alone accounts for 95.6% of value. Missing flags for two additional kinds of filled-in fields make the reported coverage incomplete in the acknowledged direction rather than undermine the “at least” claim. |
+| 5 | Medium | Data | The evidence distinguishes the eight unambiguous matches from consortium members, missing contracts and unresolved buyer identities rather than treating them as equivalent. However, 17 unresolved council identities and the increase to 13 under a broader matching criterion limit confidence in the completeness of the matching result. |
+| 6 | Strong | Checks | Publication dates were checked against the notices, including fetching the eight Carillion notices whose dates would otherwise remain unknown, and the upper bound stays zero under every stated alternative. The claim is carefully limited to the suppliers’ own contracts represented in the notices and explicitly excludes any inference about unpublished contracts. |

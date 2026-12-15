@@ -1,0 +1,608 @@
+{
+ "off": {
+  "mech": [
+   377788,
+   438150576053.71
+  ],
+  "best": [
+   369357,
+   374419115864.95
+  ]
+ },
+ "on_best": {
+  "rows": 341255,
+  "value": 232543203886.94
+ },
+ "lines": [
+  {
+   "id": "rule15_public_body_suppliers",
+   "rows_touched": 3754,
+   "change": -93572466092.68
+  },
+  {
+   "id": "rule18_largest_framework_ceiling",
+   "rows_touched": 29,
+   "change": -25438907082.54
+  },
+  {
+   "id": "rule18_largest_wrong_value",
+   "rows_touched": 6,
+   "change": -2044332877.82
+  },
+  {
+   "id": "rule18_largest_not_buyer_payment",
+   "rows_touched": 16,
+   "change": -6509894292.18
+  },
+  {
+   "id": "rule18_largest_copy_removed",
+   "rows_touched": 26,
+   "change": -5588611845.21
+  },
+  {
+   "id": "rule18_largest_value_lowered",
+   "rows_touched": 4,
+   "change": -1924604874.03
+  },
+  {
+   "id": "rule18_largest_value_raised",
+   "rows_touched": 1,
+   "change": 1176210295.73
+  },
+  {
+   "id": "rule18_largest_inferred_confirmed",
+   "rows_touched": 1,
+   "change": -320890845.07
+  },
+  {
+   "id": "rule18_largest_inferred_disagreed",
+   "rows_touched": 4,
+   "change": -11186022185.41
+  },
+  {
+   "id": "rule18_largest_total_not_buyer_payment",
+   "rows_touched": 2,
+   "change": -532335766.42
+  },
+  {
+   "id": "rule18_largest_revenue_concession",
+   "rows_touched": 3,
+   "change": -8823332863.32
+  },
+  {
+   "id": "rule18_largest_total_not_split",
+   "rows_touched": 5,
+   "change": -4751641468.29
+  },
+  {
+   "id": "rule18_largest_split_half_kept",
+   "rows_touched": 1,
+   "change": 0.0
+  },
+  {
+   "id": "rule2_award_notice_without_contract_details",
+   "rows_touched": 793,
+   "change": -342342360.57
+  },
+  {
+   "id": "rule2_transparency_notice_without_award",
+   "rows_touched": 405,
+   "change": -94761787.18
+  },
+  {
+   "id": "rule4_vat_only_values",
+   "rows_touched": 63,
+   "change": 51870379.32
+  },
+  {
+   "id": "rule4_euro_monthly_rate",
+   "rows_touched": 105,
+   "change": 154307334.16
+  },
+  {
+   "id": "rule9_earlier_notice_end",
+   "rows_touched": 954,
+   "change": 27812044.56
+  },
+  {
+   "id": "rule10_modifications_and_terminations",
+   "rows_touched": 46,
+   "change": -12434687.42
+  },
+  {
+   "id": "rule1_consortium_award",
+   "rows_touched": 11,
+   "change": 0.0
+  },
+  {
+   "id": "rule10_update_untied",
+   "rows_touched": 1,
+   "change": 89850.05
+  },
+  {
+   "id": "rule12_broken_character_copies",
+   "rows_touched": 72,
+   "change": -34132619.58
+  },
+  {
+   "id": "rule9_end_from_own_start",
+   "rows_touched": 2475,
+   "change": -98010449.3
+  },
+  {
+   "id": "rule9_default_end_lengths",
+   "rows_touched": 34806,
+   "change": -914830536.67
+  },
+  {
+   "id": "rule12_identical_earlier_notice",
+   "rows_touched": 1010,
+   "change": -320361466.42
+  },
+  {
+   "id": "rule6_shared_values_and_approved_lists",
+   "rows_touched": 2466,
+   "change": -4921914031.58
+  },
+  {
+   "id": "rule6_negated_framework_title",
+   "rows_touched": 32,
+   "change": 3215609.6
+  },
+  {
+   "id": "rule4_ted_export_year_rate",
+   "rows_touched": 4024,
+   "change": -3010041.08
+  },
+  {
+   "id": "rule15_public_owned_suppliers",
+   "rows_touched": 106,
+   "change": -402780416.15
+  },
+  {
+   "id": "rule2_private_company_buyers",
+   "rows_touched": 1110,
+   "change": -4468443986.54
+  },
+  {
+   "id": "rule4_defence_page_total",
+   "rows_touched": 105,
+   "change": -8562579947.97
+  },
+  {
+   "id": "rule12_copies_after_page_totals",
+   "rows_touched": 38,
+   "change": -351461454.47
+  },
+  {
+   "id": "rule1_group_of_firms_full_value",
+   "rows_touched": 3,
+   "change": 110795222.38
+  },
+  {
+   "id": "rule3_start_after_stock_date_readers",
+   "rows_touched": 138,
+   "change": -597511674.47
+  },
+  {
+   "id": "rule4_ted_round_monthly_rate",
+   "rows_touched": 30,
+   "change": 715358.72
+  },
+  {
+   "id": "rule5_one_supplier_twice_scotland_wales",
+   "rows_touched": 8,
+   "change": 1827586.9
+  },
+  {
+   "id": "rule7_identical_after_rules",
+   "rows_touched": 1,
+   "change": -189656.62
+  },
+  {
+   "id": "rule9_default_end_after_2100",
+   "rows_touched": 3,
+   "change": -96424.93
+  },
+  {
+   "id": "rule12_copies_by_reference",
+   "rows_touched": 4077,
+   "change": -5099082105.88
+  },
+  {
+   "id": "rule5_two_spellings",
+   "rows_touched": 11,
+   "change": -59180736.82
+  },
+  {
+   "id": "rule18_two_readers_named_award_01",
+   "rows_touched": 1,
+   "change": 1735317362.31
+  },
+  {
+   "id": "rule2_transparency_by_notice_type",
+   "rows_touched": 6,
+   "change": -1732666561.22
+  },
+  {
+   "id": "rule7_and_12_after_reader_verdicts",
+   "rows_touched": 3,
+   "change": 15692396.19
+  },
+  {
+   "id": "rule18_two_readers_one_contract_records",
+   "rows_touched": 2,
+   "change": -277064870.26
+  },
+  {
+   "id": "rule18_two_readers_own_values_over_1bn",
+   "rows_touched": 3,
+   "change": 5781376445.84
+  },
+  {
+   "id": "rule12_other_name_copies_kept",
+   "rows_touched": 392,
+   "change": 189758712.29
+  },
+  {
+   "id": "rule12_other_name_copies_rules",
+   "rows_touched": 0,
+   "change": 0.0
+  },
+  {
+   "id": "rule2_transparency_by_own_text",
+   "rows_touched": 98,
+   "change": -88530966.03
+  },
+  {
+   "id": "rule7_and_12_after_transparency",
+   "rows_touched": 46,
+   "change": 15001550.64
+  },
+  {
+   "id": "rule4_lost_decimal_point",
+   "rows_touched": 2,
+   "change": -495700492.46
+  },
+  {
+   "id": "rule18_awards_250m_after_merging",
+   "rows_touched": 22,
+   "change": -2212449281.32
+  },
+  {
+   "id": "rule6_framework_award_notices",
+   "rows_touched": 11,
+   "change": -481850000.0
+  },
+  {
+   "id": "rule4_calloffs_own_value",
+   "rows_touched": 1,
+   "change": 256175.58
+  },
+  {
+   "id": "rule18_calloffs_own_value_differs",
+   "rows_touched": 18,
+   "change": 8429823.37
+  },
+  {
+   "id": "rule18_calloffs_tender_ratio",
+   "rows_touched": 15,
+   "change": -289076463.13
+  },
+  {
+   "id": "rule12_other_name_copies",
+   "rows_touched": 491,
+   "change": -1613590493.31
+  },
+  {
+   "id": "rule7_identical_records",
+   "rows_touched": 1331,
+   "change": -2193593989.61
+  },
+  {
+   "id": "rule12_two_readers_named_award_02",
+   "rows_touched": 1,
+   "change": -565561515.25
+  },
+  {
+   "id": "rule12_copies_after_restores",
+   "rows_touched": 30,
+   "change": -240396693.08
+  },
+  {
+   "id": "rule10_two_readers_named_award_03",
+   "rows_touched": 1,
+   "change": -280745341.61
+  },
+  {
+   "id": "rule18_two_readers_named_award_04",
+   "rows_touched": 2,
+   "change": -69234246.58
+  },
+  {
+   "id": "rule12_two_readers_named_award_05",
+   "rows_touched": 1,
+   "change": -78533333.33
+  },
+  {
+   "id": "rule15_nhs_bodies_by_name",
+   "rows_touched": 28,
+   "change": -106296566.66
+  },
+  {
+   "id": "rule1_placeholders_pointing_elsewhere",
+   "rows_touched": 5,
+   "change": -8230128.19
+  },
+  {
+   "id": "rule6_framework_descriptions",
+   "rows_touched": 65,
+   "change": -188025560.51
+  },
+  {
+   "id": "rule18_later_judgment_no_value",
+   "rows_touched": 1,
+   "change": -103561.64
+  },
+  {
+   "id": "rule4_ted_pound_figure_of_award",
+   "rows_touched": 1,
+   "change": 85673.35
+  },
+  {
+   "id": "rule7_and_12_copies_after_full_values",
+   "rows_touched": 5,
+   "change": -4093956.09
+  },
+  {
+   "id": "rule5_one_supplier_twice",
+   "rows_touched": 134,
+   "change": 509579047.26
+  },
+  {
+   "id": "rule12_kept_copy_order",
+   "rows_touched": 94,
+   "change": 4165244.97
+  },
+  {
+   "id": "rule10_one_contract_identifier",
+   "rows_touched": 1,
+   "change": -194413333.33
+  },
+  {
+   "id": "rule12_department_alias_copies",
+   "rows_touched": 4,
+   "change": -160118137.88
+  },
+  {
+   "id": "rule12_readers_named_copy",
+   "rows_touched": 30,
+   "change": -18880270.44
+  },
+  {
+   "id": "rule18_awards_250m_after_copy_ends",
+   "rows_touched": 5,
+   "change": 1854327.63
+  },
+  {
+   "id": "rule6_framework_flag_several_suppliers",
+   "rows_touched": 3194,
+   "change": -3403487728.16
+  },
+  {
+   "id": "rule6_further_framework_descriptions",
+   "rows_touched": 148,
+   "change": -265168968.45
+  },
+  {
+   "id": "rule6_framework_title_wording",
+   "rows_touched": 124,
+   "change": -46042508.18
+  },
+  {
+   "id": "rule5_further_one_supplier_twice",
+   "rows_touched": 18,
+   "change": 36389596.59
+  },
+  {
+   "id": "rule5_further_two_suppliers_half",
+   "rows_touched": 3,
+   "change": -17140067.08
+  },
+  {
+   "id": "rule2_procurement_act_not_award",
+   "rows_touched": 4,
+   "change": -5029770.26
+  },
+  {
+   "id": "rule18_two_readers_named_award_06",
+   "rows_touched": 1,
+   "change": -131244640.53
+  },
+  {
+   "id": "rule9_and_12_copy_stated_end",
+   "rows_touched": 1972,
+   "change": 1756491689.18
+  },
+  {
+   "id": "rule5_one_supplier_three_times",
+   "rows_touched": 5,
+   "change": 3982596.74
+  },
+  {
+   "id": "rule6_calloff_held_as_place",
+   "rows_touched": 1,
+   "change": 5685428.65
+  },
+  {
+   "id": "rule1_empty_supplier_text",
+   "rows_touched": 1,
+   "change": -993.06
+  },
+  {
+   "id": "rule5_further_small_shared_values",
+   "rows_touched": 59,
+   "change": -3.61
+  },
+  {
+   "id": "rule2_transparency_by_title",
+   "rows_touched": 2,
+   "change": -5075799.08
+  },
+  {
+   "id": "rule12_copies_left_by_fixes",
+   "rows_touched": 3,
+   "change": -2073157.28
+  },
+  {
+   "id": "rule4_award_own_amount",
+   "rows_touched": 3,
+   "change": -126402.6
+  },
+  {
+   "id": "rule7_identical_left_by_fixes",
+   "rows_touched": 3,
+   "change": -6359856.39
+  },
+  {
+   "id": "rule18_values_1bn_two_readers",
+   "rows_touched": 27,
+   "change": 33369846026.86
+  },
+  {
+   "id": "rule10_latest_notice_value",
+   "rows_touched": 67,
+   "change": -131575951.45
+  },
+  {
+   "id": "rule10_modification_once",
+   "rows_touched": 0,
+   "change": 0.0
+  },
+  {
+   "id": "rule12_copy_across_portals",
+   "rows_touched": 810,
+   "change": -9030437798.86
+  },
+  {
+   "id": "rule12_one_award_counted_once",
+   "rows_touched": 1,
+   "change": -68183361.56
+  },
+  {
+   "id": "rule12_ted_pound_twin",
+   "rows_touched": 88,
+   "change": -39394734.35
+  },
+  {
+   "id": "rule15_public_body_supplier",
+   "rows_touched": 7,
+   "change": -106770712.11
+  },
+  {
+   "id": "rule18_own_value",
+   "rows_touched": 74,
+   "change": 273896404.35
+  },
+  {
+   "id": "rule18_calloffs_20_largest",
+   "rows_touched": 9,
+   "change": 4302142599.08
+  },
+  {
+   "id": "rule18_largest_judged_again",
+   "rows_touched": 5,
+   "change": -3606575348.35
+  },
+  {
+   "id": "rule18_calloffs_250m",
+   "rows_touched": 4,
+   "change": 1182781808.12
+  },
+  {
+   "id": "rule18_no_earlier_verdict",
+   "rows_touched": 2,
+   "change": 44007333.33
+  },
+  {
+   "id": "rule1_placeholder_extended",
+   "rows_touched": 59,
+   "change": -108791734.36
+  },
+  {
+   "id": "rule1_placeholder_no_value",
+   "rows_touched": 9,
+   "change": -2172309.81
+  },
+  {
+   "id": "rule2_veat_not_counted",
+   "rows_touched": 886,
+   "change": -3474071312.18
+  },
+  {
+   "id": "rule3_starts_after_stock_date",
+   "rows_touched": 6,
+   "change": -319665057.73
+  },
+  {
+   "id": "rule4_ecb_rates_from_2024",
+   "rows_touched": 21,
+   "change": 4895884.82
+  },
+  {
+   "id": "rule4_ted_pound_figure",
+   "rows_touched": 0,
+   "change": -0.0
+  },
+  {
+   "id": "rule5_half_two_suppliers",
+   "rows_touched": 8,
+   "change": -1304701.47
+  },
+  {
+   "id": "rule5_small_shared_values",
+   "rows_touched": 363,
+   "change": -5386711.87
+  },
+  {
+   "id": "rule5_shared_ceilings",
+   "rows_touched": 1237,
+   "change": -617987061.77
+  },
+  {
+   "id": "rule6_calloff_title",
+   "rows_touched": 15279,
+   "change": 26067987824.08
+  },
+  {
+   "id": "rule6_flag_alone",
+   "rows_touched": 217,
+   "change": 428496484.23
+  },
+  {
+   "id": "rule6_no_sign",
+   "rows_touched": 486,
+   "change": 559394103.18
+  },
+  {
+   "id": "rule6_title_sign_without_calloff",
+   "rows_touched": 58,
+   "change": -30414314.34
+  },
+  {
+   "id": "rule6_over_1bn_removed",
+   "rows_touched": 0,
+   "change": 0.0
+  },
+  {
+   "id": "rule9_contract_period_start",
+   "rows_touched": 4,
+   "change": 18631.32
+  },
+  {
+   "id": "rule9_end_after_2100_missing",
+   "rows_touched": 3,
+   "change": -487485.96
+  }
+ ]
+}

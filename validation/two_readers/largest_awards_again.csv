@@ -1,0 +1,20 @@
+award,set,key,pair,outcome,value_gbp,value_before_check,remaining_before_check,reader_start,reader_end,both_start_after_stock_date,note
+Q01,one reader could not tell,cf_award_stage_2024_2025:60134,f/f,no value (pair f/f),,1139000000.0,1085080203.4428794,2025-04-01,2032-03-31,False,
+Q02,one reader could not tell,fts2023:12873,d/d,agreed no value (d),,1100000000.0,893423355.8389598,,,False,
+Q03,one reader could not tell,fts2023:31308,a/a,agreed value,788800000.0,788800000.0,458973333.3333334,2023-03-31,2028-10-30,False,relative difference 0.000000
+Q04,one reader could not tell,first_part_cf_fts_ted:44899,a/f,no value (pair a/f),,650000000.0,318300653.5947712,2022-10-20,2028-03-31,False,
+Q05,one reader could not tell,first_part_cf_fts_ted:17358,a/a,agreed value,425000000.0,425000000.0,302949355.97189695,2022-11-23,2032-03-31,False,relative difference 0.000000
+Q06,one reader could not tell,cf_award_stage_2024_2025:25067,a/a,agreed value,400000000.0,400000000.0,268856947.29637235,2024-04-08,2028-04-08,False,relative difference 0.000000
+Q07,one reader could not tell,cf_award_stage_2024_2025:33589,a/a,agreed value,417953723.0,417953723.0,115482181.46935041,2023-06-01,2026-05-29,False,relative difference 0.000000
+Q08,"£250m or more remaining, no verdict",cf_award_stage_2024_2025:86875,a/a,agreed value,1382448827.0,1382448827.0,1263887437.1740217,2025-01-06,2031-08-05,False,relative difference 0.000000
+Q09,"£250m or more remaining, no verdict",fts2122:90569,a/a,agreed value,625000000.0,625000000.0,284375000.0,2025-01-01,2031-12-31,False,relative difference 0.000000
+Q10,"£250m or more remaining, no verdict",fts2023:10032,a/a,agreed value,642876537.57315,642876537.57315,267418781.94883117,2023-04-12,,False,relative difference 0.000000
+Q11,"£250m or more remaining, no verdict",first_part_cf_fts_ted:52781,f/f,no value (pair f/f),,2000000000.00122,174785100.28663957,2022-02-03,,False,
+Q12,"£250m or more remaining, no verdict",first_part_cf_fts_ted:52780,f/f,no value (pair f/f),,1719200000.0,150245272.20630375,2022-02-03,,False,
+Q13,one reader's correction,fts2023:36658,"a/(first reader: correction to 1,600,000,000.00)",second reader does not reach the corrected figure: no value,,1600000000.0,1306900328.5870755,2023-06-28,,False,"reader 1 a 160,000,000.00"
+Q14,one reader's correction,first_part_cf_fts_ted:83121,"a/(first reader: correction to 13,984,849.41)",correction confirmed by a second reader,13984849.41,13984849.41,11374344.186800001,2024-10-01,2029-09-30,False,relative difference 0.000000
+Q15,one reader's correction,first_part_cf_fts_ted:103532,"a/(first reader: correction to 4,724,990.00)",second reader does not reach the corrected figure: no value,,4724990.0,2870806.8826405876,2024-09-13,2027-09-12,False,"reader 1 a 472,499,034.00"
+Q16,one reader's correction,first_part_cf_fts_ted:191206,"a/(first reader: correction to 674,627.42)",correction confirmed by a second reader,674627.42,674627.4199999999,562805.6147671232,2025-04-01,2026-03-31,False,relative difference 0.000000
+Q17,one reader's correction,first_part_cf_fts_ted:182704,"a/(first reader: correction to 1,543,757,860.00)",correction confirmed by a second reader,1543757860.0,771878930.0,0.0,2025-04-01,2028-03-16,False,relative difference 0.000000
+Q18,one reader's correction,first_part_cf_fts_ted:195478,"a/(first reader: correction to 1,244,661,028.00)",correction confirmed by a second reader,1244661028.0,622330514.0,0.0,2024-04-01,2027-03-31,False,relative difference 0.000000
+Q19,one reader's correction,first_part_cf_fts_ted:195479,a/(first reader: correction to 0.00),merged copy confirmed: counted once on the other member,0.0,622330514.0,0.0,2024-04-01,2027-03-31,False,"reader 1 gives both members 1,244,661,028.00"

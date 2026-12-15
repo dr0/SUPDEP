@@ -1,0 +1,6 @@
+item,record,key,letters,value1_gbp,value2_gbp,outcome,value_gbp,start1,end1,start2,end2,end_used,pair_question
+L01,A,first_part_cf_fts_ted:114568,c/a,,300000000.0,no value (readers c/a),,2024-10-01,2034-09-30,2024-10-01,2034-09-30,2034-09-30,"one contract, keep B"
+L01,B,first_part_cf_fts_ted:114569,a/a,300000000.0,300000000.0,own value,300000000.0,2024-10-01,2034-09-30,2024-10-01,2034-09-30,2034-09-30,"one contract, keep B"
+N01,A,fts2122:53644,a/a,799339566.0,799339566.0,own value,799339566.0,2022-01-24,2028-09-09,2022-01-24,2028-09-09,2028-09-09,
+S01,A,fts2023:36716,a/a,173888602.0,173888602.0,own value,173888602.0,2023-04-01,2033-03-31,2023-04-01,2033-03-31,2033-03-31,"one contract, keep A"
+S01,B,fts2023:36717,c/c,,,copy,,2023-04-01,2033-03-31,2023-04-01,2033-03-31,2033-03-31,"one contract, keep A"

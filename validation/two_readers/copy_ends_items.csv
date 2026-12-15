@@ -1,0 +1,6 @@
+item,kind,record,key,ocid,source,buyer,lot_key,copies,copy_ocids
+L01,pair_copy,A,first_part_cf_fts_ted:114568,ocds-h6vhtk-049b59,fts,ForHousing Limited,1,cf_award_stage_2024_2025:61351;cf2024:708,ocds-b5fd17-0a2b4f9d-bb1e-4b93-a360-3bb06f1e2317
+L01,pair_copy,B,first_part_cf_fts_ted:114569,ocds-h6vhtk-049b59,fts,ForHousing Limited,1,cf_award_stage_2024_2025:58086;cf2024:19988,ocds-b5fd17-29d4d399-bc72-427d-809b-c312b481852b
+N01,single,A,fts2122:53644,ocds-h6vhtk-032198,fts,North London Waste Authority,1,first_part_cf_fts_ted:44993,ocds-b5fd17-dfbdd822-b118-4a28-866b-609dc838e843
+S01,pair_copy,A,fts2023:36716,ocds-h6vhtk-030a7e,fts,Stevenage Borough Council,default,first_part_cf_fts_ted:19767,ocds-b5fd17-2df1c067-78d1-424f-8aa5-43c27eb5839f
+S01,pair_copy,B,fts2023:36717,ocds-h6vhtk-030a7e,fts,Stevenage Borough Council,default,first_part_cf_fts_ted:19767,ocds-b5fd17-2df1c067-78d1-424f-8aa5-43c27eb5839f
